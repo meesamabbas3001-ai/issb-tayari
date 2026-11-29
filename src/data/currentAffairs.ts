@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '27 November 2026';
+export const lastUpdated = '29 November 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -2665,5 +2665,159 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'The News',
     sourceUrl:
       'https://www.thenews.pk/print/1451068-uae-seeks-to-expand-investments-in-energy-trade-infrastructure',
+  },
+  {
+    id: 'ca-219',
+    date: '27 November 2026',
+    category: 'Defense',
+    headline: 'Makkah defence pact talks open in Islamabad; T\u00fcrkiye completes ratification',
+    summary:
+      'Pakistan hosted Saudi and Turkish delegations in Islamabad on Friday for talks under the Makkah Joint Defence Agreement, which treats an attack on any member as an attack on all three. The meeting focused on Middle East developments, including Houthi attacks on Saudi Arabia, and on expanding military cooperation, intelligence sharing and defence industry ties. Turkish President Erdogan formally approved the agreement the same day, completing T\u00fcrkiye\u2019s ratification; Defence Minister Khawaja Asif, Foreign Minister Ishaq Dar and army chief Field Marshal Asim Munir attended for Pakistan.',
+    whyItMatters:
+      'A likely interview topic \u2014 know the pact\u2019s three members, its collective-defence principle and that Pakistan calls it purely defensive.',
+    source: 'Associated Press',
+    sourceUrl:
+      'https://dailyfoxnews.com/news/44866/pakistan-to-host-talks-with-saudi-arabia-and-turkey-under-defense-pact',
+  },
+  {
+    id: 'ca-220',
+    date: '27 November 2026',
+    category: 'Economy',
+    headline: 'ADB approves $468 million loans for water and agriculture projects',
+    summary:
+      'The Asian Development Bank approved two concessional loans totalling $468 million to improve water and agriculture management in Khyber Pakhtunkhwa and Punjab, benefiting about 728,000 people. A $208 million loan will support resilient irrigation and higher farm incomes in Nowshera, Swabi and Upper Chitral, while $260 million will fund floodwater harvesting and flash-flood protection in Punjab\u2019s hill torrent areas. The bank said the projects will strengthen food security and climate resilience.',
+    whyItMatters:
+      'Useful for economy lecturettes \u2014 know the ADB\u2019s role and how foreign loans target climate resilience and food security.',
+    source: 'The Nation',
+    sourceUrl:
+      'https://www.nation.com.pk/28-Nov-2026/adb-approves-dollar-468m-loans-water-agri-projects-kp-punjab',
+  },
+  {
+    id: 'ca-221',
+    date: '27 November 2026',
+    category: 'Economy',
+    headline: 'ECC raises wheat import ceiling to 2.5 million tonnes to curb flour prices',
+    summary:
+      'The Economic Coordination Committee approved in principle raising Pakistan\u2019s wheat import ceiling from one million to 2.5 million tonnes for Food Year 2026-27, after weekly flour price increases of 5-6 per cent amid supply constraints. Provinces have reassessed their import needs at about 1.7 million tonnes, led by Punjab at 950,000 tonnes. The Finance Ministry said the higher ceiling gives flexibility to stabilise prices until the next harvest, with provinces bearing the full import cost.',
+    whyItMatters:
+      'Food inflation and wheat supply are classic group-discussion topics \u2014 know the ECC, the 2.5 million tonne figure and why imports are needed.',
+    source: 'Dawn',
+    sourceUrl: 'https://www.dawn.com/news/2047509',
+  },
+  {
+    id: 'ca-222',
+    date: '28 November 2026',
+    category: 'National',
+    headline: 'NAB assessment flags six corruption risks in Rs706 billion BISP',
+    summary:
+      'A National Risk Assessment prepared with the National Accountability Bureau as technical lead has ranked the Benazir Income Support Programme seventh among the top ten federal entities for corruption vulnerability. The assessment, covering a programme worth Rs706 billion, identifies six risk areas including weak beneficiary verification, illegal deductions by payment agents and unreconciled disbursements. It recommends NADRA checks before each payment cycle and full reconciliation of every disbursement.',
+    whyItMatters:
+      'Good material for governance and accountability discussions \u2014 know what BISP is and how the state is trying to plug leakages in welfare spending.',
+    source: 'The Nation',
+    sourceUrl:
+      'https://www.nation.com.pk/28-Nov-2026/nab-assessment-flags-six-corruption-vulnerabilities-rs706-billion-bisp',
+  },
+  {
+    id: 'ca-223',
+    date: '27 November 2026',
+    category: 'Sports',
+    headline: 'Pakistan Shaheens beat Bangladesh A to reach Asia Cup Rising Stars final',
+    summary:
+      'Defending champions Pakistan Shaheens beat Bangladesh A by five wickets in the second semi-final of the Asia Cup Rising Stars in Doha, chasing 233 with 28 balls to spare. Hasan Nawaz scored 62 and took two wickets, Shahzaib Khan made 50, and Sufyan Moqim claimed three for 29 to restrict Bangladesh A to 232 for eight despite Shahadat Hossain\u2019s unbeaten 103. Pakistan will defend their title against Sri Lanka A in the final on Sunday.',
+    whyItMatters:
+      'A fresh sports result for interviews \u2014 know the Shaheens are Pakistan\u2019s \u2018A\u2019 team and who they face in the final.',
+    source: 'ESPNcricinfo',
+    sourceUrl:
+      'https://www.cricinfo.com/series/asia-cup-rising-stars-50-overs-2026-27-1562333/bangladesh-a-vs-pakistan-a-2nd-semi-final-1562355/match-report',
+  },
+  {
+    id: 'ca-224',
+    date: '26 November 2026',
+    category: 'Sports',
+    headline: 'Ireland to make historic first cricket tour of Pakistan in January 2027',
+    summary:
+      'Ireland\u2019s men\u2019s cricket team will tour Pakistan for the first time in January 2027, playing six 50-over matches at Gaddafi Stadium, Lahore. The tour includes three one-day matches against Pakistan Shaheens from 13 to 17 January and a three-match ODI series against Pakistan from 20 to 24 January. The matches will help Ireland prepare for the ICC World Cup Qualifier and Pakistan for the 2027 World Cup.',
+    whyItMatters:
+      'Shows international cricket returning to Pakistan \u2014 a useful point on sports diplomacy and Pakistan\u2019s image abroad.',
+    source: 'ICC',
+    sourceUrl: 'https://www.icc-cricket.com/news/pakistan-announce-dates-for-historic-ireland-tour',
+  },
+  {
+    id: 'ca-225',
+    date: '28 November 2026',
+    category: 'National',
+    headline: 'PM and CDF hold live call with first Pakistani astronaut aboard Tiangong',
+    summary:
+      'Prime Minister Shehbaz Sharif and Chief of Defence Forces Field Marshal Syed Asim Munir spoke live on Saturday with Wing Commander Muhammad Zeeshan Ali aboard China’s Tiangong space station, speaking from SUPARCO headquarters in Islamabad. They congratulated Ali, the first Pakistani in space and the first foreign astronaut to visit Tiangong, who said he was representing Pakistan 400 kilometres above Earth and carrying out his research duties with Chinese colleagues Tang Hongbo and Wu Yi on Shenzhou-24.',
+    whyItMatters:
+      'A landmark national first — know Ali’s name, SUPARCO, Shenzhou-24 and why the mission matters for Pakistan-China scientific cooperation.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/story/1451281-pm-shehbaz-cdf-munir-interact-with-pakistani-astronaut-aboard-tiangong-space-station',
+  },
+  {
+    id: 'ca-226',
+    date: '27 November 2026',
+    category: 'Defense',
+    headline: 'Pakistan, Saudi Arabia, Türkiye renew collective defence pledge in Islamabad',
+    summary:
+      'Pakistan, Saudi Arabia and Türkiye reaffirmed collective defence, mutual solidarity and respect for sovereignty at the second Strategic Political and Defence Committee meeting of the Makkah Alliance in Islamabad on Friday. Foreign Minister Ishaq Dar said the three sides condemned persistent Houthi attacks on civilians and infrastructure in Saudi Arabia, noted progress on the Alliance Secretariat in Saudi Arabia, and agreed to deepen defence-industry, technology, training and capacity-building cooperation. Prime Minister Shehbaz Sharif assured Saudi Arabia of Pakistan’s full support for its sovereignty and security.',
+    whyItMatters:
+      'Core ISSB topic — know the three members, the collective-defence principle, and that Pakistan presents the pact as purely defensive.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1451219-shehbaz-reaffirms-support-for-saudi-security-pakistan-ksa-turkiye-renew-joint-defence-pledge',
+  },
+  {
+    id: 'ca-227',
+    date: '26 November 2026',
+    category: 'International',
+    headline: 'Pakistan hosts IAEA nuclear security meeting, marks 20 years of cooperation',
+    summary:
+      'The 15th Annual Meeting of the International Network for Nuclear Security Training and Support Centres concluded in Islamabad on 26 November after four days hosted by Pakistan with the IAEA. A PNRA event marked 20 years of Pakistan-IAEA cooperation in nuclear security and showcased indigenous nuclear security technologies, while delegates visited PIEAS for briefings on training and research. Pakistan said it looked forward to deepening cooperation with the IAEA and partners for sustainable nuclear security.',
+    whyItMatters:
+      'Useful for nuclear-security questions — know the roles of PNRA, PAEC and PIEAS and Pakistan’s long IAEA partnership.',
+    source: 'Centreline',
+    sourceUrl:
+      'https://centreline.com.pk/2026/11/27/pakistan-hosts-15th-nssc-meeting-marks-10-years-of-iaea-nuclear-security-cooperation/',
+  },
+  {
+    id: 'ca-228',
+    date: '26 November 2026',
+    category: 'Economy',
+    headline: 'Pakistan seeks zero-tariff access to China to lift exports to $25 billion',
+    summary:
+      'Planning Minister Ahsan Iqbal asked China on 26 November for preferential zero-tariff access for Pakistani goods, aiming to raise annual exports to China from about $3 billion to between $20 billion and $25 billion. He raised the proposal with Liu Haixing of the Communist Party of China Central Committee’s International Department, citing concessions China has given African countries as a model. Iqbal also sought support for a Pakistan-China Knowledge Corridor for scholars and requested updates on the proposed zero-tariff arrangement.',
+    whyItMatters:
+      'Good for CPEC and trade-balance questions — know the current export figure, the $20-25 billion target and that it is still a proposal.',
+    source: 'TechJuice',
+    sourceUrl:
+      'https://www.techjuice.pk/pakistan-seeks-zero-tariff-access-to-china-to-boost-exports-to-25-billion/',
+  },
+  {
+    id: 'ca-229',
+    date: '26 November 2026',
+    category: 'Economy',
+    headline: 'SBP adds Rs25 million Tier 4 to PM Youth Business and Agriculture Loan Scheme',
+    summary:
+      'The State Bank of Pakistan introduced a new Tier 4 under the Prime Minister’s Youth Business and Agriculture Loan Scheme in a circular on Thursday, covering loans above Rs7.5 million and up to Rs25 million. Long-term loans under the tier can run up to eight years with a grace period of up to one year, borrowers will pay 8.0 per cent while banks charge six-month Kibor plus 2.4 per cent for subsidy calculation, and the tier carries first-loss coverage of up to 10 per cent. The SBP also directed banks to work to raise women’s quota to at least 30 per cent, with changes applying only to financing disbursed after the circular.',
+    whyItMatters:
+      'Youth employment and entrepreneurship are frequent interview themes — know the Rs25 million ceiling, the 8 per cent borrower rate and the 30 per cent women’s quota aim.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1450915-govt-expands-pm-youth-loan-scheme-with-new-tier-for-loans-up-to-rs25m',
+  },
+  {
+    id: 'ca-230',
+    date: '26 November 2026',
+    category: 'Economy',
+    headline: 'Weekly inflation eases to 9.49% in week ended 26 November',
+    summary:
+      'Pakistan’s Sensitive Price Indicator fell 0.11 per cent week-on-week in the week ended 26 November, with annual short-term inflation at 9.49 per cent, according to the Pakistan Bureau of Statistics. Tomatoes, onions, LPG, petrol and diesel became cheaper, while wheat flour rose 5.72 per cent, electricity charges for the first quarter rose 5.43 per cent, and eggs and chicken also increased. Of the 51 items tracked across 50 markets in 17 cities, 20 rose, nine fell and 22 were unchanged.',
+    whyItMatters:
+      'Inflation is a staple lecturette topic — know the difference between weekly SPI and monthly CPI and why flour prices still pressure households.',
+    source: 'TechJuice',
+    sourceUrl:
+      'https://www.techjuice.pk/pakistans-weekly-inflation-falls-0-11-as-annual-rate-reaches-9-49/',
   },
 ];
