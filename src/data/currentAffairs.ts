@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '29 November 2026';
+export const lastUpdated = '30 November 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -2819,5 +2819,83 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'TechJuice',
     sourceUrl:
       'https://www.techjuice.pk/pakistans-weekly-inflation-falls-0-11-as-annual-rate-reaches-9-49/',
+  },
+  {
+    id: 'ca-231',
+    date: '29 November 2026',
+    category: 'Defense',
+    headline: 'Pakistan Army troops deploy to Saudi Arabia under Makkah defence pact',
+    summary:
+      'The ISPR announced on 29 November that Pakistan Army troops had left for Saudi Arabia after a send-off ceremony held a day earlier. Defence Minister Khawaja Asif attended as chief guest, along with Saudi Ambassador Rajeh Tami Albugamy, Chief of General Staff Lt Gen Omer Ahmed Bokhari and Lahore Corps Commander Lt Gen Muhammad Umer Bashir. The ISPR said the troops will serve inside Saudi territory under agreed commitments and the existing defence-cooperation framework to strengthen the Kingdom’s defensive capabilities, without disclosing troop numbers or duration.',
+    whyItMatters:
+      'A likely interview question — link the deployment to the Makkah Joint Defence Agreement and Pakistan’s stated commitment to Saudi sovereignty and the Haramain.',
+    source: 'New Kerala',
+    sourceUrl:
+      'https://www.newkerala.com/news/a/pakistan-deploys-troops-saudi-arabia-boost-defence-amid-239.htm',
+  },
+  {
+    id: 'ca-232',
+    date: '30 November 2026',
+    category: 'National',
+    headline: 'First Pakistani astronaut returns to Earth aboard Shenzhou-23',
+    summary:
+      'Muhammad Zeeshan Ali, the first Pakistani to reach orbit and the first foreign astronaut to visit China’s Tiangong space station, returned to Earth early on 30 November Pakistan time aboard the Shenzhou-23 capsule, which touched down at the Dongfeng landing site in Inner Mongolia. Ali had flown up on Shenzhou-24 on 25 November as a payload specialist and spent about five days on the station, helping conduct four joint Chinese-Pakistani scientific experiments. He returned with Chinese astronauts Zhang Zhiyuan and Li Jiaying, while Shenzhou-23 commander Zhu Yangzhu stayed aboard for a year-long mission.',
+    whyItMatters:
+      'A landmark national first — know Ali’s name, the Shenzhou-24 launch and Shenzhou-23 return, and the 2025 China-Pakistan crewed-spaceflight agreement.',
+    source: 'Space.com',
+    sourceUrl:
+      'https://www.space.com/space-exploration/human-spaceflight/pakistan-astronaut-returns-earth-from-tiangong-space-station-china-shenzhou-23-mission',
+  },
+  {
+    id: 'ca-233',
+    date: '29 November 2026',
+    category: 'Sports',
+    headline: 'Sri Lanka A beat Pakistan Shaheens by one wicket in Asia Cup Rising Stars final',
+    summary:
+      'Sri Lanka A edged defending champions Pakistan Shaheens by one wicket in the ACC Men’s Asia Cup Rising Stars 2026 final at the West End Park International Cricket Stadium in Doha on 29 November. Pakistan posted 216 for 9, with Shahzaib Khan top-scoring with 60 and Rohail Nazir unbeaten on 37, while Sri Lanka A reached 220 for 9 in 41.3 overs chasing 217. Nishan Madushka’s 87 was the match-winning innings, and Ali Raza took three wickets for Pakistan.',
+    whyItMatters:
+      'Useful for sports and Pakistan-Sri Lanka questions — know the venue, the one-wicket margin and that Pakistan entered the final unbeaten.',
+    source: 'Geo Super',
+    sourceUrl:
+      'https://www.geosuper.tv/latest/61672-sri-lanka-a-restrict-pakistan-shaheens-to-modest-total-in-asia-cup-rising-stars-final',
+  },
+  {
+    id: 'ca-234',
+    date: '29 November 2026',
+    category: 'Economy',
+    headline: 'Pakistan, Bangladesh sign five-year trade MoU for essential commodities',
+    summary:
+      'The Trading Corporation of Pakistan and the Trading Corporation of Bangladesh signed a five-year memorandum of understanding in Dhaka on 29 November for government-to-government trade in essential commodities. Pakistan High Commissioner Imran Haider and TCB Chairman Brigadier General Mohammad Foyshol Azad signed the document, which covers rice, wheat, sugar, edible oils, pulses, onions, potatoes, fertilisers and other farm products. The MoU sets up a framework only — prices, quantities and delivery schedules will be fixed through separate proposals and agreements, and it renews automatically for another five years unless terminated.',
+    whyItMatters:
+      'Good for Pakistan-Bangladesh relations and food-security questions — stress that an MoU is a framework, not a final purchase contract.',
+    source: 'The Business Standard',
+    sourceUrl:
+      'https://www.tbsnews.net/economy/tcb-signs-five-year-mou-pakistans-tcp-stabilise-essential-commodity-market-1617246',
+  },
+  {
+    id: 'ca-235',
+    date: '29 November 2026',
+    category: 'Economy',
+    headline: 'PM calls for national dialogue and structural reforms at National Security Workshop',
+    summary:
+      'Prime Minister Shehbaz Sharif told the National Security Workshop in Islamabad on 29 November that Pakistan needs national dialogue, political harmony and close federal-provincial coordination to advance its socio-economic agenda. He said GDP growth was projected at 3.5 per cent this year and must rise to at least six per cent, pointed to FBR reforms and Rs900 billion recovered through enforcement in fiscal year 2025-26, and stressed transforming agriculture and livestock. He also urged equipping young Pakistanis with education, IT, artificial intelligence and vocational skills, noting that about 60 per cent of the population is young.',
+    whyItMatters:
+      'Economy and youth are staple lecturette topics — know the 3.5 per cent growth projection, the six per cent target and the FBR recovery figure he cited.',
+    source: 'Islamabad Post',
+    sourceUrl:
+      'https://islamabadpost.com.pk/pm-calls-for-national-dialogue-structural-reforms/',
+  },
+  {
+    id: 'ca-236',
+    date: '28 November 2026',
+    category: 'International',
+    headline: 'PM condemns drone attack on Kuwait, assures help for injured Pakistani',
+    summary:
+      'Prime Minister Shehbaz Sharif strongly condemned the recent drone attack on Kuwait on 28 November and expressed full solidarity with its leadership and people. He reaffirmed Pakistan’s support for Kuwait’s sovereignty, security and territorial integrity, offered condolences to the families of those killed, and prayed for the recovery of the injured, including a Pakistani national. Pakistan’s embassy in Kuwait is in close contact with Kuwaiti authorities and is providing assistance to the injured citizen.',
+    whyItMatters:
+      'Useful for Gulf and overseas-Pakistanis questions — know Pakistan’s stated position and the embassy’s consular role after attacks abroad.',
+    source: 'Centreline',
+    sourceUrl:
+      'https://centreline.com.pk/2026/11/28/pm-condemns-drone-attack-on-kuwait-extends-solidarity-and-condolences/',
   },
 ];
