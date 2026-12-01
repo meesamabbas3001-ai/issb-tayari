@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '30 November 2026';
+export const lastUpdated = '1 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -2897,5 +2897,94 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'Centreline',
     sourceUrl:
       'https://centreline.com.pk/2026/11/28/pm-condemns-drone-attack-on-kuwait-extends-solidarity-and-condolences/',
+  },
+  {
+    id: 'ca-237',
+    date: '30 November 2026',
+    category: 'International',
+    headline: 'PM Shehbaz arrives in Moscow for talks with President Putin',
+    summary:
+      'Prime Minister Shehbaz Sharif landed in Moscow on 30 November for a four-day official visit at President Vladimir Putin’s invitation, accompanied by Deputy Prime Minister and Foreign Minister Ishaq Dar and senior officials. He will hold talks with President Putin in the Kremlin and meet Prime Minister Mikhail Mishustin, with focus on trade, energy, agriculture, connectivity and education. A Pakistan-Russia Business Forum covering around 30 sectors is also planned, and several agreements are expected, following the Programme of Economic Cooperation until 2030 signed on 23-25 November.',
+    whyItMatters:
+      'Know the visit dates, the Kremlin talks and the 2030 economic programme — a likely Pakistan-Russia relations question.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/story/1451668-pm-shehbaz-departs-for-russia-to-strengthen-bilateral-cooperation',
+  },
+  {
+    id: 'ca-238',
+    date: '30 November 2026',
+    category: 'National',
+    headline: 'Gunmen kill 11 coal miners in Kohlu, Balochistan',
+    summary:
+      'Gunmen ambushed two trucks carrying coal miners in Kohlu district on Sunday and killed 11 workers after freeing the two drivers, police said. The miners were taken to a nearby mountainous area and killed, and police cordoned off the area and launched a search operation. Interior Minister Mohsin Naqvi condemned the attack, and no group had immediately claimed responsibility.',
+    whyItMatters:
+      'Useful for Balochistan insurgency and protection of workers questions — note that no group had immediately claimed responsibility.',
+    source: 'The Business Standard',
+    sourceUrl:
+      'https://www.tbsnews.net/world/south-asia/gunmen-kill-11-coal-miners-pakistans-balochistan-1618206',
+  },
+  {
+    id: 'ca-239',
+    date: '30 November 2026',
+    category: 'International',
+    headline: 'Pakistan condoles Kunar blast, says terrorism needs action not denial',
+    summary:
+      'Pakistan expressed condolences over the 28 November explosion near a school in Afghanistan’s Kunar province, which killed seven students and injured up to 99 others, according to a Taliban Interior Ministry spokesperson. The Foreign Office said terrorism remains a common and growing threat to both countries and urged decisive action against terrorist safe havens. It added that Pakistan stands in solidarity with the people of Afghanistan and wished the injured a swift recovery.',
+    whyItMatters:
+      'Core Pakistan-Afghanistan question — know the Foreign Office line on action, not denial, and the safe-havens concern.',
+    source: 'Express Tribune (via Shafaqna Pakistan)',
+    sourceUrl: 'https://pakistan.shafaqna.com/EN/343289',
+  },
+  {
+    id: 'ca-240',
+    date: '30 November 2026',
+    category: 'Economy',
+    headline: 'Finance Division projects 9-10% inflation in November; reserves reach $21.6 billion',
+    summary:
+      'The Finance Division’s Monthly Economic Update for November 2026 projected inflation at 9.0-10.0% for November, with lower fuel prices tilting risks to the lower end. It reported a current account surplus of $39 million in October and workers’ remittances up 14.0% to $14.8 billion in July-October. State Bank liquid reserves reached $21.6 billion on 13 November, while headline inflation had eased to 9.6% in October.',
+    whyItMatters:
+      'Economy lecturette staple — know the November projection, the October surplus and the reserves figure with dates.',
+    source: 'Mettis Global',
+    sourceUrl:
+      'https://mettisglobal.news/Inflation-projected-at-910-in-November-FY27-65321',
+  },
+  {
+    id: 'ca-241',
+    date: '29 November 2026',
+    category: 'International',
+    headline: 'Pakistan reaffirms support for Palestinian statehood, backs UN plan for Gaza',
+    summary:
+      'On the International Day of Solidarity with the Palestinian People, Pakistan reaffirmed support for Palestinian self-determination and an independent, sovereign, viable and contiguous State of Palestine on pre-June 1967 borders with Al-Quds Al-Sharif as capital. It said it supported UN Security Council Resolution 2803 to advance the Comprehensive Plan to End the Gaza Conflict toward a credible, time-bound political process. Pakistan called for full ceasefire implementation, unhindered humanitarian aid and early reconstruction of Gaza, and rejected annexation or forced displacement.',
+    whyItMatters:
+      'Know Pakistan’s stated position — 1967 borders, Al-Quds as capital and Resolution 2803 — for Middle East questions.',
+    source: 'Press Information Department',
+    sourceUrl: 'https://pid.gov.pk/site/press_detail/35021',
+  },
+  {
+    id: 'ca-242',
+    date: '26 November 2026',
+    category: 'Sports',
+    headline: 'Rana Irfan wins World Cup of Snooker, beats Muhammad Asif 5-0',
+    summary:
+      'Pakistan’s Rana Irfan won the World Cup of Snooker title in Muscat, Oman, on 26 November, defeating compatriot and former world champion Muhammad Asif 5-0 in an all-Pakistan final. Irfan won the five frames 96-46, 67-48, 64-1, 91-12 and 69-6 at the Active Oman Sports and Entertainment Hub. All four Pakistani players reached the quarter-finals, and three reached the semi-finals.',
+    whyItMatters:
+      'A landmark sporting achievement — know Irfan’s title win, the 5-0 score and the all-Pakistan final.',
+    source: 'Geo Super',
+    sourceUrl:
+      'https://www.geosuper.tv/latest/61576-pakistans-rana-irfan-wins-world-cup-of-snooker',
+  },
+  {
+    id: 'ca-243',
+    date: '27 November 2026',
+    category: 'Defense',
+    headline: 'DG ISPR meets Bangladeshi journalists, agrees to strengthen media cooperation',
+    summary:
+      'The Director General of ISPR met a delegation of Bangladeshi journalists and media representatives on 27 November to discuss emerging trends and challenges in information and broadcasting. The talks covered responsible information dissemination and greater professional cooperation, and both sides agreed to strengthen institutional ties and mutual understanding. The meeting concluded with an exchange of commemorative shields.',
+    whyItMatters:
+      'Shows warming Pakistan-Bangladesh ties beyond trade — useful for regional diplomacy and information questions.',
+    source: 'CGN Today',
+    sourceUrl:
+      'https://cgntoday.com/news.php?slug=dg-ispr-meets-delegation-of-bangladeshi-journalists-and-media-representatives&lang=en',
   },
 ];
