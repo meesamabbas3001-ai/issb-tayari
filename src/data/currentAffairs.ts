@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '1 December 2026';
+export const lastUpdated = '2 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -2986,5 +2986,82 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'CGN Today',
     sourceUrl:
       'https://cgntoday.com/news.php?slug=dg-ispr-meets-delegation-of-bangladeshi-journalists-and-media-representatives&lang=en',
+  },
+  {
+    id: 'ca-244',
+    date: '1 December 2026',
+    category: 'Defense',
+    headline: 'Field Marshal Asim Munir meets Russian military chief in Moscow',
+    summary:
+      'Chief of Army Staff and Chief of Defence Forces Field Marshal Syed Asim Munir met General Valery Gerasimov, Chief of the General Staff of the Russian Armed Forces, in Moscow on Tuesday, the ISPR said. The two discussed the regional and global security environment, bilateral defence cooperation and regional peace and stability, and explored ways to strengthen military-to-military ties. A day earlier, Munir also held talks with Russian Security Council Secretary Sergei Shoigu during his first visit to Moscow as CDF.',
+    whyItMatters:
+      'Pakistan-Russia defence ties are a likely interview topic \u2014 know the Gerasimov and Shoigu meetings and the 2014 and 2017 defence agreements.',
+    source: 'The Lahore Times',
+    sourceUrl:
+      'https://www.lhrtimes.com/2026/12/02/field-marshal-munirs-first-moscow-trip-puts-defence-ties-in-focus/',
+  },
+  {
+    id: 'ca-245',
+    date: '1 December 2026',
+    category: 'Defense',
+    headline: 'Pakistan will soon respond to Houthis alongside Saudi Arabia, says Khawaja Asif',
+    summary:
+      'Defence Minister Khawaja Muhammad Asif said Pakistan\u2019s army will soon respond to the Houthis alongside Saudi Arabia after Houthi attacks on the kingdom. He said Pakistan is duty-bound under its defence agreements to protect Saudi Arabia and has a special responsibility for Makkah and Madinah. Pakistan has not yet given official details about the start, nature or timing of any direct military action.',
+    whyItMatters:
+      'Key Makkah defence pact question \u2014 know Asif\u2019s statement, the troop deployment and that operational details are not yet announced.',
+    source: 'Pakistan Point',
+    sourceUrl:
+      'https://www.pakistanpoint.com/en/story/2302562/pakistan-army-to-respond-to-houthis-alongside-saudi-ara.html',
+  },
+  {
+    id: 'ca-246',
+    date: '1 December 2026',
+    category: 'International',
+    headline: 'Shehbaz, Putin witness signing of agreements at Kremlin talks',
+    summary:
+      'Prime Minister Shehbaz Sharif and President Vladimir Putin held talks at the Kremlin on Tuesday and witnessed the signing or exchange of documents on economic cooperation, transport, science and technology, education, labour, taxation, youth affairs, media and culture. Among them were three intergovernmental agreements on higher education, science and technology, and peaceful use of outer space. Russia congratulated Pakistan on chairing the SCO Council of Heads of State for 2026/27, and Sharif invited Putin to the SCO summit in Pakistan in 2027.',
+    whyItMatters:
+      'Know the Kremlin outcome \u2014 the agreements signed, the SCO 2026/27 chairmanship and the 2027 summit invitation.',
+    source: 'APP (via The News Lark)',
+    sourceUrl: 'https://www.thenewslark.com/archives/27283',
+  },
+  {
+    id: 'ca-247',
+    date: '1 December 2026',
+    category: 'Economy',
+    headline: 'Inflation rises to 9.74% in November, PBS data shows',
+    summary:
+      'Annual inflation rose to 9.74% in November 2026 from 9.6% in October, according to Pakistan Bureau of Statistics data. The Consumer Price Index rose 0.52% in the month, with food prices up 1.45% and housing, electricity, gas and other fuel costs up 2.25%. Inflation stood at 9.26% in urban areas and 10.45% in rural areas.',
+    whyItMatters:
+      'Economy lecturette staple \u2014 quote the actual November figure against the Finance Division\u2019s 9-10% projection.',
+    source: 'Pakistan Today',
+    sourceUrl:
+      'https://pakistanstoday.com.pk/business/imf-board-meeting-expected-on-december-11-inflation-in-pakistan-has-increased-to-9-7-percent/',
+  },
+  {
+    id: 'ca-248',
+    date: '1 December 2026',
+    category: 'National',
+    headline: 'Judiciary cannot direct Parliament to enact specific laws, FCC rules',
+    summary:
+      'The Federal Constitutional Court ruled on Tuesday that the judiciary has no lawful authority to direct the legislature to enact specific legislation, as lawmaking is the legislature\u2019s exclusive domain. Justice Muhammad Karim Khan Agha said such directions can only be given in extremely exceptional circumstances to secure a salient feature of the Constitution. The two-judge bench headed by Justice Aamer Farooq rejected a batch of 10 civil appeals against Sindh High Court orders issued between 2009 and 2011.',
+    whyItMatters:
+      'Separation of powers and the new Federal Constitutional Court are hot ISSB topics \u2014 know this ruling and the exceptional-circumstances test.',
+    source: 'Daily Times (via HT Syndication)',
+    sourceUrl:
+      'https://htsyndication.com/daily-times/article/judiciary-cannot-dictate-legislation,-fcc-rulespublished-on:-december-2,-2026-4:36-am/106616926',
+  },
+  {
+    id: 'ca-249',
+    date: '1 December 2026',
+    category: 'Sports',
+    headline: 'PCB, Emirates Cricket Board sign long-term strategic partnership',
+    summary:
+      'The Pakistan Cricket Board and the Emirates Cricket Board signed a long-term strategic partnership in Dubai on Tuesday. Pakistan will regularly hold training camps and matches for its senior, junior and developmental teams in the UAE free of cost, and the PCB has recognised the International League T20 as its designated overseas partner league in the GCC. The deal is expected to ensure regular participation of Pakistan players in the ILT20.',
+    whyItMatters:
+      'Cricket diplomacy question \u2014 know the UAE facilities access and the ILT20 partner-league status.',
+    source: 'ESPNcricinfo',
+    sourceUrl:
+      'https://www.cricinfo.com/story/pakistan-players-to-feature-in-ilt20-after-pcb-emirates-agree-strategic-partnership-1565308',
   },
 ];
