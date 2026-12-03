@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '2 December 2026';
+export const lastUpdated = '3 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3063,5 +3063,80 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'ESPNcricinfo',
     sourceUrl:
       'https://www.cricinfo.com/story/pakistan-players-to-feature-in-ilt20-after-pcb-emirates-agree-strategic-partnership-1565308',
+  },
+  {
+    id: 'ca-250',
+    date: '2 December 2026',
+    category: 'Defense',
+    headline: '16 terrorists killed in Balochistan IBOs; six ANF personnel martyred in Washuk ambush',
+    summary:
+      'Security forces killed 16 terrorists in intelligence-based operations in Chagai, Kalat and Washuk districts of Balochistan since 29 November, the ISPR said. The operations targeted hideouts of Fitna al-Hindustan and recovered improvised explosive devices, weapons and ammunition. In the Basima area of Washuk, terrorists ambushed an Anti-Narcotics Force team and martyred six personnel, after which security forces killed six attackers in a sanitisation operation.',
+    whyItMatters:
+      'A current counter-terrorism example — know the three districts, Fitna al-Hindustan and the ANF martyrdoms for security questions.',
+    source: 'ISPR (via The News Lark)',
+    sourceUrl: 'https://www.thenewslark.com/archives/27306',
+  },
+  {
+    id: 'ca-251',
+    date: '2 December 2026',
+    category: 'National',
+    headline: 'ECP announces 7 February 2027 for first phase of Punjab local government elections',
+    summary:
+      'The Election Commission of Pakistan announced 7 February 2027 as the polling date for the first phase of local government elections in Punjab, covering 21 districts and 3,161 union councils. Polls will be held for general member seats in union councils, with nomination papers to be submitted from 14 to 18 December. Scrutiny is set for 21 to 26 December, and the list of validly nominated candidates will be published on 28 December.',
+    whyItMatters:
+      'Local government and the ECP’s role are common civics questions — know the 7 February date, 21 districts and 3,161 union councils.',
+    source: 'The Pakistan Times',
+    sourceUrl:
+      'https://thepakistantimes.com.pk/ecp-announces-february-7-2027-for-first-phase-of-punjab-local-government-elections/',
+  },
+  {
+    id: 'ca-252',
+    date: '2 December 2026',
+    category: 'Economy',
+    headline: 'China and Pakistan launch first green channel at Khunjerab for farm trade',
+    summary:
+      'China and Pakistan launched their first dedicated green channel at the Khunjerab border on 1 December to speed up customs clearance of agricultural and allied products, expected to cut clearance times by about 30 percent. The first consignments — walnuts from Xinjiang and pine nuts from Pakistan — crossed in both directions under nine facilitation measures, including priority document processing. Khunjerab Customs processed 137,000 tonnes of cargo in the first ten months of the year, up 224 percent year on year.',
+    whyItMatters:
+      'A CPEC 2.0 trade question — know Khunjerab, the 30 percent faster clearance and the cargo growth figures.',
+    source: 'The Pakistan Times',
+    sourceUrl:
+      'https://thepakistantimes.com.pk/china-pakistan-launch-green-channel-to-accelerate-agricultural-trade/',
+  },
+  {
+    id: 'ca-253',
+    date: '3 December 2026',
+    category: 'International',
+    headline: 'Pakistan-US talks set for 10 December in Islamabad',
+    summary:
+      'US Under Secretary Allison Hooker will visit Islamabad next week with a high-level delegation for talks scheduled on 10 December. Foreign Secretary Asim Iftikhar will lead the Pakistani delegation, with bilateral relations, the regional situation, security and other matters of mutual interest on the agenda. Hooker is also expected to meet Pakistan’s senior leadership during the visit.',
+    whyItMatters:
+      'Pakistan-US ties are a staple interview topic — know the 10 December date, the two delegation heads and the agenda.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1452143-pakistan-us-talks-in-islamabad-on-10th',
+  },
+  {
+    id: 'ca-254',
+    date: '2 December 2026',
+    category: 'Economy',
+    headline: 'IMF and industrialists clash over tariff cuts; super tax may go in next budget',
+    summary:
+      'At the Pakistan Business Council’s Dialogue on the Economy in Islamabad, IMF Resident Representative Mahir Binici pressed for lower tariffs and genuine competition, while Lucky Group chairman Muhammad Ali Tabba warned that cutting tariffs to 5 percent or zero would collapse local manufacturing. Minister of State for Finance Bilal Azhar Kayani signalled the super tax on profitable companies could be abolished in the next budget, though no decision has been announced. The National Tariff Policy charts a path to 5 percent by 2030.',
+    whyItMatters:
+      'A growth-versus-protection debate — know both sides, the 2030 tariff target and that the super-tax end is only a signal.',
+    source: 'Daily Capital',
+    sourceUrl: 'https://dailycapital.pk/news/imf-industry-tariff-clash-super-tax-pbc-dialogue/',
+  },
+  {
+    id: 'ca-255',
+    date: '2 December 2026',
+    category: 'Economy',
+    headline: 'Pakistan and Kuwait agree to expand investment in railways',
+    summary:
+      'Pakistan and Kuwait agreed to strengthen cooperation, encourage investment and explore joint ventures to modernise Pakistan Railways after talks between Kuwaiti Ambassador Nasser Abdulrahman Jasser Al-Mutairi and Railways Minister Hanif Abbasi in Islamabad. Abbasi said Pakistan Railways earned Rs115 billion in 2025-26 against a target of Rs160 billion for the current year, and invited Kuwaiti companies to invest. The ambassador reaffirmed Kuwait’s interest in expanding economic ties, including in railways.',
+    whyItMatters:
+      'Gulf investment and infrastructure questions — know the Rs115 billion revenue, the Rs160 billion target and the joint-venture offer.',
+    source: 'The Pakistan Times',
+    sourceUrl:
+      'https://thepakistantimes.com.pk/pakistan-kuwait-agree-to-expand-cooperation-and-investment-in-railway-sector/',
   },
 ];
