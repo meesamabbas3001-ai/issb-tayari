@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '3 December 2026';
+export const lastUpdated = '4 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3138,5 +3138,82 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'The Pakistan Times',
     sourceUrl:
       'https://thepakistantimes.com.pk/pakistan-kuwait-agree-to-expand-cooperation-and-investment-in-railway-sector/',
+  },
+  {
+    id: 'ca-256',
+    date: '2 December 2026',
+    category: 'Economy',
+    headline: 'US Treasury moves to cut UBL UAE branches from dollar banking',
+    summary:
+      'The US Treasury proposed cutting the UAE branches of United Bank Limited (UBL) off from US correspondent banking, saying the branches processed over $775 million since January 2024 for companies potentially linked to Iranian shadow banking networks. The FinCEN proposal would apply only to UBL’s UAE operations and not to its business in Pakistan or elsewhere, and remains subject to a 30-day public comment period before any final decision. The Treasury also sanctioned UBL UAE employee Omer Farooq Butt for allegedly helping evade sanctions on Iran.',
+    whyItMatters:
+      'A sanctions and banking question — know the $775 million figure, that the step is still only proposed, and that Pakistan operations are expressly excluded.',
+    source: 'US Treasury',
+    sourceUrl: 'https://home.treasury.gov/news/press-releases/sb0702',
+  },
+  {
+    id: 'ca-257',
+    date: '2 December 2026',
+    category: 'International',
+    headline: 'Pakistan urges UN Security Council to halt Houthi attacks on Saudi Arabia',
+    summary:
+      'Pakistan’s Permanent Representative to the UN, Syed Haider Shah, told the Security Council on 2 December that Houthi attacks on Saudi Arabia must stop immediately and unconditionally, and reaffirmed Pakistan’s full support for the kingdom’s sovereignty and security. He also condemned threats to commercial shipping in the Red Sea and the Bab al-Mandab Strait and called for a nationwide ceasefire and a Yemeni-led political settlement in Yemen.',
+    whyItMatters:
+      'Links Pakistan diplomacy to the Makkah defence pact — know the envoy’s name, the Red Sea shipping angle and the ceasefire call.',
+    source: 'AnewZ',
+    sourceUrl:
+      'https://anewz.tv/world/world-news/27672/pakistan-calls-on-un-to-halt-houthi-attacks/news',
+  },
+  {
+    id: 'ca-258',
+    date: '3 December 2026',
+    category: 'International',
+    headline: 'PM Shehbaz to attend 18th ECO Summit in Tehran on 4 December',
+    summary:
+      'Prime Minister Shehbaz Sharif is scheduled to visit Tehran on 4 December for the 18th Summit of the Economic Cooperation Organization (ECO), the Foreign Office said on 3 December, travelling directly from Russia after talks with President Vladimir Putin. The summit, held under the theme ‘Prosperous ECO Region through Stronger Solidarity and Integration’, brings together leaders of all 10 member states, and Sharif is expected to meet Iranian President Masoud Pezeshkian on the sidelines.',
+    whyItMatters:
+      'A regional-bloc question — know ECO has 10 members, the summit theme, and that Iran is hosting its highest-level ECO gathering for the first time in 17 years.',
+    source: 'Pakistan TV',
+    sourceUrl:
+      'https://pakistantv.com/article/pm-sharif-to-attend-18th-eco-summit-in-tehran-tomorrow',
+  },
+  {
+    id: 'ca-259',
+    date: '1 December 2026',
+    category: 'National',
+    headline: 'Punjab launches Pakistan’s first automated drone response unit in Lahore',
+    summary:
+      'The Punjab Safe Cities Authority has launched Pakistan’s first automatic drone response unit, with a docking station in Lahore’s Liberty area linked to the Emergency Helpline 15 system. On a relevant call the drone takes off on its own, sends live images and video to the Safe City control room, and returns to dock for charging; it can fly for up to 55 minutes within a 10-kilometre range and carries thermal vision to detect body heat.',
+    whyItMatters:
+      'A technology-in-governance example — know the Liberty location, the Helpline 15 link and the 55-minute, 10-kilometre figures.',
+    source: 'TechJuice',
+    sourceUrl:
+      'https://www.techjuice.pk/punjab-safe-cities-unveils-first-automatic-drone-response-unit/',
+  },
+  {
+    id: 'ca-260',
+    date: '2 December 2026',
+    category: 'Sports',
+    headline: 'Shaheen Shah Afridi passes 200 first-class wickets',
+    summary:
+      'Left-arm pacer Shaheen Shah Afridi reached 200 first-class wickets on 2 December, taking five for 77 as FATA bowled Multan out for 204 in their Quaid-e-Azam Trophy Gold match at Abbottabad. It was the eighth five-wicket haul of his first-class career, a total that includes Test cricket rather than Tests alone.',
+    whyItMatters:
+      'A sports-milestone question — know the five-for-77 figures, the Abbottabad venue and that first-class wickets include Tests.',
+    source: 'KhabarWire',
+    sourceUrl:
+      'https://khabarwire.com/blog/shaheen-shah-afridi-200-first-class-wickets-2026-12-03/',
+  },
+  {
+    id: 'ca-261',
+    date: '3 December 2026',
+    category: 'Sports',
+    headline: 'Peshawar Blues reach Quaid-e-Azam Trophy Gold final',
+    summary:
+      'Peshawar Blues beat Karachi Blues by an innings and 29 runs at the National Ground in Islamabad to reach the Quaid-e-Azam Trophy Gold final with a round to spare, moving to an unassailable 139 points. Captain Mohammad Rizwan scored 120 in Peshawar’s 328, while Iftikhar Ahmed took seven for 45 in Karachi’s first innings of 123.',
+    whyItMatters:
+      'Know the innings margin, Rizwan’s century and Iftikhar’s seven-for — domestic-cricket details are common interview GK.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1452220-peshawar-blues-storm-into-quaid-e-azam-trophy-gold-final',
   },
 ];
