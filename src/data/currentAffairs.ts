@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '4 December 2026';
+export const lastUpdated = '5 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3215,5 +3215,95 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'The News',
     sourceUrl:
       'https://www.thenews.pk/print/1452220-peshawar-blues-storm-into-quaid-e-azam-trophy-gold-final',
+  },
+  {
+    id: 'ca-262',
+    date: '3 December 2026',
+    category: 'Defense',
+    headline: 'Army foils Fitna al-Khwarij infiltration attempt in Kurram’s Shaluzan sector',
+    summary:
+      'Security forces foiled an infiltration attempt by Fitna al-Khwarij terrorists from Afghanistan through the Shaluzan sector of Kurram district on 3 December. Pakistani troops targeted cross-border positions suspected of facilitating the movement with heavy weapons, reportedly damaging Afghan Taliban positions involved in supporting the attempt.',
+    whyItMatters:
+      'Border infiltration from Afghan soil is a core security topic — know the district, the sector name and Pakistan’s stated response.',
+    source: 'Khyber Chronicles',
+    sourceUrl:
+      'https://khyberchronicles.pk/pakistan-army-foils-afghanistan-based-fitna-al-khwarij-infiltration-in-kurram/',
+  },
+  {
+    id: 'ca-263',
+    date: '3 December 2026',
+    category: 'Defense',
+    headline: 'Three terrorists neutralised in Hangu intelligence-based operation',
+    summary:
+      'Security forces killed three terrorists and injured several others in an intelligence-based operation under Operation 11 Garaj in Hangu district on 3 December. The operation followed intelligence about terrorist presence in the area, after which a search and clearance operation was launched to secure the area.',
+    whyItMatters:
+      'Counter-terrorism operations in Khyber Pakhtunkhwa are regularly asked — know the operation name, district and outcome.',
+    source: 'Khyber Chronicles',
+    sourceUrl:
+      'https://khyberchronicles.pk/security-forces-neutralize-three-terrorists-in-hangu-ibo/',
+  },
+  {
+    id: 'ca-264',
+    date: '4 December 2026',
+    category: 'International',
+    headline: 'At ECO summit, PM renews offer to host US-Iran talks; Lahore named Tourism Capital 2027',
+    summary:
+      'Prime Minister Shehbaz Sharif addressed the 18th ECO Summit in Tehran on 4 December and again offered to host talks between Iran and the United States in Islamabad. He called for stronger regional connectivity through CPEC, Gwadar Port and the Islamabad-Tehran-Istanbul corridor, raised the Kashmir dispute and the Indus Waters Treaty, and announced that Lahore will be the ECO Tourism Capital for 2027 and Pakistan will host the 19th ECO Summit in 2027.',
+    whyItMatters:
+      'ECO, CPEC and Pakistan’s mediation offer are frequent interview topics — know the summit place, the corridors named and Lahore’s 2027 title.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1452550-shehbaz-invites-us-iran-to-islamabad-for-talks',
+  },
+  {
+    id: 'ca-265',
+    date: '4 December 2026',
+    category: 'International',
+    headline: 'Pakistan says expanding Russia ties will not affect EU trade or GSP+ status',
+    summary:
+      'The Foreign Office said on 4 December that Pakistan’s growing economic engagement with Russia will not affect its trade relations with the European Union or its GSP+ status. Spokesperson Sajjad Haider Khan said ties with Russia and the EU stand on their own merit and are not at the expense of any third party, days after Pakistan and Russia signed 16 agreements and MoUs during the Prime Minister’s visit.',
+    whyItMatters:
+      'Balancing Russia, EU, China and the US ties is a classic foreign-policy question — know the GSP+ point and the 16 agreements figure.',
+    source: 'Pakistan TV',
+    sourceUrl:
+      'https://pakistantv.com/article/pakistan-says-russia-ties-will-not-affect-eu-trade-relations-gsp-engagement',
+  },
+  {
+    id: 'ca-266',
+    date: '4 December 2026',
+    category: 'International',
+    headline: 'Kartarpur Corridor remains closed by India; 3,100 Sikh pilgrim visas issued, FO says',
+    summary:
+      'The Foreign Office said on 4 December that the Kartarpur Corridor remains closed because India has been unwilling to allow Sikh pilgrims to travel through the designated crossing. Pakistan issued 3,100 visas to Sikh pilgrims for recent religious observances, and more than 2,300 crossed the border and visited sacred sites across the country.',
+    whyItMatters:
+      'Kartarpur and Sikh pilgrim diplomacy test Pakistan-India relations knowledge — know who closed the corridor and the visa figures.',
+    source: 'Centreline',
+    sourceUrl:
+      'https://centreline.com.pk/2026/12/04/troop-deployment-in-saudi-arabia-aimed-at-supporting-kingdoms-self-defence-fo/',
+  },
+  {
+    id: 'ca-267',
+    date: '4 December 2026',
+    category: 'International',
+    headline: 'Pakistan condemns Houthi cruise missile attack on Riyadh; several injured by debris',
+    summary:
+      'Pakistan strongly condemned a Houthi cruise missile attack targeting Riyadh on 4 December, where debris from an intercepted missile struck an office tower and injured several people. Islamabad expressed full solidarity with Saudi Arabia and supported the Kingdom’s right to defend its sovereignty and territorial integrity.',
+    whyItMatters:
+      'Houthi attacks and Pakistan’s support for Saudi Arabia link directly to the Makkah defence pact — a likely group-discussion topic.',
+    source: 'Saudi Press Agency',
+    sourceUrl: 'https://www.spa.gov.sa/en/N2742928',
+  },
+  {
+    id: 'ca-268',
+    date: '4 December 2026',
+    category: 'International',
+    headline: 'Pakistan condemns denial of medical treatment to Yasin Malik in Indian custody',
+    summary:
+      'The Foreign Office on 4 December strongly condemned the denial of medical treatment to Kashmiri Hurriyat leader Yasin Malik, who remains in Indian custody. Spokesperson Sajjad Haider Khan expressed serious concern over the situation in Indian Illegally Occupied Jammu and Kashmir, alleging India has deployed more than 900,000 troops in the region.',
+    whyItMatters:
+      'Kashmir and Yasin Malik’s detention are standard interview material — know Pakistan’s stated position and the troop figure it cites.',
+    source: 'Daily Ittehad',
+    sourceUrl:
+      'https://dailyittehad.com.pk/news/2026/12/04/pm-shehbazs-russia-visit-opens-new-avenues-for-bilateral-cooperation-fo/',
   },
 ];
