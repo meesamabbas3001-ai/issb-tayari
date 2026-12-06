@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '5 December 2026';
+export const lastUpdated = '6 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3305,5 +3305,80 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'Daily Ittehad',
     sourceUrl:
       'https://dailyittehad.com.pk/news/2026/12/04/pm-shehbazs-russia-visit-opens-new-avenues-for-bilateral-cooperation-fo/',
+  },
+  {
+    id: 'ca-269',
+    date: '5 December 2026',
+    category: 'Defense',
+    headline: 'SSG rescues over 1,000 employees in Reko Diq hostage operation; seven terrorists killed',
+    summary:
+      'The ISPR said on 5 December that the Pakistan Army’s Special Services Group (SSG) concluded a hostage rescue and clearance operation at the Reko Diq mining project camp in Balochistan’s Chagai district. Terrorists of Fitna-ul-Hindustan attacked on the night of 4-5 December intending to take employees, particularly foreign nationals, hostage, and murdered three foreign employees and five Pakistanis. The SSG rescued and evacuated more than 1,000 employees without casualties among those rescued; all seven terrorists were neutralised, while one soldier embraced martyrdom.',
+    whyItMatters:
+      'Reko Diq is Pakistan’s flagship copper-gold project — interviewers ask how terrorism targets economic projects and foreign investment in Balochistan, and what the SSG does.',
+    source: 'News Pulse',
+    sourceUrl: 'https://newspulse.com.pk/en/2026/12/05/ssg-concludes-reko-diq-hostage-resc/',
+  },
+  {
+    id: 'ca-270',
+    date: '5 December 2026',
+    category: 'Defense',
+    headline: 'Armed forces pay tribute to Major Muhammad Akram Shaheed on 55th martyrdom anniversary',
+    summary:
+      'Chief of Army Staff and Chief of Defence Forces Field Marshal Syed Asim Munir, Chief of Naval Staff Admiral Naveed Ashraf, Chief of Air Staff Air Chief Marshal Zaheer Ahmed Baber Sidhu and Commander National Strategic Command General Syed Aamer Raza paid tribute to Major Muhammad Akram Shaheed, Nishan-e-Haider, on his 55th martyrdom anniversary. Commanding a company of 4 Frontier Force Regiment in the Hilli sector in the 1971 war, he destroyed three enemy tanks on 3 December 1971 and embraced martyrdom on 5 December 1971.',
+    whyItMatters:
+      'Nishan-e-Haider recipients are core ISSB general knowledge — know Major Akram’s unit (4 FF Regiment), sector (Hilli) and date of shahadat (5 December 1971).',
+    source: 'Independent News Pakistan (INP)',
+    sourceUrl:
+      'http://inp.net.pk/news-detail/pakistan/service-chiefs-pay-tribute-to-major-muhammad-akram-on-55th-martyrdom-anniversary',
+  },
+  {
+    id: 'ca-271',
+    date: '5 December 2026',
+    category: 'International',
+    headline: 'Pakistan, Saudi Arabia, Turkiye and Egypt urge dialogue at 7th R-4 meeting in Doha',
+    summary:
+      'The foreign ministers of Pakistan, Saudi Arabia, Turkiye and Egypt met in Doha on 5 December for the 7th R-4 ministerial meeting on the sidelines of the 24th Doha Forum, exchanging views on Gaza and tensions in the Gulf. Deputy Prime Minister and Foreign Minister Ishaq Dar called for intensified diplomatic efforts to de-escalate tensions through dialogue, and also met the Qatari prime minister and the Kuwaiti, Egyptian, Saudi and British counterparts.',
+    whyItMatters:
+      'Know the R-4 membership (Pakistan, Saudi Arabia, Turkiye, Egypt) and that Pakistan uses it for regional de-escalation diplomacy — a frequent interview and group-discussion topic.',
+    source: 'Islamabad Post',
+    sourceUrl:
+      'https://islamabadpost.com.pk/pakistan-saudi-arabia-turkiye-and-egypt-urges-dialogue-to-ease-regional-tensions/',
+  },
+  {
+    id: 'ca-272',
+    date: '4 December 2026',
+    category: 'International',
+    headline: 'Pakistan’s UN envoy calls for global governance and Security Council reform',
+    summary:
+      'Ambassador Syed Haider Shah, Pakistan’s Permanent Representative to the United Nations, told a “Vision China” event in New York that global governance must be reformed on representation, effectiveness, accountability and financing. He reiterated Pakistan’s support for expanding non-permanent Security Council membership while opposing additional permanent seats, and called for meaningful debt relief and full operationalisation of the Loss and Damage Fund.',
+    whyItMatters:
+      'Pakistan’s Security Council reform stance — more elected seats, no new permanent seats, against the G4 — is a standard interview question.',
+    source: 'Feature Pakistan',
+    sourceUrl: 'https://featurepakistan.com/pakistan-un-envoy-global-governance-reform-december-2026/',
+  },
+  {
+    id: 'ca-273',
+    date: '5 December 2026',
+    category: 'International',
+    headline: 'German Foreign Minister Wadephul arrives in Islamabad on official visit',
+    summary:
+      'German Foreign Minister Johann Wadephul arrived in Islamabad on 5 December for a two-day official visit at the invitation of Deputy Prime Minister and Foreign Minister Ishaq Dar. He will hold delegation-level talks at the Foreign Office to review the full range of bilateral relations, and the visit coincides with the 75th anniversary of the establishment of diplomatic relations between Pakistan and Germany in 1951.',
+    whyItMatters:
+      'Know Wadephul’s name and that Pakistan-Germany ties complete 75 years in 2026 — talks cover trade, investment and multilateral cooperation.',
+    source: 'Pakistan TV',
+    sourceUrl:
+      'https://pakistantv.com/article/german-fm-arrives-in-pakistan-explore-ways-to-strengthen-bilateral-relations',
+  },
+  {
+    id: 'ca-274',
+    date: '2 December 2026',
+    category: 'Defense',
+    headline: 'Saudi Arabia confers King Abdulaziz Medal on Naval Chief Admiral Naveed Ashraf',
+    summary:
+      'On the directives of King Salman bin Abdulaziz Al Saud, Saudi Chief of the General Staff General Fayyad Al-Ruwaili conferred the King Abdulaziz Medal of the Excellent Class on Chief of the Naval Staff Admiral Naveed Ashraf in Riyadh on 2 December. The ISPR described it as Saudi Arabia’s highest military award, presented during the naval chief’s official visit to the kingdom in recognition of longstanding defence relations between the two countries.',
+    whyItMatters:
+      'Know the Chief of Naval Staff’s name (Admiral Naveed Ashraf) and that Pakistan-Saudi defence ties now extend across all three services, including naval cooperation.',
+    source: 'Saudi Press Agency',
+    sourceUrl: 'https://www.spa.gov.sa/en/N2741529',
   },
 ];
