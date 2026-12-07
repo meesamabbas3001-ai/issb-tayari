@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '6 December 2026';
+export const lastUpdated = '7 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3380,5 +3380,65 @@ export const currentAffairs: CurrentAffair[] = [
       'Know the Chief of Naval Staff’s name (Admiral Naveed Ashraf) and that Pakistan-Saudi defence ties now extend across all three services, including naval cooperation.',
     source: 'Saudi Press Agency',
     sourceUrl: 'https://www.spa.gov.sa/en/N2741529',
+  },
+  {
+    id: 'ca-275',
+    date: '6 December 2026',
+    category: 'Defense',
+    headline: 'Interior Minister accuses RAW of masterminding Reko Diq attack',
+    summary:
+      'Interior Minister Mohsin Naqvi said on 6 December that he had no doubt India’s intelligence agency RAW was behind the attack on the Reko Diq copper and gold mining project camp in Balochistan, and that Pakistan had evidence to support the accusation. He said intercepted communications showed the attackers were in touch with a handler during the assault, and that a RAW representative had met militant commanders in Kandahar in August. Militants killed eight hostages, including one Australian and two South Africans; security forces killed all seven attackers and rescued 1,693 people, while one soldier was also killed.',
+    whyItMatters:
+      'A live example of Pakistan blaming external sponsorship for terrorism — know the official claim, the evidence cited, and India’s denial for interview and group discussion.',
+    source: 'Associated Press',
+    sourceUrl: 'https://www.wuot.org/2026-12-06/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack',
+  },
+  {
+    id: 'ca-276',
+    date: '4 December 2026',
+    category: 'Defense',
+    headline: 'FO says Saudi troop deployment will not affect Pakistan’s role as regional mediator',
+    summary:
+      'Foreign Office spokesperson Sajjad Haider Khan said on 4 December that Pakistan’s deployment of troops to Saudi Arabia under the Makkah defence pact would not affect Islamabad’s role as a facilitator of regional dialogue. He said the deployment was defensive in nature, grounded in the right of self-defence under Article 51 of the UN Charter, and was not directed against any third country. The troops will perform their assigned duties within Saudi territory under agreed defence cooperation frameworks.',
+    whyItMatters:
+      'Know the Makkah defence pact, why Pakistani troops are in Saudi Arabia, and how the Foreign Office frames it — a likely question on Pakistan–Saudi defence ties.',
+    source: 'The Pakistan Times',
+    sourceUrl: 'https://thepakistantimes.com.pk/pakistans-troop-deployment-to-saudi-arabia-will-not-affect-regional-mediation-role-fo/',
+  },
+  {
+    id: 'ca-277',
+    date: '6 December 2026',
+    category: 'National',
+    headline: 'Parliament to vote on extending governor’s rule in Khyber Pakhtunkhwa on 8 December',
+    summary:
+      'President Asif Ali Zardari has summoned a joint sitting of Parliament for 8 December to consider extending governor’s rule in Khyber Pakhtunkhwa by two months, taking effect from 11 December. The federal government imposed governor’s rule and an emergency in the province on 11 October, saying the provincial government had disengaged from counterterrorism efforts. The government says the emergency will continue until terrorism is completely eliminated.',
+    whyItMatters:
+      'Governor’s rule is a core constitutional topic — know when it was imposed, why, and what Parliament must approve to extend it.',
+    source: 'Pakhtun Digital',
+    sourceUrl: 'https://pakhtundigital.com/key-parliamentary-session-set-to-decide-kps-political-future/',
+  },
+  {
+    id: 'ca-278',
+    date: '6 December 2026',
+    category: 'International',
+    headline: 'Pakistan seeks German support for GSP+ status and action against terror networks',
+    summary:
+      'Deputy Prime Minister and Foreign Minister Ishaq Dar on 6 December asked Germany to support Pakistan’s continued access to the EU’s GSP+ trade scheme and to back action against terrorist organisations, their sponsors and overseas networks. He was speaking at a joint press conference in Islamabad with German Foreign Minister Johann Wadephul, whose visit marks 75 years of Pakistan–Germany diplomatic relations. Dar also proposed a comprehensive agreement on skilled labour mobility and sought easier visas for Pakistani students.',
+    whyItMatters:
+      'GSP+ gives Pakistani exports, especially textiles, lower tariffs in the EU — know why it matters for trade, jobs and foreign exchange.',
+    source: 'Pakistan TV',
+    sourceUrl: 'https://pakistantv.com/article/pakistan-fm-says-india-sponsored-reko-diq-terrorist-attack-urges-eu-action-on-terror-networks',
+  },
+  {
+    id: 'ca-279',
+    date: '6 December 2026',
+    category: 'Defense',
+    headline: 'Field Marshal Munir urges Germany to back action against terror networks',
+    summary:
+      'Chief of Defence Forces Field Marshal Asim Munir met German Foreign Minister Johann Wadephul in Rawalpindi on 6 December and urged Germany to support action against terrorist organisations, their sponsors and overseas networks. The ISPR said the two sides reaffirmed Pakistan’s commitment to strengthening bilateral defence and security cooperation. Wadephul also held delegation-level talks with Deputy Prime Minister Ishaq Dar in Islamabad during his two-day visit to Pakistan.',
+    whyItMatters:
+      'Know the Chief of Defence Forces by name and role, and that Pakistan is pressing European partners on terrorism after the Reko Diq attack.',
+    source: 'Europe Says',
+    sourceUrl: 'https://www.europesays.com/germany/143425/',
   },
 ];
