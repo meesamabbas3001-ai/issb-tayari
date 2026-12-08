@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '7 December 2026';
+export const lastUpdated = '8 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3440,5 +3440,53 @@ export const currentAffairs: CurrentAffair[] = [
       'Know the Chief of Defence Forces by name and role, and that Pakistan is pressing European partners on terrorism after the Reko Diq attack.',
     source: 'Europe Says',
     sourceUrl: 'https://www.europesays.com/germany/143425/',
+  },
+  {
+    id: 'ca-280',
+    date: '7 December 2026',
+    category: 'International',
+    headline: 'Pakistan and US to resume political dialogue on 10 December after nearly a decade',
+    summary:
+      'Pakistan and the United States will hold face-to-face political consultations in Islamabad on 10 December, the first at this level in nearly a decade, Dawn reported. The US side will be led by Under Secretary of State for Political Affairs Allison Hooker and the Pakistani side by Foreign Secretary Asim Iftikhar Ahmad. The talks are expected to cover political and strategic relations, regional security and economic cooperation, with the Reko Diq mining project and Iran also expected to come up.',
+    whyItMatters:
+      'A landmark reset in Pak-US relations — know the date, the two delegation leaders and the expected agenda for interview questions on foreign policy.',
+    source: 'Dawn',
+    sourceUrl: 'https://www.dawn.com/news/2049530',
+  },
+  {
+    id: 'ca-281',
+    date: '7 December 2026',
+    category: 'National',
+    headline: 'Parliament condemns Reko Diq attack; government says it was planned in Afghanistan',
+    summary:
+      'The National Assembly and the Senate unanimously adopted resolutions condemning the 4 December terrorist attack on the Reko Diq mining project in Balochistan, which killed eight people including three foreign nationals. The resolutions accused India of sponsoring terrorism against Pakistan and urged the United Nations and the international community to act against cross-border terrorism. Minister of State for Interior Talal Chaudhry told the Senate the attack had been planned in Afghanistan and aimed at foreign workers to shake investor confidence.',
+    whyItMatters:
+      'Parliament speaking with one voice on a security issue is a strong group-discussion point — know what each house resolved and what the government claimed about planning and sponsorship.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1453063-na-senate-seek-global-action-against-terror-elements-behind-reko-diq-attack-not-to-go-unpunished-pm',
+  },
+  {
+    id: 'ca-282',
+    date: '6 December 2026',
+    category: 'International',
+    headline: 'Pakistan presses for Taliban accountability on counter-terrorism at Doha meeting',
+    summary:
+      'At a meeting of special representatives on Afghanistan in Doha on 6 December, Pakistan’s Special Representative Mohammad Sadiq Khan urged the international community to hold the Taliban to their counter-terrorism commitments with specific and verifiable measures. Pakistan proposed a dedicated counter-terrorism working group, a full list of the Taliban’s commitments and a mechanism to check compliance and border management. The call came days after a UN monitoring report said between 6,000 and 7,000 TTP members were present in Afghanistan.',
+    whyItMatters:
+      'Know Pakistan’s Doha proposal by name — a counter-terrorism working group — and the UN figure on TTP presence for questions on Afghan policy.',
+    source: 'ABNA',
+    sourceUrl: 'https://en.abna24.com/news/1898755/Pakistan-at-Doha-Meeting-Called-for-Taliban-s-Accountability',
+  },
+  {
+    id: 'ca-283',
+    date: '4 December 2026',
+    category: 'National',
+    headline: 'UNESCO adds four Sindh sites to World Heritage Tentative List; Pakistan total now 41',
+    summary:
+      'UNESCO’s World Heritage Centre has added four historical sites in Sindh to its World Heritage Tentative List, taking Pakistan’s total on the list to 41. The new sites are the Jamia Mosque of Khudabad in Dadu, the Khudabad Monuments at Hala in Matiari, the Tomb of Mian Ghulam Shah Kalhoro and the Tombs of the Talpur Mirs. Pakistan’s Permanent Delegate to UNESCO, Ambassador Mumtaz Zahra Baloch, welcomed the decision as an important achievement for the country’s cultural diplomacy.',
+    whyItMatters:
+      'Heritage and cultural diplomacy can come up in general knowledge — know the four new sites, all in Sindh, and that the Tentative List is the step before full World Heritage nomination.',
+    source: 'The Standard',
+    sourceUrl: 'https://thestandard.com.pk/pakistan-adds-four-new-sites-to-world-heritage-tentative-list/',
   },
 ];
