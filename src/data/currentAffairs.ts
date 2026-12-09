@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '8 December 2026';
+export const lastUpdated = '9 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3488,5 +3488,53 @@ export const currentAffairs: CurrentAffair[] = [
       'Heritage and cultural diplomacy can come up in general knowledge — know the four new sites, all in Sindh, and that the Tentative List is the step before full World Heritage nomination.',
     source: 'The Standard',
     sourceUrl: 'https://thestandard.com.pk/pakistan-adds-four-new-sites-to-world-heritage-tentative-list/',
+  },
+  {
+    id: 'ca-284',
+    date: '8 December 2026',
+    category: 'Defense',
+    headline: 'Eleven terrorists killed, four soldiers martyred in Kurram border operation',
+    summary:
+      'Security forces killed 11 terrorists, including ringleader Mukaram Khan, in a 24-hour engagement along the Pakistan-Afghanistan border in Kurram, the ISPR said on 8 December. Troops detected the movement of a group of Fitna al-Khwarij terrorists on the night of 6–7 December and fought them for more than 24 hours; Mukaram Khan carried a Rs15 million bounty. Four soldiers embraced martyrdom — Lance Naik Riaz Hussain, Lance Naik Insha Ullah Khan, Lance Naik Farman Ullah and Sepoy Saqib Khan — and a sanitisation operation is under way in the area.',
+    whyItMatters:
+      'Know the names of the martyrs and the ringleader — interviewers often ask about the latest operations and the terms Fitna al-Khwarij and Azm-e-Istehkam.',
+    source: 'Islamabad Post',
+    sourceUrl: 'https://islamabadpost.com.pk/four-soldiers-martyred-during-24-hour-kurram-firefight-ispr/',
+  },
+  {
+    id: 'ca-285',
+    date: '9 December 2026',
+    category: 'Defense',
+    headline: 'Afghanistan launches retaliatory airstrikes on Balochistan after Pakistani strikes',
+    summary:
+      'Afghanistan’s Defence Ministry said its forces carried out airstrikes in Balochistan’s Nushki area late on 8 December, targeting a facility linked to Pakistan’s ISI, and claimed 24 Pakistani intelligence and military personnel were killed or wounded. The strikes followed Pakistani airstrikes in Afghanistan on Monday night, which Pakistan said killed more than three dozen militants linked to the 4 December Reko Diq attack. Reuters said it could not independently confirm the Afghan claims, and Pakistan’s military had not immediately commented.',
+    whyItMatters:
+      'A fast-moving Pakistan-Afghanistan escalation — a likely interview topic; note the claims are unverified and the sequence of events matters more than the numbers.',
+    source: 'HK Businesswire (Reuters)',
+    sourceUrl: 'https://hkbusinesswire.com/afghan-strikes-target-pakistan-intelligence-site/',
+  },
+  {
+    id: 'ca-286',
+    date: '9 December 2026',
+    category: 'International',
+    headline: 'Pakistan, Australia strengthen security cooperation after Reko Diq attack',
+    summary:
+      'Deputy Prime Minister and Foreign Minister Ishaq Dar spoke by phone with Australian Foreign Minister Penny Wong after the 4 December terrorist attack on the Reko Diq mining camp, which killed eight people including Australian national Shane Hudson. Dar conveyed condolences and reaffirmed Pakistan’s commitment to the safety of foreign nationals and investment projects, while Wong condemned the attack and thanked Pakistan’s leadership for visiting the Australian High Commission in Islamabad.',
+    whyItMatters:
+      'Shows how a security incident becomes a diplomatic issue — know the Reko Diq link, the Australian victim’s name and why protecting foreign workers matters for investment.',
+    source: 'The Tribune International',
+    sourceUrl: 'https://thetribuneinternational.com/pakistan-and-australia-strengthen-security-cooperation-after-deadly-reko-diq-attack/',
+  },
+  {
+    id: 'ca-287',
+    date: '8 December 2026',
+    category: 'Sports',
+    headline: 'PCB allows extra direct signings for PSL 12 to attract star overseas players',
+    summary:
+      'The PCB decided on 8 December to allow PSL franchises additional direct signings for the 12th edition of the league, after a meeting chaired by chairman Mohsin Naqvi with PSL CEO Salman Naseer and franchise owners. Six of eight franchises had already used the first direct-signing window, with Australian all-rounder Matthew Short the costliest at Rs91.5 million for RawalPindiz. Player retentions close on 13 January 2027, the auction is on 23 January and PSL 12 runs from 18 March to 2 May 2027.',
+    whyItMatters:
+      'Sports GK with dates — know the PSL 12 schedule, the auction date and the most expensive direct signing for questions on Pakistan cricket.',
+    source: 'Karakurum Times',
+    sourceUrl: 'https://www.karakurum.com.pk/sport/pcb-allows-more-direct-signings-psl-12-franchise-meeting-mohsin-naqvi/',
   },
 ];
