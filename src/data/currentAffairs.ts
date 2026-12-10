@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '9 December 2026';
+export const lastUpdated = '10 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3536,5 +3536,65 @@ export const currentAffairs: CurrentAffair[] = [
       'Sports GK with dates — know the PSL 12 schedule, the auction date and the most expensive direct signing for questions on Pakistan cricket.',
     source: 'Karakurum Times',
     sourceUrl: 'https://www.karakurum.com.pk/sport/pcb-allows-more-direct-signings-psl-12-franchise-meeting-mohsin-naqvi/',
+  },
+  {
+    id: 'ca-288',
+    date: '9 December 2026',
+    category: 'International',
+    headline: 'PM tells US envoy Reko Diq probe points to Afghanistan-based terrorists',
+    summary:
+      'Prime Minister Shehbaz Sharif told visiting US Under Secretary of State Allison Hooker on 9 December that initial investigations into the Reko Diq attack point to foreign elements and terrorist groups operating from Afghanistan. He thanked the US for condemning the attack, urged closer counterterrorism cooperation, and repeated Pakistan’s offer to facilitate further US-Iran exchanges under the Islamabad MoU. Hooker also met Chief of Defence Forces Field Marshal Asim Munir at GHQ to discuss regional security and counterterrorism.',
+    whyItMatters:
+      'Pakistan-US counterterrorism talks plus the US-Iran mediation role — a strong group-discussion topic on diplomacy and security.',
+    source: 'Centreline',
+    sourceUrl: 'https://centreline.com.pk/2026/12/09/initial-probe-points-to-afghanistan-based-terrorists-involvement-in-reko-diq-attack-pm-tells-us-diplomat/',
+  },
+  {
+    id: 'ca-289',
+    date: '8 December 2026',
+    category: 'National',
+    headline: 'Parliament extends governor’s rule in Khyber Pakhtunkhwa until 11 February 2027',
+    summary:
+      'Parliament’s joint sitting voted on 8 December to extend federal rule in Khyber Pakhtunkhwa for two more months, until 11 February 2027, under Article 234 of the Constitution. Governor Faisal Karim Kundi continues to run the province’s executive administration while the provincial assembly stays in place. The government cited improved security figures, while the opposition called the move unconstitutional.',
+    whyItMatters:
+      'A live constitutional case — know Article 234, the two-month extension rule and the six-month limit for interview and group-discussion questions.',
+    source: 'Asia Daily',
+    sourceUrl: 'https://asiadaily.org/news/22521/',
+  },
+  {
+    id: 'ca-290',
+    date: '9 December 2026',
+    category: 'Economy',
+    headline: 'Pakistan, ADB sign $500 million climate and disaster resilience loan',
+    summary:
+      'Pakistan and the Asian Development Bank signed a $500 million loan agreement on 9 December under the Climate and Disaster Resilience Enhancement Programme. The money is a Contingent Disaster Financing Facility, so it can be drawn quickly after a disaster is declared, and it is split evenly between $250 million concessional and $250 million ordinary capital resources. It is Pakistan’s first such contingent disaster financing arrangement.',
+    whyItMatters:
+      'Know what contingent disaster financing means and why a climate-vulnerable country needs rapid-access funds — a likely economy question.',
+    source: 'PK Revenue',
+    sourceUrl: 'https://pkrevenue.com/pakistan-adb-500-million-climate-disaster-resilience-loan/',
+  },
+  {
+    id: 'ca-291',
+    date: '9 December 2026',
+    category: 'Sports',
+    headline: 'Pakistan U19 seal 2-0 series win over England U19',
+    summary:
+      'Pakistan Under-19 beat England Under-19 by 119 runs in the third Youth ODI at Rawalpindi on 9 December to clinch the three-match series 2-0. Debutant Hammad Asif scored 82 as Pakistan posted 270 for nine, and Mohammad Sayyam took five wickets for 47 as England were bowled out for 151. The first match was washed out and Pakistan won the second by five wickets.',
+    whyItMatters:
+      'A recent Pakistan sporting win with names and figures — the kind of detail interviewers ask in sports GK.',
+    source: 'Cricket World',
+    sourceUrl: 'https://www.cricketworld.com/mohammad-sayyam-takes-five-as-pakistan-u19-seal-2-0-series-win/114711.htm',
+  },
+  {
+    id: 'ca-292',
+    date: '9 December 2026',
+    category: 'Sports',
+    headline: 'Sialkot Blues reach Quaid-e-Azam Trophy final after Multan win',
+    summary:
+      'Sialkot Blues beat Multan by five wickets on 9 December to reach the Quaid-e-Azam Trophy Gold final, recovering from 57 for five to chase 130 at the Shoaib Akhtar Cricket Stadium in Rawalpindi. They will face Peshawar Blues in the final from 13 to 17 December at the same ground.',
+    whyItMatters:
+      'Pakistan’s premier first-class competition — know the finalists and the final dates for sports GK.',
+    source: 'Feature Pakistan',
+    sourceUrl: 'https://featurepakistan.com/sialkot-blues-beat-multan-quaid-trophy-final-december-2026/',
   },
 ];
