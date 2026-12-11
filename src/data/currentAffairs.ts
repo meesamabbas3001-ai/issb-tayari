@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '10 December 2026';
+export const lastUpdated = '11 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3596,5 +3596,65 @@ export const currentAffairs: CurrentAffair[] = [
       'Pakistan’s premier first-class competition — know the finalists and the final dates for sports GK.',
     source: 'Feature Pakistan',
     sourceUrl: 'https://featurepakistan.com/sialkot-blues-beat-multan-quaid-trophy-final-december-2026/',
+  },
+  {
+    id: 'ca-293',
+    date: '10 December 2026',
+    category: 'International',
+    headline: 'Pakistan, US hold first political consultations in a decade',
+    summary:
+      'Pakistan and the United States held Bilateral Political Consultations in Islamabad on 10 December, the first formal political dialogue at this level in nearly ten years. The Pakistani delegation was led by Foreign Secretary Asim Iftikhar Ahmad and the US side by Under Secretary of State Allison Hooker. The talks covered trade, investment, energy, critical minerals, counterterrorism and regional stability, and both sides agreed to keep the dialogue going through regular institutional mechanisms.',
+    whyItMatters:
+      'A landmark reset in Pak-US relations — know the date, the two delegation leaders and the agenda for interview questions on foreign policy.',
+    source: 'Ministry of Foreign Affairs',
+    sourceUrl: 'https://www.mofa.gov.pk/press-releases/bilateral-political-consultations-between-pakistan-and-the-us',
+  },
+  {
+    id: 'ca-294',
+    date: '9 December 2026',
+    category: 'International',
+    headline: 'Pakistan seeks safeguards against unilateral suspension of water treaties at UN conference',
+    summary:
+      'At the UN Water Conference in Abu Dhabi, Pakistan asked for international safeguards so that no country can suspend a transboundary water treaty on its own. Climate Change Minister Musadik Malik made the appeal in Pakistan’s national statement on 9 December, and Foreign Office official Faisal Hayat Khan used Pakistan’s right of reply to call India’s decision to hold the Indus Waters Treaty in abeyance a breach of international law. Both pointed to the Court of Arbitration’s award of 31 August 2026, which found the treaty remains fully in force.',
+    whyItMatters:
+      'The Indus Waters Treaty and the Court of Arbitration ruling are favourite interview topics — know Pakistan’s position and what it asked the UN conference to record.',
+    source: 'AnewZ',
+    sourceUrl: 'https://anewz.tv/region/south-asia/27991/pakistan-seeks-safeguards-for-shared-rivers-at-un-talks/news',
+  },
+  {
+    id: 'ca-295',
+    date: '10 December 2026',
+    category: 'Defense',
+    headline: 'Four terrorists killed, nine abducted policemen recovered in Orakzai',
+    summary:
+      'Four terrorists were killed and two policemen injured when a large group attacked the Garaj police checkpost in Orakzai district on the night of 8–9 December. Officials said between 40 and 45 attackers from Fitna al-Khawarij stormed the post, and the 14 policemen on duty fought back for about 40 minutes. The attackers abducted nine policemen, who were later recovered safely after local tribal elders negotiated their release.',
+    whyItMatters:
+      'Know the sequence — attack, resistance, abduction, negotiated release — and the term Fitna al-Khawarij for questions on the security situation in Khyber Pakhtunkhwa.',
+    source: 'Findivoza (Dawn)',
+    sourceUrl: 'https://findivoza.com/four-militants-killed-and-nine-abducted-policemen-freed-after-orakzai-checkpost-attack/',
+  },
+  {
+    id: 'ca-296',
+    date: '11 December 2026',
+    category: 'Economy',
+    headline: 'Pakistan holds first open LPG auction to end quota system',
+    summary:
+      'Pakistan began selling locally produced LPG through open auction on 11 December, replacing the old quota system under which a few companies controlled supplies. All companies licensed by the Oil and Gas Regulatory Authority can take part, and the auction is held in the presence of media representatives. State-owned producers OGDCL, PPL and PARCO have issued tenders under the new system, and the difference between the auction price and the production price will go to the Prime Minister’s Fund for relief to poor people.',
+    whyItMatters:
+      'A live economic reform — know why the quota system was replaced, who runs the auction and where the extra money goes for economy questions.',
+    source: 'Findivoza (ARY News)',
+    sourceUrl: 'https://findivoza.com/pakistan-holds-open-lpg-auction-today-to-end-quota-system-but-higher-prices-are-feared/',
+  },
+  {
+    id: 'ca-297',
+    date: '10 December 2026',
+    category: 'International',
+    headline: 'Dar says Pakistan used global uncertainty to push regional peace',
+    summary:
+      'Deputy Prime Minister and Foreign Minister Ishaq Dar said Pakistan has used a period of global uncertainty to strengthen its economy and promote peace in the region. Speaking at the closing session of the Islamabad Conclave on 10 December, he said Pakistan helped bring the United States and Iran to the negotiating table directly for the first time in 47 years, leading to the Islamabad Memorandum of Understanding of 18 June 2026. He also said Pakistan should raise its exports to at least $60 billion and called for policy continuity on the economy and counterterrorism.',
+    whyItMatters:
+      'Pakistan’s mediation role and the Islamabad MoU are strong group-discussion topics — know the claim, the date of the MoU and the $60 billion export target.',
+    source: 'Lead Pakistan',
+    sourceUrl: 'https://leadpakistan.com.pk/news/pakistan-turns-global-uncertainty-into-opening-for-regional-peace/',
   },
 ];
