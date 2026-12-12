@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '11 December 2026';
+export const lastUpdated = '12 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3656,5 +3656,78 @@ export const currentAffairs: CurrentAffair[] = [
       'Pakistan’s mediation role and the Islamabad MoU are strong group-discussion topics — know the claim, the date of the MoU and the $60 billion export target.',
     source: 'Lead Pakistan',
     sourceUrl: 'https://leadpakistan.com.pk/news/pakistan-turns-global-uncertainty-into-opening-for-regional-peace/',
+  },
+
+  {
+    id: 'ca-298',
+    date: '11 December 2026',
+    category: 'Economy',
+    headline: 'IMF approves about $1.2 billion for Pakistan after two programme reviews',
+    summary:
+      'The IMF Executive Board completed the fourth review of Pakistan’s Extended Fund Facility and the third review of its Resilience and Sustainability Facility, allowing Pakistan to draw about $1 billion and $205 million respectively. Total disbursements under the two programmes will reach around $6 billion. The Fund noted 3.7 percent growth in FY26 and reserves of $21.5 billion by end-September, while warning that economic risks remain high.',
+    whyItMatters:
+      'A key economy topic for interview and group discussion — know the EFF and RSF names, the $1.2 billion figure and why reforms are still demanded.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/story/1453763-imf-unlocks-12bn-in-funding-for-pakistan-after-approving-two-programme-reviews',
+  },
+  {
+    id: 'ca-299',
+    date: '11 December 2026',
+    category: 'International',
+    headline: 'Pakistan, UK hold inaugural political dialogue and pledge stronger counterterrorism cooperation',
+    summary:
+      'Pakistan and the United Kingdom held their first Bilateral Political Dialogue in Islamabad on 10 December and agreed to strengthen counterterrorism cooperation through information sharing, capacity building and coordination at multilateral forums. The UK condemned the recent attack on the Reko Diq mining project in Balochistan. Both sides agreed to make the dialogue an annual mechanism, with the next round in London in 2027.',
+    whyItMatters:
+      'Useful for foreign-policy questions — know this was the inaugural dialogue, its counterterrorism focus and the 2027 London round.',
+    source: 'Islamabad Post',
+    sourceUrl: 'https://islamabadpost.com.pk/pakistan-uk-pledge-stronger-counterterrorism-cooperation-at-inaugural-political-dialogue/',
+  },
+  {
+    id: 'ca-300',
+    date: '11 December 2026',
+    category: 'Economy',
+    headline: 'Exports to Afghanistan fall by over $1.3 billion amid border closure, Senate told',
+    summary:
+      'The Commerce Ministry told the Senate that Pakistan’s exports to Afghanistan fell by $1.3035 billion between October 2025 and October 2026 compared with the previous year, following the closure of key border crossings. No bilateral trade moved through Chaman, Badini and other routes this fiscal year, while only 330 containers worth $19.1 million passed through Torkham. The ministry said reopening the border is a foreign-policy and national-security decision.',
+    whyItMatters:
+      'Shows the economic cost of the Afghan border closure — a strong group-discussion point linking trade, security and border communities.',
+    source: 'CGN Today',
+    sourceUrl: 'https://cgntoday.com/news.php?slug=pakistans-exports-to-afghanistan-fall-by-over-13-billion-amid-border-closure&lang=en',
+  },
+  {
+    id: 'ca-301',
+    date: '11 December 2026',
+    category: 'Defense',
+    headline: 'KP Police report fall in security incidents and suicide attacks',
+    summary:
+      'Khyber Pakhtunkhwa Police reported that the monthly average of security incidents fell from 108 to 97 between 11 October and 3 December, while security-related fatalities declined by 41 percent and suicide and vehicle-borne bomb attacks fell by 69 percent. The Counter Terrorism Department conducted 604 intelligence-based operations between 1 October and 3 December. Attacks targeting police, however, increased during the same period.',
+    whyItMatters:
+      'Balanced security data for lecturette and interview — quote both the improvement and the rise in attacks on police, not one side only.',
+    source: 'The News',
+    sourceUrl: 'https://e.thenews.pk/detail?id=525616',
+  },
+  {
+    id: 'ca-302',
+    date: '10 December 2026',
+    category: 'International',
+    headline: 'Pakistan tells UN Security Council it reserves right to self-defence',
+    summary:
+      'At a UN Security Council meeting on Afghanistan on 10 December, Pakistan’s Permanent Representative Syed Haider Shah urged the Taliban authorities to take concrete and verifiable action against militant groups operating from Afghan territory. He said more than 4,700 Pakistanis had been killed in terrorist attacks emanating from Afghanistan over the past three years. Pakistan, he said, reserves the right to defend itself to protect its citizens and economic interests.',
+    whyItMatters:
+      'Central to Pakistan-Afghanistan relations questions — know the envoy’s name, the 4,700 figure and the self-defence position.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/story/1453617-pakistan-calls-for-action-against-militant-networks-in-afghanistan',
+  },
+  {
+    id: 'ca-303',
+    date: '11 December 2026',
+    category: 'Defense',
+    headline: 'Interior Minister tells US that 25 militant groups operate from Afghanistan',
+    summary:
+      'Interior Minister Mohsin Naqvi told visiting US Under Secretary of State Allison Hooker on 11 December that 25 militant organisations were operating from Afghanistan, naming the banned BLA and TTP among them. He warned that closer cooperation among these groups could threaten security beyond the region and urged international action. The two sides also agreed to improve law-enforcement coordination against transnational crimes.',
+    whyItMatters:
+      'Links Pakistan-US ties with counterterrorism — know the 25-groups claim is Pakistan’s official position and who it was conveyed to.',
+    source: 'The Upload Article',
+    sourceUrl: 'https://theuploadarticle.org/naqvi-warns-us-25-militant-groups-afghanistan-december-11/',
   },
 ];
