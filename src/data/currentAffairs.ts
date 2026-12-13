@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '12 December 2026';
+export const lastUpdated = '13 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3729,5 +3729,65 @@ export const currentAffairs: CurrentAffair[] = [
       'Links Pakistan-US ties with counterterrorism — know the 25-groups claim is Pakistan’s official position and who it was conveyed to.',
     source: 'The Upload Article',
     sourceUrl: 'https://theuploadarticle.org/naqvi-warns-us-25-militant-groups-afghanistan-december-11/',
+  },
+  {
+    id: 'ca-304',
+    date: '12 December 2026',
+    category: 'National',
+    headline: 'CDWP clears Rs268.1 billion development package, sends three big projects to ECNEC',
+    summary:
+      'The Central Development Working Party cleared 20 development projects worth Rs268.1 billion at a meeting in Islamabad chaired by Planning Minister Ahsan Iqbal. It approved 17 projects costing Rs45.7 billion, including security infrastructure in Khyber Pakhtunkhwa and Balochistan, and recommended three larger projects worth Rs222.4 billion to the Executive Committee of the National Economic Council. The biggest recommended scheme is the revised CASA-1000 transmission line linking Tajikistan and Pakistan, costing Rs117.5 billion.',
+    whyItMatters:
+      'Know what CDWP and ECNEC do, and that clearance is not final approval for the three biggest projects — a useful distinction in economy and governance questions.',
+    source: 'KhabarWire',
+    sourceUrl: 'https://khabarwire.com/blog/cdwp-268bn-development-projects-ecnec-2026-12-13/',
+  },
+  {
+    id: 'ca-305',
+    date: '12 December 2026',
+    category: 'National',
+    headline: 'Final nationwide polio campaign of 2026 begins for over 45 million children',
+    summary:
+      'Pakistan launched its final nationwide polio vaccination campaign of 2026 on 12 December, running to 18 December across 167 districts. More than 400,000 frontline workers will go door to door to give oral polio drops to over 45 million children under five, with Vitamin A for eligible children. The drive is being held at the same time as a campaign in Afghanistan, the other country where wild poliovirus remains endemic.',
+    whyItMatters:
+      'Polio eradication is a classic national-issue topic — know the campaign dates, the 45 million target and why synchronisation with Afghanistan matters.',
+    source: 'Pakistan Polio Eradication Initiative',
+    sourceUrl: 'https://www.poliofreepakistan.gov.pk/media-room/media-releases/2749-pakistan-to-launch-final-nationwide-polio-vaccination-campaign-of-2026-from-12-december-to-protect-45-million-children',
+  },
+  {
+    id: 'ca-306',
+    date: '12 December 2026',
+    category: 'Economy',
+    headline: 'Petrol cut to Rs313 and diesel to Rs328 a litre until 14 December',
+    summary:
+      'The Oil and Gas Regulatory Authority cut petrol by Rs2 to Rs313 per litre and high-speed diesel by Rs4 to Rs328 per litre, effective from 12 December until 14 December. The reduction was notified late on 11 December and was linked to softer international oil prices under the near-daily pricing mechanism. Diesel is widely used in transport and agriculture, so its price affects the cost of moving goods.',
+    whyItMatters:
+      'Fuel prices connect global oil markets with inflation at home — be ready to explain OGRA, the daily pricing mechanism and the effect on transport costs.',
+    source: 'National Courier',
+    sourceUrl: 'https://nationalcourier.pk/2026/12/12/petrol-rs313-diesel-rs328-december-12-14-ogra/',
+  },
+  {
+    id: 'ca-307',
+    date: '11 December 2026',
+    category: 'Defense',
+    headline: 'Afghan border crossings to stay closed until security improves, Senate told',
+    summary:
+      'Parliamentary Affairs Minister Tariq Fazal Chaudhry told the Senate that Pakistan will keep its border crossings with Afghanistan, including those in Balochistan, closed until the security situation improves. He linked the closure to terrorism and cross-border infiltration, while acknowledging the harm to bilateral trade. Pakistan closed the crossings in October 2025 and has repeatedly asked the Taliban authorities to act against militant sanctuaries.',
+    whyItMatters:
+      'A key Pakistan-Afghanistan question — present the security reason and the trade cost together, in a balanced way, for group discussion.',
+    source: 'The Sun Report',
+    sourceUrl: 'https://thesunreport.com/article/pakistan-to-keep-afghan-border-crossings-shut-until-security-improves-573826/',
+  },
+  {
+    id: 'ca-308',
+    date: '11 December 2026',
+    category: 'Sports',
+    headline: 'Pakistan Women U19 beat Thailand by 86 runs in Asia Cup opener',
+    summary:
+      'Pakistan opened the ACC Women’s U19 Asia Cup in Dubai with an 86-run win over Thailand on 11 December. Aqsa Habib scored an unbeaten 47 from 29 balls as Pakistan posted 139 for seven, and Rozina Akram took three wickets for 12 runs as Thailand were restricted to 53 for eight. Aqsa was named player of the match.',
+    whyItMatters:
+      'A recent Pakistan sporting result with names and figures — useful detail for sports GK and for showing awareness of women’s cricket.',
+    source: 'Cricket World',
+    sourceUrl: 'https://www.cricketworld.com/aqsa-habib-powers-pakistan-to-86-run-win-in-women-s-u19-asia-cup-opener/114742.htm',
   },
 ];
