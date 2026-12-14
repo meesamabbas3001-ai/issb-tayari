@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '13 December 2026';
+export const lastUpdated = '14 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3789,5 +3789,89 @@ export const currentAffairs: CurrentAffair[] = [
       'A recent Pakistan sporting result with names and figures — useful detail for sports GK and for showing awareness of women’s cricket.',
     source: 'Cricket World',
     sourceUrl: 'https://www.cricketworld.com/aqsa-habib-powers-pakistan-to-86-run-win-in-women-s-u19-asia-cup-opener/114742.htm',
+  },
+  {
+    id: 'ca-309',
+    date: '12 December 2026',
+    category: 'Defense',
+    headline: 'Eight soldiers and a civilian killed in Lasbela convoy ambush, BLA claims attack',
+    summary:
+      'Militants ambushed a military convoy in Lasbela district of Balochistan on Saturday, killing eight soldiers and a civilian and wounding eight other soldiers and two civilians, AFP reported citing security officials. The Balochistan Liberation Army claimed responsibility for the attack. It came days after the 4 December attack on the Reko Diq mining project in the same province.',
+    whyItMatters:
+      'Balochistan security is a major interview and group-discussion topic — link the Lasbela ambush with the Reko Diq attack and the threat to economic projects and convoys.',
+    source: 'The Daily Jagran (AFP)',
+    sourceUrl: 'https://www.thedailyjagran.com/world/news/balochistan-ambush-kills-eight-pakistani-soldiers-days-after-reko-diq-mine-attack-10339688',
+  },
+  {
+    id: 'ca-310',
+    date: '13 December 2026',
+    category: 'Defense',
+    headline: 'Six militants, including a key commander, killed in KP operations',
+    summary:
+      'Security forces killed six militants in separate operations in Khyber Pakhtunkhwa under the Azm-e-Istehkam vision, security sources said on 13 December. In the Dadam sector of North Waziristan, forces foiled an infiltration attempt from across the Pakistan-Afghanistan border and killed Fitna al-Khawarij commander Mujeeb-ur-Rehman. Five more militants were killed in the Krapa area of Kohat, where their hideouts were destroyed.',
+    whyItMatters:
+      'Know Azm-e-Istehkam, the Dadam infiltration attempt and why cross-border militancy from Afghanistan is central to Pakistan’s security questions.',
+    source: 'CGN Today',
+    sourceUrl: 'https://cgntoday.com/news.php?slug=six-militants-killed-in-security-operations-across-kp-including-key-fitna-al-khawarij-commander&lang=en',
+  },
+  {
+    id: 'ca-311',
+    date: '13 December 2026',
+    category: 'Defense',
+    headline: 'Two CTD head constables killed in Shangla during polio campaign',
+    summary:
+      'Two Counter Terrorism Department head constables, Fazal Hadi and Mujeeb Khan, were shot dead in the Kabalgram area of Shangla district on Sunday while monitoring security for the nationwide polio campaign. Police cordoned off the area and began a search for the attackers, who had not been named. The polio drive runs from 12 to 18 December and aims to reach more than 45 million children across 167 districts.',
+    whyItMatters:
+      'Links counterterrorism with a national health challenge — be ready to explain why polio teams and their security staff are targeted.',
+    source: 'khabr.pk',
+    sourceUrl: 'https://khabr.pk/en/news/two-ctd-head-constables-killed-shangla-polio-campaign',
+  },
+  {
+    id: 'ca-312',
+    date: '13 December 2026',
+    category: 'International',
+    headline: 'Pakistan, US agree to hold regular annual political consultations',
+    summary:
+      'Pakistan and the United States have agreed to develop a mechanism for regular political consultations on an annual basis, Pakistan’s Ambassador to the US, Dr Rizwan Saeed Sheikh, told The News on Sunday. The understanding was reached during US Under Secretary of State Allison Hooker’s visit to Islamabad last week. Talks focused on counterterrorism and economic cooperation, and both sides expressed concern over militant groups operating from safe havens in Afghanistan.',
+    whyItMatters:
+      'Pakistan-US relations are a frequent interview topic — know the annual consultation mechanism, Hooker’s visit and the shared concern over Afghan safe havens.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1454232-pakistan-us-agree-on-regular-political-engagement',
+  },
+  {
+    id: 'ca-313',
+    date: '13 December 2026',
+    category: 'International',
+    headline: 'Dr Richard Montgomery to replace Jane Marriott as British high commissioner',
+    summary:
+      'The United Kingdom has appointed Dr Richard Montgomery as its next high commissioner to Pakistan, replacing Jane Marriott, who will move to another diplomatic post. Montgomery will take up the appointment in January 2027. Marriott, who took up her assignment in Islamabad in July 2023, was the first woman to serve as the UK’s high commissioner to Pakistan.',
+    whyItMatters:
+      'Diplomatic appointments are common GK questions — know both names, the January 2027 handover and Marriott’s first-woman distinction.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1454224-richard-montgomery-new-uk-hc-to-pakistan',
+  },
+  {
+    id: 'ca-314',
+    date: '12 December 2026',
+    category: 'National',
+    headline: 'Pakistan presents National Health Compact at Tokyo UHC forum',
+    summary:
+      'Pakistan presented its National Health Compact at the Universal Health Coverage Forum in Tokyo on 12 December, with Federal Health Minister Syed Mustafa Kamal reaffirming the aim of healthcare for all citizens without financial hardship. The Compact’s four pillars are integrated primary healthcare, sustainable health, digital health and innovation, and health workforce development. Pakistan aims to raise its UHC coverage index to 70 by 2030 and reduce out-of-pocket health expenditure to 40 percent.',
+    whyItMatters:
+      'Health is a core national-issue topic — know the Compact, its four pillars and the 2030 targets for lecturette and interview.',
+    source: 'Ministry of Foreign Affairs',
+    sourceUrl: 'https://www.mofa.gov.pk/press-releases/federal-health-minister-syed-mustafa-kamal-participates-in-uhc-high-level-forum-in-tokyo?mission=tokyo',
+  },
+  {
+    id: 'ca-315',
+    date: '13 December 2026',
+    category: 'Economy',
+    headline: 'Balochistan CM hopes Reko Diq operations resume within a year',
+    summary:
+      'Balochistan Chief Minister Sarfraz Bugti said on 13 December that the province would succeed in reassuring Barrick Gold and restoring Reko Diq operations within a year. He said the federal government is in contact with the company over security and the provincial government will soon hold talks to review the security memorandum of understanding. Bugti said security forces had saved more than 1,500 lives during the 4-5 December attack on the project camp.',
+    whyItMatters:
+      'Reko Diq links minerals, foreign investment and security — know Barrick Gold, the security MoU review and the one-year resumption hope.',
+    source: 'PakistanPoint',
+    sourceUrl: 'https://www.pakistanpoint.com/en/story/2310665/barrick-golds-reko-diq-operations-to-resume-within-a.html',
   },
 ];
