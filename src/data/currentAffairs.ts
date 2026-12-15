@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '14 December 2026';
+export const lastUpdated = '15 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3873,5 +3873,65 @@ export const currentAffairs: CurrentAffair[] = [
       'Reko Diq links minerals, foreign investment and security — know Barrick Gold, the security MoU review and the one-year resumption hope.',
     source: 'PakistanPoint',
     sourceUrl: 'https://www.pakistanpoint.com/en/story/2310665/barrick-golds-reko-diq-operations-to-resume-within-a.html',
+  },
+  {
+    id: 'ca-316',
+    date: '14 December 2026',
+    category: 'Defense',
+    headline: 'CDF Munir stresses army-police synergy against terrorism at Peshawar Corps HQ',
+    summary:
+      'Field Marshal Syed Asim Munir, Chief of Army Staff and Chief of Defence Forces, visited Corps Headquarters Peshawar on 14 December and was briefed on the security situation, intelligence-based operations and operational preparedness in Khyber Pakhtunkhwa. According to ISPR, he said close coordination and synergy among the Pakistan Army, police and other law enforcement agencies remain critical to countering terrorist threats. He also stressed sustained vigilance, robust intelligence sharing and proactive security measures.',
+    whyItMatters:
+      'A ready-made answer on how Pakistan fights terrorism — joint army, police and LEA coordination, not the army alone.',
+    source: 'Sabah News (ISPR statement)',
+    sourceUrl: 'https://sabahnews.net/english/news/close-coordination-and-synergy-among-the-pak-army-police-and-all-other-leas-remain-critical-to-countering-terrorist-threats-field-marshal/',
+  },
+  {
+    id: 'ca-317',
+    date: '14 December 2026',
+    category: 'National',
+    headline: 'Federal Apex Committee reviews KP security; 362 militants killed in two months, officials say',
+    summary:
+      'Prime Minister Shehbaz Sharif chaired a Federal Apex Committee meeting at Governor House Peshawar on 14 December to review security, governance and development in Khyber Pakhtunkhwa two months after governor’s rule was imposed. Adviser to the Governor on Information Samar Haroon Bilour said terrorist incidents had declined significantly and 362 militants had been killed in joint operations by the Pakistan Army, police and Counter-Terrorism Department. She also said 706 ghost employees had been dismissed from government departments.',
+    whyItMatters:
+      'KP security and governor’s rule are hot GD topics — know the Apex Committee, the 362 figure and who reported it.',
+    source: 'Lead Pakistan',
+    sourceUrl: 'https://leadpakistan.com.pk/news/kp-govt-to-ensure-implementation-of-apex-committee-decisions-samar-bilour/',
+  },
+  {
+    id: 'ca-318',
+    date: '14 December 2026',
+    category: 'International',
+    headline: 'Chinese envoy condemns Reko Diq attack, reaffirms support for Pakistan counterterrorism',
+    summary:
+      'Chinese Ambassador Jiang Zaidong called on Deputy Prime Minister and Foreign Minister Ishaq Dar at the Ministry of Foreign Affairs on 14 December. The two sides discussed bilateral cooperation, coordination in multilateral fora and regional developments. Ambassador Jiang condemned the terrorist attack on the Reko Diq mining project and reaffirmed China’s continued support for Pakistan’s counter-terrorism efforts, while Dar thanked China for its solidarity.',
+    whyItMatters:
+      'Shows the all-weather partnership in action — link China ties, CPEC-era investment security and counterterrorism in one answer.',
+    source: 'Press Information Department',
+    sourceUrl: 'https://pid.gov.pk/site/press_detail/35257',
+  },
+  {
+    id: 'ca-319',
+    date: '13 December 2026',
+    category: 'International',
+    headline: 'Pakistan, Egypt coordinate ahead of R4 and R4+E4 meetings in Berlin',
+    summary:
+      'Deputy Prime Minister and Foreign Minister Ishaq Dar spoke by telephone with Egyptian Foreign Minister Badr Abdelatty about regional developments ahead of the R4 and R4+E4 meetings scheduled in Berlin. The R4 brings together Pakistan, Egypt, Saudi Arabia and Turkiye, while the E4 adds France, Germany, Italy and the United Kingdom. Abdelatty also repeated President Abdel Fattah el-Sisi’s invitation for Prime Minister Shehbaz Sharif to visit Egypt, with the visit being arranged for 2027.',
+    whyItMatters:
+      'R4 and R4+E4 are new-format names interviewers may test — know the member countries and the Berlin meeting.',
+    source: 'Shafaqna Pakistan (Express Tribune)',
+    sourceUrl: 'https://pakistan.shafaqna.com/EN/344466',
+  },
+  {
+    id: 'ca-320',
+    date: '15 December 2026',
+    category: 'Economy',
+    headline: 'Petrol cut to Rs311 and diesel to Rs323 a litre for 15 December',
+    summary:
+      'The Oil and Gas Regulatory Authority cut the ex-depot price of petrol by Rs2 to Rs311 a litre and high-speed diesel by Rs5 to Rs323 a litre for 15 December. The regulator linked the reductions to global market developments, Platts pricing, premiums and incidental costs based on a seven-day rolling average. Government levies and fixed profit margins remain unchanged.',
+    whyItMatters:
+      'Fuel prices feed inflation and transport costs — a simple, current example for any economy lecturette.',
+    source: 'Business Recorder (via PSX)',
+    sourceUrl: 'https://psx.org.pk/news/petrol-price-cut-by-rs2-hsds-by-rs5-2716609',
   },
 ];
