@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '15 December 2026';
+export const lastUpdated = '16 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -3933,5 +3933,82 @@ export const currentAffairs: CurrentAffair[] = [
       'Fuel prices feed inflation and transport costs — a simple, current example for any economy lecturette.',
     source: 'Business Recorder (via PSX)',
     sourceUrl: 'https://psx.org.pk/news/petrol-price-cut-by-rs2-hsds-by-rs5-2716609',
+  },
+  {
+    id: 'ca-321',
+    date: '15 December 2026',
+    category: 'Defense',
+    headline: 'Pasni attack: 10 civilians and a soldier martyred, six terrorists killed',
+    summary:
+      'Security forces killed six terrorists, including a woman, during a clearance operation in Pasni tehsil of Gwadar district on 15 December, ISPR said. The attackers then opened indiscriminate fire on civilians on the Coastal Highway, martyring ten people and injuring three others, and damaged a bank and several vehicles. Sepoy Mushtaq, 25, from Sharda Valley in Azad Jammu and Kashmir, embraced shahadat, while four soldiers including an officer were injured; ISPR said the Azm-e-Istehkam counter-terrorism campaign would continue at full pace.',
+    whyItMatters:
+      'Balochistan security is a likely GD topic — know Pasni, Gwadar, Azm-e-Istehkam and speak about civilian martyrs with respect.',
+    source: 'Daily The Province (ISPR statement)',
+    sourceUrl: 'https://dailytheprovince.com/six-terrorists-killed-in-gwadar-operation-ispr/',
+  },
+  {
+    id: 'ca-322',
+    date: '15 December 2026',
+    category: 'Defense',
+    headline: 'Pakistan Army concludes its first-ever drone competition',
+    summary:
+      'The first Pakistan Army drone competition, held from 1 to 15 December, concluded on 15 December with Field Marshal Syed Asim Munir, COAS and CDF, presenting awards to the winning teams. ISPR said drone operators, manufacturers and technical teams tested indigenous unmanned aerial systems, counter-drone technology, swarm operations and loitering munitions under realistic battlefield conditions. The military called it a significant step towards tactical proficiency in modern drone warfare.',
+    whyItMatters:
+      'Modern warfare means drones — know UAS, counter-UAS, swarms and loitering munitions, and that the systems shown were indigenous.',
+    source: 'Daily Times',
+    sourceUrl:
+      'https://dailytimespk.com/pakistan-army-concludes-first-drone-competition-showcases-indigenous-uas-capabilities/',
+  },
+  {
+    id: 'ca-323',
+    date: '14 December 2026',
+    category: 'International',
+    headline: 'Pakistan, Iran, China and Russia agree more frequent Afghan consultations',
+    summary:
+      'Special representatives of Pakistan, Iran, China and Russia met in Tehran on 14 December as the Quadrilateral Contact Group on Afghanistan and agreed to strengthen regional coordination and consult more often. Pakistan, represented by Ambassador Mohammad Sadiq, urged the Taliban administration to take concrete and verifiable action against militant groups operating from Afghan territory. The Taliban administration was not represented at the talks.',
+    whyItMatters:
+      'Afghanistan policy is core interview material — know the four Quadrilateral Contact Group members and Pakistan’s demand for verifiable action.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/story/1454348-at-tehran-meeting-pakistan-calls-for-crackdown-on-militant-groups-in-afghanistan',
+  },
+  {
+    id: 'ca-324',
+    date: '15 December 2026',
+    category: 'International',
+    headline: 'Pakistan sends 30th Gaza relief consignment; total aid reaches 2,927 tonnes',
+    summary:
+      'The National Disaster Management Authority dispatched 100 tonnes of relief supplies for Gaza on 15 December on Prime Minister Shehbaz Sharif’s directives, in collaboration with Alkhidmat Foundation. The special flight from Lahore carried ready-to-eat food, tents and tarpaulins for families hit by severe weather and displacement. With this 30th consignment, Pakistan’s total humanitarian assistance to Palestine has reached 2,927 tonnes.',
+    whyItMatters:
+      'Palestine questions need facts, not slogans — know NDMA, the 30th consignment and the 2,927-tonne total.',
+    source: 'WE News',
+    sourceUrl:
+      'https://wenewsenglish.com/pakistan-sends-30th-gaza-aid-shipment-as-humanitarian-assistance-reaches-2927-tonnes/',
+  },
+  {
+    id: 'ca-325',
+    date: '16 December 2026',
+    category: 'National',
+    headline: 'Nation marks 12th anniversary of APS Peshawar tragedy',
+    summary:
+      'Pakistan marked twelve years since the 16 December 2014 terrorist attack on Army Public School Peshawar, in which children, teachers and staff were martyred. President Asif Ali Zardari said the attack united the nation against violent extremism and called for sustained, coordinated implementation of the National Action Plan. Prime Minister Shehbaz Sharif reaffirmed that complete eradication of terrorism remains the nation’s top priority.',
+    whyItMatters:
+      'Every ISSB candidate must know APS Peshawar, 16 December 2014 and the National Action Plan that followed — answer with respect and resolve.',
+    source: 'Lead Pakistan',
+    sourceUrl:
+      'https://leadpakistan.com.pk/news/president-pays-tribute-to-aps-martyrs-on-12th-anniversary-of-peshawar-tragedy/',
+  },
+  {
+    id: 'ca-326',
+    date: '15 December 2026',
+    category: 'Economy',
+    headline: 'BISP quarterly payment to rise to Rs18,000 from January 2027',
+    summary:
+      'Federal Minister Syed Imran Ahmed Shah told the Senate on 15 December that quarterly Benazir Income Support Programme payments will rise from Rs14,500 to Rs18,000 from January 2027. He said 10.2 million beneficiaries would receive assistance through digital wallets, with around eight million SIM cards already issued so women need not stand in long queues. The payment had earlier risen from Rs10,000 to Rs13,500 and then Rs14,500.',
+    whyItMatters:
+      'Social protection is a favourite national-issue topic — know BISP, the Rs18,000 quarterly figure and the digital-wallet shift.',
+    source: 'PakistanPoint',
+    sourceUrl:
+      'https://www.pakistanpoint.com/en/story/2312208/bisp-quarterly-payment-to-rise-to-rs18000-from-january.html',
   },
 ];
