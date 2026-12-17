@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '16 December 2026';
+export const lastUpdated = '17 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4010,5 +4010,82 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'PakistanPoint',
     sourceUrl:
       'https://www.pakistanpoint.com/en/story/2312208/bisp-quarterly-payment-to-rise-to-rs18000-from-january.html',
+  },
+  {
+    id: 'ca-327',
+    date: '16 December 2026',
+    category: 'Defense',
+    headline: 'Eleven terrorists killed in North Waziristan intelligence-based operation',
+    summary:
+      'Security forces killed 11 terrorists of Fitna al-Khawarij in an intelligence-based operation in the Datta Khel area of North Waziristan, ISPR said on 16 December. The operation on 15 December was part of sustained operations around Mir Ali and Tappi, and weapons and ammunition were recovered. ISPR said sanitisation operations would continue under the Azm-e-Istehkam counter-terrorism campaign.',
+    whyItMatters:
+      'Know the terms IBO, Fitna al-Khawarij and Azm-e-Istehkam — counter-terrorism operations are a core ISSB interview and lecturette topic.',
+    source: 'Lead Pakistan',
+    sourceUrl:
+      'https://leadpakistan.com.pk/news/11-terrorists-killed-in-north-waziristan/',
+  },
+  {
+    id: 'ca-328',
+    date: '16 December 2026',
+    category: 'International',
+    headline: 'Ishaq Dar leaves for Berlin for R4 and R4+E4 ministerial meetings',
+    summary:
+      'Deputy Prime Minister and Foreign Minister Ishaq Dar departed for Berlin for Regional Four (R4) and R4+E4 ministerial meetings on 17 and 18 December, the Foreign Office said. The R4 — Pakistan, Saudi Arabia, Türkiye and Egypt — will meet first, then hold a second joint session with France, Germany, Italy and the United Kingdom. The talks will focus on Middle East developments and stronger diplomatic coordination.',
+    whyItMatters:
+      'Memorise the R4 and E4 memberships — Pakistan’s mediation diplomacy is a likely group-discussion and interview subject.',
+    source: 'Pakistan TV',
+    sourceUrl: 'https://pakistantv.com/article/r4-e4-berlinmeeting',
+  },
+  {
+    id: 'ca-329',
+    date: '16 December 2026',
+    category: 'Economy',
+    headline: 'State Bank receives about $1.2 billion from IMF under two programmes',
+    summary:
+      'The State Bank of Pakistan said it received SDR 913.8 million, about $1.2 billion, from the IMF on 15 December under the Extended Fund Facility and the Resilience and Sustainability Facility. The amount will appear in foreign exchange reserves for the week ending 18 December. Total disbursements under the two arrangements have now reached around $6 billion.',
+    whyItMatters:
+      'Be ready to explain EFF, RSF and why reserves matter — IMF programme questions are standard in ISSB current-affairs rounds.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/story/1454643-sbp-receives-12bn-from-imf-under-two-loan-programmes',
+  },
+  {
+    id: 'ca-330',
+    date: '16 December 2026',
+    category: 'National',
+    headline: 'PM Shehbaz and Bilawal agree to take national matters forward by consensus',
+    summary:
+      'Prime Minister Muhammad Shehbaz Sharif met PPP Chairman Bilawal Bhutto Zardari at the Prime Minister’s House on 16 December to discuss national and political matters. The Prime Minister’s Office said consultation on major national issues would continue and matters would be taken forward through consensus. The meeting came amid debate over proposals for new provinces, on which the PPP conveyed its reservations.',
+    whyItMatters:
+      'The new-provinces debate tests balanced views — present arguments for and against administrative units without partisan language.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1454799-bilawal-led-delegation-meets-shehbaz-ppp-given-no-assurance-on-new-provinces-sana',
+  },
+  {
+    id: 'ca-331',
+    date: '17 December 2026',
+    category: 'Economy',
+    headline: 'Petrol cut to Rs306 and diesel to Rs315 a litre from 17 December',
+    summary:
+      'The federal government reduced petrol by Rs5 to Rs306 a litre and high-speed diesel by Rs4 to Rs315 a litre, under an OGRA notification effective 17 December. The regulator said the revised ex-depot prices follow the petroleum pricing mechanism approved by the government. OGRA now publishes daily petroleum prices so international oil movements pass to consumers more quickly.',
+    whyItMatters:
+      'Fuel prices link inflation, transport costs and OGRA’s role — a practical economy topic for lecturettes.',
+    source: 'Lead Pakistan',
+    sourceUrl:
+      'https://leadpakistan.com.pk/news/govt-reduces-petrol-price-by-rs5-per-litre-diesel-by-rs4/',
+  },
+  {
+    id: 'ca-332',
+    date: '15 December 2026',
+    category: 'Sports',
+    headline: 'Fatima Sana stars as Pakistan women beat West Indies in first ODI',
+    summary:
+      'Pakistan captain Fatima Sana took 3 for 47 and scored an unbeaten 77 as Pakistan beat West Indies by five wickets in the first ODI in Roseau on 15 December. Chasing 242, Pakistan recovered through an unbroken 130-run sixth-wicket stand between Sana and Najiha Alvi, who made 62 not out. The win gave Pakistan a 1-0 lead in the three-match series.',
+    whyItMatters:
+      'Women’s cricket achievements show leadership under pressure — useful, positive material for interview and group discussion.',
+    source: 'ESPNcricinfo',
+    sourceUrl:
+      'https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report',
   },
 ];
