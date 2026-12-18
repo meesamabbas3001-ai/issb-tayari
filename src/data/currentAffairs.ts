@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '17 December 2026';
+export const lastUpdated = '18 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4087,5 +4087,95 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'ESPNcricinfo',
     sourceUrl:
       'https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report',
+  },
+  {
+    id: 'ca-333',
+    date: '17 December 2026',
+    category: 'Defense',
+    headline: 'CDF Munir stresses indigenous defence production at Karachi Shipyard',
+    summary:
+      'Chief of Defence Forces and Chief of Army Staff Field Marshal Asim Munir visited Karachi Shipyard and Engineering Works and Malir Industrial Park on 16 December, ISPR said. He was briefed on shipbuilding, submarine construction and repair work, and stressed indigenous defence production, inter-services synergy and technological advancement. At Malir, he joined the groundbreaking of the first 100 industrial units in the 2,190-acre park.',
+    whyItMatters:
+      'Self-reliance in defence production and jointness between services are classic ISSB interview and lecturette themes — know KSEW and the CDF role.',
+    source: 'The News Lark',
+    sourceUrl: 'https://www.thenewslark.com/archives/27667',
+  },
+  {
+    id: 'ca-334',
+    date: '17 December 2026',
+    category: 'International',
+    headline: 'UN General Assembly adopts Pakistan self-determination resolution by consensus',
+    summary:
+      'The UN General Assembly adopted by consensus Pakistan’s resolution on the universal realisation of the right of peoples to self-determination during its 81st session, the Foreign Office said. The text reaffirms the right of peoples under colonial rule, foreign occupation and alien domination to decide their political status. Islamabad said the principle remains relevant to Jammu and Kashmir and Palestine.',
+    whyItMatters:
+      'Kashmir and Palestine questions must cite the UN Charter and self-determination principle calmly, with facts rather than slogans.',
+    source: 'The Diplomatic Insight',
+    sourceUrl:
+      'https://thediplomaticinsight.com/general-assembly-adopts-pakistan-sponsored-resolution-right-self-determination/',
+  },
+  {
+    id: 'ca-335',
+    date: '17 December 2026',
+    category: 'International',
+    headline: 'Pakistan and China hold sixth maritime cooperation dialogue',
+    summary:
+      'Pakistan and China reaffirmed stronger maritime cooperation at the sixth round of their dialogue on maritime cooperation, calling it a key pillar of their All-Weather Strategic Cooperative Partnership. The talks covered maritime security, port development, marine ecology, disaster prevention and marine science and technology. Both sides agreed to hold the seventh round in China in 2027.',
+    whyItMatters:
+      'Pakistan-China ties go beyond CPEC roads — be ready to discuss Gwadar, ports and Indian Ocean maritime security.',
+    source: 'Daily Ittehad',
+    sourceUrl:
+      'https://dailyittehad.com.pk/news/2026/12/17/pakistan-china-reaffirm-commitment-to-strengthening-maritime-cooperation/',
+  },
+  {
+    id: 'ca-336',
+    date: '17 December 2026',
+    category: 'National',
+    headline: 'Federal Constitutional Court suspends Punjab local polls schedule',
+    summary:
+      'The Federal Constitutional Court suspended the Election Commission schedule for the first phase of Punjab local government elections, which had set polling for 7 February 2027 in 21 districts and 3,161 union councils. A two-member bench headed by Chief Justice Amin-ud-Din Khan heard a petition arguing the Punjab Local Government Act 2025 does not devolve real political, administrative and financial powers as Article 140A requires. Notices were issued to the attorney general and advocate general Punjab.',
+    whyItMatters:
+      'Local government and Article 140A are core civics for ISSB — explain devolution in balanced, non-partisan words.',
+    source: 'Voicepk.net',
+    sourceUrl:
+      'https://en.voicepk.net/2026/12/fcc-suspends-punjab-local-government-poll-schedule/',
+  },
+  {
+    id: 'ca-337',
+    date: '17 December 2026',
+    category: 'National',
+    headline: 'Support framework for terror victims notified, IHC told',
+    summary:
+      'The Interior Ministry told the Islamabad High Court that the Policy Framework for Support Package to Persons Martyred or Injured in Terrorism-Related Incidents, 2026 was notified on 14 December after cabinet approval. The court directed Islamabad’s chief commissioner to complete verified victim data and the ministry to process compensation cases immediately once it is received. Compliance reports are due by the next hearing on 23 December.',
+    whyItMatters:
+      'Caring for martyrs’ families and victims is part of national resolve — know how the state formalises that support.',
+    source: 'The Sun Report',
+    sourceUrl:
+      'https://thesunreport.com/article/ihc-directs-action-on-framework-for-terror-victims-compensation-615619/',
+  },
+  {
+    id: 'ca-338',
+    date: '17 December 2026',
+    category: 'Economy',
+    headline: 'IMF and State Bank call for reforms to lift foreign investment',
+    summary:
+      'An IMF official told the 26th Zahid Husain Memorial Lecture at the State Bank that tax incentives alone will not close Pakistan’s foreign investment gap, and fiscal discipline and institutions matter more. Governor Jameel Ahmad said foreign capital is needed to expand productive capacity, create jobs and diversify exports. Net FDI was $1.13 billion in the first five months of fiscal 2027, while the FDI stock equals 8.9 percent of GDP against a peer median of 24 percent.',
+    whyItMatters:
+      'FDI, exports and structural reform are standard economy topics — link investment to jobs and foreign exchange, not just loans.',
+    source: 'Independent Pakistan',
+    sourceUrl:
+      'https://independent-pakistan.com/news/imf-says-tax-breaks-wont-fix-pakistans-foreign-investment-gap/',
+  },
+  {
+    id: 'ca-339',
+    date: '17 December 2026',
+    category: 'International',
+    headline: 'Dar and Miliband discuss next UN secretary-general selection',
+    summary:
+      'Deputy Prime Minister and Foreign Minister Ishaq Dar discussed the election of the next UN secretary-general with British Foreign Secretary Ed Miliband, the Foreign Office said. The talks came amid Security Council deadlock over a successor to Antonio Guterres, whose term ends on 31 December. Both sides stressed continued consultations and close coordination at the United Nations.',
+    whyItMatters:
+      'Know how the UN secretary-general is chosen and Pakistan’s current Security Council role — a likely current-affairs question.',
+    source: 'TerraMonitor',
+    sourceUrl:
+      'https://terramonitor.org/article/1778/dpm-dar-ed-miliband-discuss-next-un-chief-selection',
   },
 ];
