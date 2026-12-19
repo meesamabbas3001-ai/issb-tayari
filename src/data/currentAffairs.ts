@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '18 December 2026';
+export const lastUpdated = '19 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4177,5 +4177,95 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'TerraMonitor',
     sourceUrl:
       'https://terramonitor.org/article/1778/dpm-dar-ed-miliband-discuss-next-un-chief-selection',
+  },
+  {
+    id: 'ca-340',
+    date: '18 December 2026',
+    category: 'Defense',
+    headline: 'CDF Munir reviews readiness at Karachi Corps and Hyderabad Garrison',
+    summary:
+      'Chief of Defence Forces and Chief of Army Staff Field Marshal Asim Munir visited Headquarters Karachi Corps and met officers and troops at Hyderabad Garrison on 17 December, ISPR said. He was briefed on the security environment and operational preparedness, and praised coordination between the armed forces, police and law enforcement agencies. He stressed combat readiness, high training standards and discipline.',
+    whyItMatters:
+      'Know the CDF role and why joint coordination between army, police and civil agencies matters for internal security — a likely interview theme.',
+    source: 'South Asian Wire',
+    sourceUrl:
+      'https://southasianwire.com/wire/2026/12/18/cdf-munir-stresses-combat-readiness-high-training-standards-during-karachi-hyderabad-visits',
+  },
+  {
+    id: 'ca-341',
+    date: '18 December 2026',
+    category: 'International',
+    headline: 'R4 and E4 ministers in Berlin call for safe Hormuz and Bab al-Mandab navigation',
+    summary:
+      'The foreign ministers of the R4 — Pakistan, Türkiye, Egypt and Saudi Arabia — and the E4 — France, Germany, Italy and the United Kingdom — met in Berlin on 18 December for their second joint meeting. Their statement backed diplomacy to prevent Gulf escalation and called for free, safe navigation through the Strait of Hormuz and Bab al-Mandab, plus an end to attacks on civilian infrastructure and commercial vessels. They agreed to meet again in Egypt in early 2027.',
+    whyItMatters:
+      'Memorise R4 and E4 members and why Hormuz matters for Pakistan’s energy imports — strong group-discussion material.',
+    source: 'Republic of Türkiye Ministry of Foreign Affairs',
+    sourceUrl:
+      'https://www.mfa.gov.tr/joint-statement-of-r4-e4-berlin-18-december-2026.en.mfa',
+  },
+  {
+    id: 'ca-342',
+    date: '17 December 2026',
+    category: 'Defense',
+    headline: 'Pakistan extends airspace ban on Indian aircraft to 24 January 2027',
+    summary:
+      'The Pakistan Airports Authority issued a new Notice to Airmen on 17 December extending the ban on Indian-registered aircraft and aircraft owned, operated or leased by Indian airlines or operators until 24 January 2027. The restriction also covers military flights. Pakistan first closed its airspace to Indian aircraft on 23 April 2025 after heightened tensions following the Pahalgam attack.',
+    whyItMatters:
+      'A live Pak-India issue — know what a NOTAM is, when the ban began, and its cost in longer routes for Indian carriers.',
+    source: 'TechJuice',
+    sourceUrl: 'https://www.techjuice.pk/pakistan-extends-airspace-ban-on-indian-aircraft/',
+  },
+  {
+    id: 'ca-343',
+    date: '18 December 2026',
+    category: 'International',
+    headline: 'Pakistan warns UN settlements are making two-state solution a geographical impossibility',
+    summary:
+      'Pakistan’s Permanent Representative to the UN, Ambassador Syed Haider Shah, told the Security Council that Israeli settlement expansion and Palestinian displacement in the occupied West Bank are pushing a two-state solution towards geographical impossibility. Speaking as the Council marked ten years since Resolution 2334, he called for a complete halt to settlement activity. He also backed full implementation of Resolution 2803 and a contiguous Palestinian state with Al-Quds Al-Sharif as its capital.',
+    whyItMatters:
+      'Palestine questions need Resolution 2334, Resolution 2803 and Pakistan’s stated position — calm facts, not slogans.',
+    source: 'Islamabad Post',
+    sourceUrl:
+      'https://islamabadpost.com.pk/pakistan-warns-israeli-settlements-risk-making-mideast-two-state-solution-a-geographical-impossibility/',
+  },
+  {
+    id: 'ca-344',
+    date: '18 December 2026',
+    category: 'Defense',
+    headline: 'Security forces foil road blockade attempt in Chaghi, two terrorists killed',
+    summary:
+      'Security forces foiled an attempt by terrorists to block a road and disrupt peace in Balochistan’s Chaghi district, killing two terrorists and injuring another. The timely intervention prevented the group from creating unrest in the area. Security forces reaffirmed their resolve to maintain peace and stability in the region.',
+    whyItMatters:
+      'Balochistan security and protection of roads and development projects are recurring ISSB lecturette topics — discuss causes and solutions in balance.',
+    source: 'Khyber Chronicles',
+    sourceUrl:
+      'https://khyberchronicles.pk/security-forces-foil-terrorists-road-blockade-attempt-in-chaghi/',
+  },
+  {
+    id: 'ca-345',
+    date: '18 December 2026',
+    category: 'International',
+    headline: 'Pakistan seeks concrete world action on terrorism from Afghanistan',
+    summary:
+      'Foreign Office spokesperson Sajjad Haider Khan said a UN Security Council Monitoring Team report names the Tehreek-e-Taliban Pakistan as the most active terrorist group operating from Afghan territory, with an estimated 6,000 to 7,000 fighters, and records continued Afghan Taliban support. He asked the international community to move from concern to concrete, coordinated action. Pakistan expects credible, sustained and verifiable action from the Afghan Taliban and reserves its right to self-defence under the UN Charter, he added.',
+    whyItMatters:
+      'Know the TTP threat, the UN monitoring report and Pakistan’s self-defence position — central to Afghanistan and counter-terrorism questions.',
+    source: 'PakistanPoint',
+    sourceUrl:
+      'https://www.pakistanpoint.com/en/story/2315430/pakistan-cites-un-report-on-ttp-in-afghanistan-reserve.html',
+  },
+  {
+    id: 'ca-346',
+    date: '18 December 2026',
+    category: 'Defense',
+    headline: 'Pakistan demands real justice for attacks on UN peacekeepers',
+    summary:
+      'Pakistan told the UN Security Council that attacks on peacekeepers must lead to real investigations and prosecutions under Resolution 2823, not only paperwork. Ambassador Syed Haider Shah said accountability is about deterrence, peacekeeper safety and the credibility of UN peacekeeping. He noted more than 270,000 Pakistani peacekeepers have served under the UN flag and 183 have died in the cause of peace.',
+    whyItMatters:
+      'Pakistan’s peacekeeping record is a proud, factual answer for interviews — know the 270,000 served and 183 martyred figures.',
+    source: 'Islamabad Post',
+    sourceUrl:
+      'https://islamabadpost.com.pk/at-unsc-pakistan-demands-real-justice-for-peacekeepers-killers-ensure-safety/',
   },
 ];
