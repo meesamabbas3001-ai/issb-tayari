@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '19 December 2026';
+export const lastUpdated = '20 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4267,5 +4267,83 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'Islamabad Post',
     sourceUrl:
       'https://islamabadpost.com.pk/at-unsc-pakistan-demands-real-justice-for-peacekeepers-killers-ensure-safety/',
+  },
+  {
+    id: 'ca-347',
+    date: '19 December 2026',
+    category: 'Defense',
+    headline: 'Seven terrorists killed in Kech and Kharan operations',
+    summary:
+      'Security forces killed seven terrorists in two successive counter-terrorism operations in Balochistan. Five were killed in the mountainous area between Bodigg and Faqir Chat in Mand tehsil of Kech district, and two more in a separate targeted operation in Kharan. The operations are part of continued efforts to disrupt terrorist networks and deny them hideouts in the province.',
+    whyItMatters:
+      'Balochistan counter-terrorism and denying terrorist hideouts are frequent lecturette topics — link security with development and local peace.',
+    source: 'Khyber Chronicles',
+    sourceUrl:
+      'https://khyberchronicles.pk/balochistan-under-decisive-counterterrorism-offensive-back-to-back-operations-in-kech-and-kharan-leave-seven-terrorists-eliminated/',
+  },
+  {
+    id: 'ca-348',
+    date: '19 December 2026',
+    category: 'International',
+    headline: 'Pakistan condemns BSF firing that killed farmer near Kasur',
+    summary:
+      'The Foreign Office condemned what it called unprovoked firing by India’s Border Security Force near Kasur on 17 December, in which Aslam, a farmer from Nagar Amanpura village, was martyred. Pakistan said preliminary findings showed no evidence he was armed or had crossed the border, and rejected infiltration claims. Islamabad demanded a transparent Indian inquiry, accountability and maximum restraint by border forces.',
+    whyItMatters:
+      'Pakistan-India border tensions and protection of civilians under international law are core interview and group discussion material.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/story/1455296-pakistan-denounces-civilian-killing-in-unprovoked-indian-bsf-firing-along-kasur-border',
+  },
+  {
+    id: 'ca-349',
+    date: '19 December 2026',
+    category: 'International',
+    headline: 'Pakistan sends 100 tonnes of relief to cyclone-hit Maldives',
+    summary:
+      'Pakistan dispatched a special cargo flight carrying 100 tonnes of humanitarian relief for communities in the Maldives affected by Cyclone Kaani, which struck on 11 December. The consignment was sent by the National Disaster Management Authority with the Foreign Ministry on the prime minister’s directives. A send-off ceremony was held at Islamabad International Airport, presided over by Climate Change Minister Musadik Malik.',
+    whyItMatters:
+      'Humanitarian diplomacy and Pakistan-Maldives ties show Pakistan’s soft power — useful for foreign policy questions.',
+    source: 'South Asian Wire',
+    sourceUrl:
+      'https://southasianwire.com/wire/2026/12/19/pakistan-dispatches-100-tonnes-of-relief-to-cyclone-hit-maldives',
+  },
+  {
+    id: 'ca-350',
+    date: '19 December 2026',
+    category: 'International',
+    headline: 'Partners condemn Reko Diq attack as Pakistan steps up outreach',
+    summary:
+      'The Foreign Office said several international partners condemned the terrorist attack on the Reko Diq mining project and reaffirmed support for Pakistan’s counter-terrorism efforts. Foreign Minister Ishaq Dar spoke with counterparts from Canada, the European Union, South Africa, Australia and the United Kingdom between 5 and 9 December. Pakistan and the United States also reaffirmed sustained counter-terrorism cooperation in consultations in Islamabad on 10 December.',
+    whyItMatters:
+      'Know Reko Diq’s importance, protection of foreign investment and Pakistan’s counter-terrorism diplomacy for interview questions.',
+    source: 'South Asian Wire',
+    sourceUrl:
+      'https://southasianwire.com/wire/2026/12/19/pakistan-steps-up-diplomatic-outreach-after-reko-diq-attack-secures-international-support-fo',
+  },
+  {
+    id: 'ca-351',
+    date: '19 December 2026',
+    category: 'Economy',
+    headline: 'Prime Minister fuel relief scheme to conclude on 20 December',
+    summary:
+      'The Ministry of Information Technology and Telecommunication said the Prime Minister’s Fuel Relief Scheme would conclude on 20 December. Tokens already issued for motorcycles and rickshaws can be used until 27 December, and those for cars up to 800cc until 30 December. The ministry said the scheme, launched on 13 September amid high fuel prices, benefited 20 million families.',
+    whyItMatters:
+      'Fuel subsidies, IMF conditions and targeted relief for the poor are likely economy lecturette topics — present both relief and fiscal cost.',
+    source: 'Centreline',
+    sourceUrl:
+      'https://centreline.com.pk/2026/12/19/govt-fuel-subsidy-scheme-to-end-on-dec-20-it-ministry/',
+  },
+  {
+    id: 'ca-352',
+    date: '20 December 2026',
+    category: 'National',
+    headline: 'Pakistan commits to IMF on enhancing NAB autonomy',
+    summary:
+      'Pakistan has committed to the International Monetary Fund, under a structural benchmark, to enhance the autonomy of the National Accountability Bureau. Amendments to the NAB Ordinance are to be submitted to parliament by the end of January 2027, aimed at an open and merit-based selection process for senior management. Pakistan also committed to publishing NAB investigation and prosecution rules and annual enforcement statistics.',
+    whyItMatters:
+      'Accountability, corruption and IMF governance reforms are regular group discussion topics — know what NAB autonomy means in practice.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1455468-pakistan-commits-to-imf-on-enhancing-nab-autonomy',
   },
 ];
