@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '20 December 2026';
+export const lastUpdated = '21 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4345,5 +4345,97 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'The News',
     sourceUrl:
       'https://www.thenews.pk/print/1455468-pakistan-commits-to-imf-on-enhancing-nab-autonomy',
+  },
+
+  {
+    id: 'ca-353',
+    date: '20 December 2026',
+    category: 'Defense',
+    headline: 'Twelve Gul Bahadur militants killed in North Waziristan operation',
+    summary:
+      'Security forces killed 12 militants linked to the Gul Bahadur Group in an intelligence-based operation in the Kharkamar area of North Waziristan. The operation was launched after intelligence reports pointed to militant presence and activity in the area. Intelligence-led operations are continuing to disrupt militant networks near the Afghan border.',
+    whyItMatters:
+      'Counter-terrorism in Khyber Pakhtunkhwa, intelligence-based operations and border security are core ISSB interview topics.',
+    source: 'CGN Today',
+    sourceUrl:
+      'https://cgntoday.com/news.php?slug=12-militants-of-gul-bahadur-group-killed-in-intelligence-based-operation-in-north-waziristan&lang=en',
+  },
+  {
+    id: 'ca-354',
+    date: '20 December 2026',
+    category: 'Defense',
+    headline: 'Security forces foil infiltration attempt in Lower Kurram',
+    summary:
+      'Security forces thwarted an infiltration attempt near the Pakistan-Afghanistan border in Lower Kurram, killing three militants. The report said the group allegedly planned terrorist activity in Kurram and Kohat, and identified one of those killed as a serving Afghan Army member, though that identity has not been independently verified. Pakistan has repeatedly asked Afghan authorities to stop their territory being used for attacks on Pakistan.',
+    whyItMatters:
+      'Cross-border terrorism from Afghanistan is a likely group discussion topic — separate verified facts from unverified claims when you speak.',
+    source: 'CGN Today',
+    sourceUrl:
+      'https://cgntoday.com/news.php?slug=3-militants-killed-as-security-forces-foil-infiltration-in-lower-kurram-afghan-army-personnel-among-them&lang=en',
+  },
+  {
+    id: 'ca-355',
+    date: '20 December 2026',
+    category: 'International',
+    headline: 'Four Pakistanis killed in attack in Iran, Foreign Office says',
+    summary:
+      'The Foreign Office said four Pakistani nationals were killed and two others seriously injured in an attack in Iran’s Sistan and Baluchestan province. Pakistan’s diplomatic mission in Iran sought consular access to the injured and is coordinating their treatment and the repatriation of the victims’ remains. Islamabad called for a thorough investigation to bring those responsible to justice.',
+    whyItMatters:
+      'Protection of Pakistanis abroad and Pakistan-Iran border security are useful foreign policy points for interview preparation.',
+    source: 'Centreline',
+    sourceUrl:
+      'https://centreline.com.pk/2026/12/20/four-pakistanis-killed-in-cowardly-attack-in-irans-sistan-and-baluchestan-fo/',
+  },
+  {
+    id: 'ca-356',
+    date: '20 December 2026',
+    category: 'International',
+    headline: 'Dar concludes Berlin visit after talks with seven foreign ministers',
+    summary:
+      'Deputy Prime Minister and Foreign Minister Ishaq Dar concluded his Berlin visit after bilateral talks with the foreign ministers of Turkiye, Saudi Arabia, Egypt, Germany, France, the United Kingdom and Italy. He also took part in the R-4, R-4/E-4 and OIC-Arab League Gaza Contact Group meetings, covering Palestine, the Strait of Hormuz and Bab al-Mandab. The visit also marked 75 years of Pakistan-Germany diplomatic relations.',
+    whyItMatters:
+      'Know what the R-4 and E-4 formats are and Pakistan’s position on Gaza and maritime security for lecturette questions.',
+    source: 'PakistanPoint',
+    sourceUrl:
+      'https://www.pakistanpoint.com/en/story/2316483/ishaq-dar-ends-berlin-visit-after-meetings-with-seven-f.html',
+  },
+  {
+    id: 'ca-357',
+    date: '20 December 2026',
+    category: 'National',
+    headline: 'Psychologists to serve family and GBV courts in all 35 divisions',
+    summary:
+      'Chief Justice Yahya Afridi decided to institutionalise psychosocial support in Family Courts and Gender-Based Violence Courts across Pakistan from 1 January 2027. The Law and Justice Commission of Pakistan will finance one qualified psychologist in each of the country’s 35 administrative divisions, including Islamabad. The service is meant to give women and children counselling, emotional support and help with recovery during court proceedings.',
+    whyItMatters:
+      'Access to justice, women’s rights and judicial reform are strong group discussion topics — know the 35-division and 1 January 2027 details.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1455467-cjp-moves-to-make-justice-system-friendly-for-women-children',
+  },
+  {
+    id: 'ca-358',
+    date: '21 December 2026',
+    category: 'International',
+    headline: 'PM Shehbaz begins two-day official visit to Oman',
+    summary:
+      'Prime Minister Shehbaz Sharif began a two-day official visit to Oman on 21 December at the invitation of Sultan Haitham bin Tariq, accompanied by Foreign Minister Ishaq Dar and senior cabinet members. The visit coincides with 55 years of Pakistan-Oman diplomatic relations and includes talks on the full range of bilateral ties. The prime minister will also inaugurate the Pakistan-Oman Business Forum to strengthen trade and investment links.',
+    whyItMatters:
+      'Pakistan’s Gulf relations, trade diplomacy and the Pakistani community in Oman are useful foreign policy material.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1455683-pm-embarks-on-two-day-official-visit-to-oman-today',
+  },
+  {
+    id: 'ca-359',
+    date: '21 December 2026',
+    category: 'Economy',
+    headline: 'IMF pushes Pakistan for sweeping tax reforms',
+    summary:
+      'The IMF urged Pakistan to carry out broad tax reforms after the Tajir Dost scheme fell short of its revenue targets. Its proposals include phasing out exemptions, unifying GST administration between the federation and provinces, and gradually equalising income tax rates for salaried and non-salaried individuals. Tax revenue has risen from 10.6 to 12.6 per cent of GDP since FY24, but collections were still about Rs230 billion short by the end of November.',
+    whyItMatters:
+      'Tax base broadening, GST reform and IMF conditions are likely economy lecturette topics — present both revenue needs and public burden.',
+    source: 'The Sun Report',
+    sourceUrl:
+      'https://thesunreport.com/article/imf-pushes-govt-for-sweeping-tax-reforms-637557/',
   },
 ];
