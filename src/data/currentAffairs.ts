@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '21 December 2026';
+export const lastUpdated = '22 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4437,5 +4437,83 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'The Sun Report',
     sourceUrl:
       'https://thesunreport.com/article/imf-pushes-govt-for-sweeping-tax-reforms-637557/',
+  },
+  {
+    id: 'ca-360',
+    date: '21 December 2026',
+    category: 'Defense',
+    headline: 'Pakistan presents evidence of Indian role in Reko Diq attack',
+    summary:
+      'DG ISPR Lt Gen Ahmed Sharif Chaudhry and Foreign Secretary Asim Iftikhar Ahmad told a joint briefing in Islamabad that investigators had found concrete evidence of Indian involvement and use of Afghan soil in the 4-5 December attack on the Reko Diq mining project in Balochistan. They said the evidence, including audio intercepts, was first shared with foreign diplomats and defence attaches, and vowed that all facilitators would be brought to justice. Nine people were killed in the attack, including foreign nationals.',
+    whyItMatters:
+      'Transnational terrorism, the RAW-TTP-BLA nexus claim and Pakistan-Afghanistan tensions are very likely interview and lecturette topics — state the official position factually.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1455870-concrete-proof-of-indian-role-use-of-afghan-soil-in-reko-diq-attack-uncovered',
+  },
+  {
+    id: 'ca-361',
+    date: '21 December 2026',
+    category: 'International',
+    headline: 'Pakistan and Oman agree to expand economic and defence ties',
+    summary:
+      'Prime Minister Shehbaz Sharif and Sultan Haitham bin Tarik agreed in Muscat to implement the protocol of the eighth Pakistan-Oman Joint Ministerial Commission, held in Islamabad in October, and to boost business-to-business links and joint ventures. Talks covered trade, investment, food security, connectivity, defence and security, information technology and artificial intelligence, energy, education and health. The visit was the first such high-level engagement in 16 years, and the Sultan accepted an invitation to visit Pakistan.',
+    whyItMatters:
+      'Pakistan-Gulf relations and economic diplomacy are core foreign policy material — know the Joint Ministerial Commission and the sectors covered.',
+    source: 'Dawn (via TerraMonitor)',
+    sourceUrl:
+      'https://terramonitor.org/article/5024/pakistan-oman-seek-to-expand-economic-ties',
+  },
+  {
+    id: 'ca-362',
+    date: '21 December 2026',
+    category: 'Defense',
+    headline: 'Defence production authority bill deferred in National Assembly',
+    summary:
+      'The National Assembly deferred consideration of the Defence Industrial Production and Regulatory Authority of Pakistan Bill, 2026 after the PPP and JUI-F opposed it. Deputy Speaker Syed Ghulam Mustafa Shah postponed the bill until Wednesday, and JUI-F recommended sending it to the standing committee for further discussion. The proposed authority would regulate defence industrial production in Pakistan.',
+    whyItMatters:
+      'Defence production and self-reliance in arms manufacturing are good lecturette themes — know that regulation of the defence industry is under parliamentary debate.',
+    source: 'Dawn (via The Pharma Guide)',
+    sourceUrl:
+      'https://thepharmaguide.com/2026/12/22/ppp-jui-f-oppose-defence-production-authority-bill-in-national-assembly/',
+  },
+  {
+    id: 'ca-363',
+    date: '21 December 2026',
+    category: 'National',
+    headline: 'Senate alarmed as 1.87 million professionals leave Pakistan in 2024-26',
+    summary:
+      'The Senate expressed grave concern over brain drain after official figures showed nearly 1.87 million professionals left Pakistan between 2024 and 2026, including thousands of doctors, engineers, IT experts, accountants and educationists. A resolution urged the government to introduce a National Talent Retention and Engagement Policy and improve pay, career prospects and facilities for public-sector professionals.',
+    whyItMatters:
+      'Brain drain is a classic group discussion topic — discuss causes and solutions in a balanced way, with the 1.87 million figure.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1455871-senate-concerned-as-1-87m-professionals-leave-country-in-2024-26',
+  },
+  {
+    id: 'ca-364',
+    date: '22 December 2026',
+    category: 'Economy',
+    headline: 'Diesel cut by Re1 to Rs313, petrol unchanged at Rs301',
+    summary:
+      'The federal government reduced high-speed diesel by Re1 per litre to Rs313 while keeping petrol unchanged at Rs301 per litre, according to an OGRA notification. The revised prices took effect on 22 December 2026 under the government-approved petroleum pricing mechanism.',
+    whyItMatters:
+      'Everyday-economy awareness — interviewers check whether you follow fuel prices that affect ordinary citizens and transport costs.',
+    source: 'Centreline',
+    sourceUrl:
+      'https://centreline.com.pk/2026/12/21/govt-cuts-diesel-price-by-re1-per-litre-keeps-petrol-unchanged/',
+  },
+  {
+    id: 'ca-365',
+    date: '21 December 2026',
+    category: 'Sports',
+    headline: 'Sahibzada Farhan hits record 16 sixes in 41-ball century',
+    summary:
+      'Pakistan T20I captain Sahibzada Farhan scored 124 off 47 balls with a record 16 sixes, the most by a Pakistan batter in a T20 innings, as Peshawar Panthers chased 166 in 10.3 overs against Azad Jammu and Kashmir Jaguars in the National T20 Cup Silver at Peshawar. His century came off 41 balls, the second-fastest in National T20 Cup history, and was his 10th T20 century — only Babar Azam, with 13, has more among Pakistan batters.',
+    whyItMatters:
+      'A landmark sporting record — know the 16 sixes, 41-ball century and 10 T20 hundreds figures if sports come up in the interview.',
+    source: 'Cricket World',
+    sourceUrl:
+      'https://www.cricketworld.com/sahibzada-farhan-hits-41-ball-century-in-national-t20-cup-silver/114931.htm',
   },
 ];
