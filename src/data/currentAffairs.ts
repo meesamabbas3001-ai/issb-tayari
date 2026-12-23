@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '22 December 2026';
+export const lastUpdated = '23 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4515,5 +4515,94 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'Cricket World',
     sourceUrl:
       'https://www.cricketworld.com/sahibzada-farhan-hits-41-ball-century-in-national-t20-cup-silver/114931.htm',
+  },
+  {
+    id: 'ca-366',
+    date: '22 December 2026',
+    category: 'Defense',
+    headline: '278th Corps Commanders Conference vows accountability for Reko Diq attack',
+    summary:
+      'The 278th Corps Commanders Conference at GHQ Rawalpindi, chaired by Chief of Army Staff and Chief of Defence Forces Field Marshal Syed Asim Munir, vowed that all those behind the 4-5 December terrorist attack on the Reko Diq mining camp in Chagai would be fully accounted for. According to ISPR, the forum reaffirmed Pakistan\'s right to defend its people against transnational terrorism emanating from Afghan soil and said counterterrorism operations would continue until the entire terror ecosystem is dismantled.',
+    whyItMatters:
+      'A top ISPR development — know the 278th CCC, the Reko Diq attack, and Pakistan\'s stated position on terrorism from Afghan soil for interview and group discussion.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/story/1455907-top-commanders-warn-afghan-taliban-regime-over-sheltering-terrorist-groups',
+  },
+  {
+    id: 'ca-367',
+    date: '22 December 2026',
+    category: 'International',
+    headline: 'Pakistan and Oman sign 15 MoUs during PM Shehbaz visit to Muscat',
+    summary:
+      'Pakistan and Oman signed 15 memoranda of understanding at the end of Prime Minister Shehbaz Sharif\'s two-day visit to Muscat on 21-22 December, covering areas including transport, ports, trade, food security and labour. The two sides also signed terms of reference for a preferential trade agreement, providing a framework for further talks to expand bilateral trade.',
+    whyItMatters:
+      'Pakistan\'s Gulf ties and Gwadar-linked port cooperation are common interview topics — know the 15 MoUs and the preferential trade agreement framework.',
+    source: 'The Standard',
+    sourceUrl:
+      'https://thestandard.com.pk/pakistan-oman-sign-15-mous-to-strengthen-bilateral-cooperation/',
+  },
+  {
+    id: 'ca-368',
+    date: '22 December 2026',
+    category: 'International',
+    headline: 'Pakistan rejects India delimitation laws as they apply to Kashmir',
+    summary:
+      'Pakistan categorically rejected India\'s recent constitutional and legislative amendments on delimitation and legislative representation as they apply to Indian Illegally Occupied Jammu and Kashmir. Foreign Office spokesperson Ambassador Sajjad Haider Khan said Jammu and Kashmir is an internationally recognised disputed territory on the UN Security Council agenda since 1948, and no unilateral Indian measure can alter its status or prejudice Kashmiris\' right to self-determination.',
+    whyItMatters:
+      'Kashmir is a guaranteed ISSB topic — state Pakistan\'s position with the UN Security Council and self-determination points clearly.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/story/1455909-no-indian-law-can-change-iiojks-disputed-status-islamabad-warns-new-delhi',
+  },
+  {
+    id: 'ca-369',
+    date: '21 December 2026',
+    category: 'Economy',
+    headline: 'CPEC 15th JCC sets January 2027 Long-Term Plan launch',
+    summary:
+      'Pakistan and China agreed at the 15th CPEC Joint Cooperation Committee meeting on 21 December to launch the CPEC Long-Term Plan in January 2027, review progress every month, and turn decisions into time-bound work plans within 30 days. China also agreed to finance the 95.11-kilometre Karakoram Highway Phase-IIA realignment, while Pakistan set a goal of raising exports to China to US$30 billion a year by 2035.',
+    whyItMatters:
+      'CPEC 2.0 is a core lecturette theme — know the January 2027 plan launch, monthly reviews, Karakoram Highway realignment and the $30 billion export target.',
+    source: 'CPEC Secretariat',
+    sourceUrl: 'http://cpec.gov.pk/news/348',
+  },
+  {
+    id: 'ca-370',
+    date: '21 December 2026',
+    category: 'International',
+    headline: 'Pakistan condemns Houthi attack on Saudi Arabia Jazan port',
+    summary:
+      'Pakistan strongly condemned the Houthi attack on Jazan Port in Saudi Arabia, which killed a Filipino national and injured several others, and extended condolences to the bereaved family. Islamabad reiterated its solidarity with Saudi Arabia and support for measures the Kingdom takes to safeguard its sovereignty, territorial integrity and security.',
+    whyItMatters:
+      'Pakistan-Saudi ties and Red Sea security come up in interviews — know Pakistan\'s stated solidarity position and the Jazan port incident.',
+    source: 'Ministry of Foreign Affairs',
+    sourceUrl:
+      'https://www.mofa.gov.pk/press-releases/pakistan-strongly-condemns-the-houthi-attack-on-jazan-port-in-kingdom-of-saudi-arabia',
+  },
+  {
+    id: 'ca-371',
+    date: '22 December 2026',
+    category: 'National',
+    headline: 'Law minister calls for national emergency over population growth',
+    summary:
+      'Law Minister Azam Nazeer Tarar called for a national emergency over Pakistan\'s rising population at a parliamentary forum in Islamabad, warning it could become a ticking time bomb. With population around 250 million growing at 2.55 percent a year, he urged coordinated federal and provincial action, stronger measures against child marriage, and free compulsory education for girls.',
+    whyItMatters:
+      'Population is a classic group discussion topic — use the 250 million and 2.55 percent figures and discuss solutions in a balanced way.',
+    source: 'Press Information Department',
+    sourceUrl: 'https://pid.gov.pk/site/press_detail/35365',
+  },
+  {
+    id: 'ca-372',
+    date: '23 December 2026',
+    category: 'Economy',
+    headline: 'Petrol raised by Re1 to Rs302, diesel unchanged at Rs313',
+    summary:
+      'The federal government raised petrol by Re1 per litre to Rs302 while keeping high-speed diesel unchanged at Rs313 per litre, according to an OGRA notification. The new rates took effect on Wednesday, 23 December 2026.',
+    whyItMatters:
+      'Everyday-economy awareness — interviewers check whether you follow fuel prices affecting ordinary citizens and transport costs.',
+    source: 'Centreline',
+    sourceUrl:
+      'https://centreline.com.pk/2026/12/22/govt-hikes-petrol-price-by-re1-per-litre-keeps-diesel-unchanged/',
   },
 ];
