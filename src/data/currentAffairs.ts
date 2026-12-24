@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '23 December 2026';
+export const lastUpdated = '24 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4604,5 +4604,69 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'Centreline',
     sourceUrl:
       'https://centreline.com.pk/2026/12/22/govt-hikes-petrol-price-by-re1-per-litre-keeps-diesel-unchanged/',
+  },
+  {
+    id: 'ca-373',
+    date: '23 December 2026',
+    category: 'Defense',
+    headline: 'Security forces kill 20 terrorists in Balochistan operations: ISPR',
+    summary:
+      'Security forces killed 20 terrorists in intelligence-based operations in Balochistan Harnai and Kech districts between 19 and 21 December, ISPR said on 23 December. Five were killed in Kech, where weapons, ammunition and 7.55 tonnes of narcotics worth Rs456 million were recovered, while 15 were killed in Harnai after forces intercepted an armed group. ISPR said the counterterrorism campaign under Azm-e-Istehkam would continue at full pace.',
+    whyItMatters:
+      'Know Azm-e-Istehkam and the Harnai-Kech operations — counterterrorism in Balochistan is a likely interview and group discussion topic.',
+    source: 'Daily Meezan',
+    sourceUrl:
+      'https://dailymeezan.com/security-forces-kill-20-terrorists-in-balochistan-ibos-ispr/',
+  },
+  {
+    id: 'ca-374',
+    date: '23 December 2026',
+    category: 'Defense',
+    headline: 'Pakistan strikes militant hideouts in Paktika, Kabul claims retaliation',
+    summary:
+      'Pakistan said its airstrikes on two militant hideouts in Afghanistan Paktika province on 23 December killed 19 militants, including wanted commanders, under Operation Ghazab Lil-Haq, according to Information Minister Attaullah Tarar. The UN mission in Afghanistan confirmed at least eight civilian deaths and 19 injuries in Barmal district, while Kabul said 12 civilians were killed and later claimed a retaliatory strike in North Waziristan, which Reuters could not independently verify.',
+    whyItMatters:
+      'Pakistan-Afghanistan tensions and cross-border terrorism are core ISSB topics — present both sides figures carefully and note what is unverified.',
+    source: 'Terror Monitor',
+    sourceUrl:
+      'https://terrormonitor.com/post/pakistan-says-19-militants-killed-in-airstrikes-on-afghanistans-paktika-province',
+  },
+  {
+    id: 'ca-375',
+    date: '23 December 2026',
+    category: 'Economy',
+    headline: 'IMF says reforms could lift Pakistan GDP by 3 to 5 percent',
+    summary:
+      'The IMF said in its report The Payoffs from Structural Reforms that major reforms in governance, trade and business regulation could raise Pakistan GDP level by 3 to 5 percent over the medium term, with investment up 7 to 11 percent and real exports up 5 to 6 percent. It noted real GDP per capita grew only 1.6 percent a year from 2001 to 2025, against about 5 percent in Bangladesh, India and Vietnam.',
+    whyItMatters:
+      'Economy lecturettes need hard figures — use the 1.6 percent per capita growth and 3 to 5 percent reform gain numbers with balance.',
+    source: 'Pakistan Observer',
+    sourceUrl:
+      'https://pakobserver.com.pk/top-stories/imf-says-reforms-could-lift-pakistan-gdp-by-5pc/',
+  },
+  {
+    id: 'ca-376',
+    date: '23 December 2026',
+    category: 'National',
+    headline: 'ECNEC approves Pakistan Space Center and PAKSAT-2 satellite',
+    summary:
+      'The Executive Committee of the National Economic Council, chaired by Deputy Prime Minister Ishaq Dar, approved the establishment of the Pakistan Space Center and the PAKSAT-2 Satellite System on 23 December, alongside development projects across the provinces. Approvals also included the report on raising Mangla Dam in Azad Jammu and Kashmir and the Eastbay Expressway at Gwadar in Balochistan.',
+    whyItMatters:
+      'Space technology and SUPARCO-related progress impress in interviews — know PAKSAT-2 and the Space Center approval as national development points.',
+    source: 'Press Information Department',
+    sourceUrl: 'https://pid.gov.pk/site/press_detail/35381',
+  },
+  {
+    id: 'ca-377',
+    date: '24 December 2026',
+    category: 'Economy',
+    headline: 'Petrol and diesel both raised by Re1 to Rs303 and Rs314',
+    summary:
+      'Petrol price was increased by Re1 per litre to Rs303 and high-speed diesel by Re1 to Rs314 per litre, effective 24 December 2026, according to an OGRA press release. The revision follows the government petroleum pricing mechanism.',
+    whyItMatters:
+      'Everyday-economy awareness — interviewers check whether you follow fuel prices affecting ordinary citizens and transport costs.',
+    source: 'Mettis Global',
+    sourceUrl:
+      'https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65857',
   },
 ];
