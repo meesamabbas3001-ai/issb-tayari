@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '24 December 2026';
+export const lastUpdated = '25 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4668,5 +4668,79 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'Mettis Global',
     sourceUrl:
       'https://mettisglobal.news/MG-Morning-Breeze-Updates-to-Skim-before-Market-65857',
+  },
+  {
+    id: 'ca-378',
+    date: '24 December 2026',
+    category: 'Defense',
+    headline: 'Senate passes bill for single defence industry regulator',
+    summary:
+      'The Senate on 24 December passed the Defence Industrial Production and Regulatory Authority of Pakistan Bill 2026, a day after the National Assembly approved it, and the bill now awaits presidential assent. It would bring public and private defence producers under one authority, with the Ministry of Defence Production merged into the new authority or the Defence Division. Establishments covered include Pakistan Ordnance Factories, Heavy Industries Taxila and Pakistan Aeronautical Complex.',
+    whyItMatters:
+      'Defence production is a favourite interview area — know that Pakistan is moving its arms industry under one regulator, and name POF, HIT and PAC as examples.',
+    source: 'PSX Bazaar',
+    sourceUrl:
+      'https://www.psxbazaar.com/news/defence-production-bill-sails-through-senate-following-passage-by-na-65562',
+  },
+  {
+    id: 'ca-379',
+    date: '24 December 2026',
+    category: 'International',
+    headline: 'Pakistan, Saudi Arabia discuss next Makkah Defence Alliance meeting',
+    summary:
+      'Deputy Prime Minister and Foreign Minister Ishaq Dar spoke by phone with Saudi Foreign Minister Prince Faisal bin Farhan Al Saud on 24 December, the Foreign Office said. They discussed bilateral cooperation, stronger trade and investment ties with Gulf countries, and Middle East developments. Both sides also discussed convening the next meeting of the Makkah Alliance for Defence in the near future and agreed to remain in close contact.',
+    whyItMatters:
+      'The Makkah Alliance with Saudi Arabia and Turkiye is a likely group-discussion topic on Pakistan defence ties — know its members and that its next meeting is being planned.',
+    source: 'Press Information Department',
+    sourceUrl: 'https://pid.gov.pk/site/press_detail/35397',
+  },
+  {
+    id: 'ca-380',
+    date: '24 December 2026',
+    category: 'National',
+    headline: 'Suicide bombing at Khyber funeral kills at least 27',
+    summary:
+      'A suicide bomber attacked mourners at a funeral in Qambar Khel village in Khyber Pakhtunkhwa on 24 December, killing at least 27 people and wounding about 20, police and rescue officials said. The provincial government spokesperson confirmed the death toll after visiting a hospital. Provincial police blamed the attack on Khawarij, the term officials use for the Pakistani Taliban and allied militant groups.',
+    whyItMatters:
+      'Internal security and militancy in Khyber Pakhtunkhwa come up in interviews — be ready to discuss the threat calmly, with facts and possible solutions.',
+    source: 'Associated Press (via WCMU)',
+    sourceUrl:
+      'https://www.wcmu.org/national-world-news/2026-12-24/suicide-bomber-kills-27-people-wounds-about-20-at-a-funeral-in-northwestern-pakistan',
+  },
+  {
+    id: 'ca-381',
+    date: '25 December 2026',
+    category: 'National',
+    headline: 'Pakistan marks Quaid-e-Azam 150th birth anniversary',
+    summary:
+      'Pakistan is observing the 150th birth anniversary of Quaid-e-Azam Muhammad Ali Jinnah on 25 December 2026 with a public holiday and official ceremonies. The State Bank said a Rs150 commemorative coin has been issued for the anniversary and will be available at its exchange counters from 28 December. Pakistan Post is also issuing a set of 15 commemorative stamps with historical photographs from Jinnah’s life and the Pakistan Movement.',
+    whyItMatters:
+      'Quaid-e-Azam’s life, his motto of faith, unity and discipline, and the Pakistan Movement are core ISSB interview and lecturette material.',
+    source: 'KhabarWire',
+    sourceUrl: 'https://khabarwire.com/blog/quaid-e-azam-150th-birth-anniversary-2026-12-25/',
+  },
+  {
+    id: 'ca-382',
+    date: '23 December 2026',
+    category: 'Sports',
+    headline: 'Sohail Adnan wins US Junior Open under-15 squash title',
+    summary:
+      'Pakistan’s Muhammad Sohail Adnan won the boys under-15 title at the 2026 US Junior Open Squash Championships in Philadelphia, held from 19 to 23 December. The tournament drew 1,014 players from 48 nations, and the ten age-group titles were shared between the United States, Egypt and Pakistan. Adnan beat Egypt’s Malek Ahmed in straight games in the final, while Pakistan’s Mahnoor Ali took bronze in the girls under-15 event.',
+    whyItMatters:
+      'Squash is Pakistan’s historic strength — a young international title is a good positive example for sports and youth lecturettes.',
+    source: 'US Squash',
+    sourceUrl: 'https://ussquash.org/2026/12/usa-egypt-and-pakistan-claim-u-s-junior-open-titles/',
+  },
+  {
+    id: 'ca-383',
+    date: '25 December 2026',
+    category: 'Economy',
+    headline: 'Petrol raised by Rs2 to Rs305, diesel unchanged at Rs314',
+    summary:
+      'The government raised the petrol price by Rs2 per litre to Rs305 while keeping high-speed diesel unchanged at Rs314 per litre, under an OGRA notification effective 25 December 2026. The revised prices will remain in effect until Monday, 28 December.',
+    whyItMatters:
+      'Fuel prices affect transport and daily costs — interviewers check whether you follow everyday economic news, not only defence headlines.',
+    source: 'Pakistan Observer',
+    sourceUrl: 'https://pakobserver.com.pk/business/pakistan-petrol-price-increased-rs305-december-25/',
   },
 ];
