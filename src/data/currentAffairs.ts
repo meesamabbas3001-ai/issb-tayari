@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '25 December 2026';
+export const lastUpdated = '26 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -662,7 +662,7 @@ export const currentAffairs: CurrentAffair[] = [
     summary:
       'Türkiye has submitted the Mecca Joint Defence Agreement with Pakistan and Saudi Arabia to parliament for ratification, Reuters reported, citing three parliamentary sources. Signed in August, the pact treats an armed attack on any one member as an attack on all; the parliamentary foreign affairs commission could debate it as early as Friday.',
     whyItMatters:
-      "Know how defence alliances actually get made — ratification, NATO-style Article 5 clauses, and Pakistan's place in a new collective-deterrence bloc are classic interview material.",
+      "Know how defence alliances actually get made — ratification, NATO-style Article 5 clauses, and Pakistan’s place in a new collective-deterrence bloc are classic interview material.",
     source: 'Reuters',
     sourceUrl:
       'https://965wtou.com/2026/10/20/turkey-submits-saudi-pakistan-defence-pact-to-parliament-for-ratification-sources-say/',
@@ -673,9 +673,9 @@ export const currentAffairs: CurrentAffair[] = [
     category: 'International',
     headline: 'Army chief Asim Munir in Tehran as Pakistan mediates between US and Iran',
     summary:
-      "Field Marshal Asim Munir was due to visit Tehran, according to a Pakistani official and Iranian media, in the latest sign of Pakistan's mediating role between the United States and Iran this year. The visit follows summer talks focused on preventing further escalation, reopening the Strait of Hormuz and ending the conflict quickly.",
+      "Field Marshal Asim Munir was due to visit Tehran, according to a Pakistani official and Iranian media, in the latest sign of Pakistan’s mediating role between the United States and Iran this year. The visit follows summer talks focused on preventing further escalation, reopening the Strait of Hormuz and ending the conflict quickly.",
     whyItMatters:
-      "Pakistan's mediator role in a major international crisis is a strong foreign-policy point — know the Strait of Hormuz angle and the name and rank of Pakistan's army chief.",
+      "Pakistan’s mediator role in a major international crisis is a strong foreign-policy point — know the Strait of Hormuz angle and the name and rank of Pakistan’s army chief.",
     source: 'Reuters',
     sourceUrl:
       'https://www.mix929.com/2026/10/19/pakistan-army-chief-asim-munir-to-visit-tehran-on-tuesday/',
@@ -4742,5 +4742,69 @@ export const currentAffairs: CurrentAffair[] = [
       'Fuel prices affect transport and daily costs — interviewers check whether you follow everyday economic news, not only defence headlines.',
     source: 'Pakistan Observer',
     sourceUrl: 'https://pakobserver.com.pk/business/pakistan-petrol-price-increased-rs305-december-25/',
+  },
+  {
+    id: 'ca-384',
+    date: '24 December 2026',
+    category: 'International',
+    headline: 'Pakistan rejects Indian criticism of Paktika strikes',
+    summary:
+      'The Foreign Office on 24 December rejected India’s criticism of its counterterrorism strikes in Afghanistan Paktika province, calling the remarks misleading and unwarranted. Islamabad said the operations targeted terrorist infrastructure, not the Afghan people, and reaffirmed respect for sovereignty under the UN Charter. It also questioned India’s silence over the earlier Reko Diq attack.',
+    whyItMatters:
+      'Pakistan-Afghanistan militancy and Pakistan-India tensions are central group-discussion topics — know both the security claim and the diplomatic position.',
+    source: 'The Herald Today',
+    sourceUrl:
+      'https://theheraldtoday.com/pakistan/pakistan-rejects-india-criticism-afghanistan-counterterrorism-strikes',
+  },
+  {
+    id: 'ca-385',
+    date: '25 December 2026',
+    category: 'International',
+    headline: 'World nations condemn Bara funeral bombing',
+    summary:
+      'Saudi Arabia, Qatar, Bahrain, Turkiye, China, Russia, France, the United Kingdom, the OIC and the UN Secretary-General condemned the suicide bombing at funeral prayers in Bara, Khyber district. Statements issued on Friday expressed solidarity with Pakistan and condolences for the victims’ families. The UN called for those responsible to be held accountable.',
+    whyItMatters:
+      'International support for Pakistan’s counterterrorism effort is useful interview material — name friendly countries and bodies that stood with Pakistan.',
+    source: 'CDS News (via Dawn)',
+    sourceUrl:
+      'https://cdsnews.com/article/countries-condemn-deadly-bombing-at-funeral-prayers-in-pakistan-651674/',
+  },
+  {
+    id: 'ca-386',
+    date: '25 December 2026',
+    category: 'Economy',
+    headline: 'SBP reserves rise to $22.55 billion after IMF inflow',
+    summary:
+      'State Bank of Pakistan reserves rose by $703 million to $22.55 billion in the week ended 18 December, central bank data released on Thursday showed. The rise followed a $1.2 billion IMF disbursement under the Extended Fund Facility and Resilience and Sustainability Facility, even after external debt repayments. Total liquid reserves reached $27.63 billion, covering 3.84 months of imports.',
+    whyItMatters:
+      'Reserves, IMF programmes and import cover are favourite economy questions — know the latest figures and what import cover means.',
+    source: 'khabr.pk',
+    sourceUrl: 'https://khabr.pk/en/news/sbp-reserves-rise-703-million-imf-inflow',
+  },
+  {
+    id: 'ca-387',
+    date: '25 December 2026',
+    category: 'National',
+    headline: 'PM announces Quaid-e-Azam Academy at Mazar-e-Quaid',
+    summary:
+      'Prime Minister Shehbaz Sharif announced a new Quaid-e-Azam Academy within the premises of Mazar-e-Quaid in Karachi during a special federal cabinet meeting on 25 December. The planned building will house a museum, library and research centre under one roof. It is meant for research and promotion of Quaid-e-Azam’s life, vision and political philosophy.',
+    whyItMatters:
+      'Quaid-e-Azam’s vision, unity faith discipline, and national institutions are core ISSB lecturette and interview material.',
+    source: 'PakistanPoint',
+    sourceUrl:
+      'https://www.pakistanpoint.com/en/story/2320355/pm-shehbaz-announces-new-quaid-e-azam-academy-at-mazar.html',
+  },
+  {
+    id: 'ca-388',
+    date: '25 December 2026',
+    category: 'National',
+    headline: 'Pakistan closes Al Jazeera Islamabad bureau',
+    summary:
+      'Pakistan said on 25 December that Al Jazeera could no longer operate its Islamabad office without meeting regulatory requirements, after the Board of Investment said its 2016 and 2017 liaison-office permits had expired. Information Minister Attaullah Tarar said legal action was taken despite repeated reminders. Al Jazeera condemned the closure as an escalation against press freedom and sought its reversal.',
+    whyItMatters:
+      'Media freedom, foreign media rules and information warfare can arise in group discussion — present both the government and network positions fairly.',
+    source: 'Associated Press (via Malaysia Talks)',
+    sourceUrl:
+      'http://tech.malaysiantalks.com/story/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/r148847251',
   },
 ];
