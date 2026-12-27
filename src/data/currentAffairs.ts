@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '26 December 2026';
+export const lastUpdated = '27 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4806,5 +4806,93 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'Associated Press (via Malaysia Talks)',
     sourceUrl:
       'http://tech.malaysiantalks.com/story/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/r148847251',
+  },
+  {
+    id: 'ca-389',
+    date: '25 December 2026',
+    category: 'Defense',
+    headline: 'Armed Forces reaffirm commitment to Quaid-e-Azam vision',
+    summary:
+      'Pakistan armed forces paid tribute to Quaid-e-Azam Muhammad Ali Jinnah on his 150th birth anniversary, reaffirming commitment to his vision of a strong, sovereign, democratic and prosperous Pakistan, ISPR said. Field Marshal Syed Asim Munir, Admiral Naveed Ashraf, Air Chief Marshal Zaheer Ahmed Baber Sidhu and General Syed Aamer Raza paid homage on behalf of the armed forces. The leadership also extended Christmas greetings and stressed equality, religious tolerance and peaceful coexistence.',
+    whyItMatters:
+      'Know the three service chiefs by name and link faith, unity and discipline to the armed forces role in interview answers.',
+    source: 'Daily Times',
+    sourceUrl: 'https://dailytimespk.com/armed-forces-reaffirm-commitment-to-quaids-vision/',
+  },
+  {
+    id: 'ca-390',
+    date: '26 December 2026',
+    category: 'Defense',
+    headline: 'Khawaja Asif warns situation could lead to confrontation with India',
+    summary:
+      'Defence Minister Khawaja Asif warned on 26 December that the prevailing situation, marked by a wave of terrorist attacks, could lead to a confrontation with India. He said Pakistan did not wish to initiate a war, but any aggression would be met with a much stronger and more decisive response than in the past. He also said there was no longer any possibility of negotiations with Kabul and that Pakistan could not trust the intentions of either India or Afghanistan.',
+    whyItMatters:
+      'Deterrence, Pakistan-India tensions and the Afghan Taliban issue are central interview topics — present Pakistan position calmly and factually.',
+    source: 'Sabah News',
+    sourceUrl:
+      'https://sabahnews.net/english/news/defence-minister-threatens-possible-confrontation-with-india-amid-rising-terrorism/',
+  },
+  {
+    id: 'ca-391',
+    date: '26 December 2026',
+    category: 'National',
+    headline: 'KP recorded 1,740 terror incidents in 2026, police report says',
+    summary:
+      'Khyber Pakhtunkhwa recorded 1,740 terrorist incidents in 2026, including 588 attacks on police, with 254 police personnel and 295 civilians killed, Central Police Office figures showed. The Counter Terrorism Department conducted more than 3,500 operations, arresting 974 suspected terrorists and killing 504 militants, including 13 key commanders. The report also recorded 17 suicide attacks, 187 IED blasts and 740 foiled drone attacks.',
+    whyItMatters:
+      'Internal security figures for KP are strong material for group discussion — know the scale, the police sacrifice and the new drone threat.',
+    source: 'Pakistan Narrative',
+    sourceUrl:
+      'https://pakistannarrative.com/kp-records-1740-terrorist-incidents-in-2026-254-police-personnel-martyred/',
+  },
+  {
+    id: 'ca-392',
+    date: '26 December 2026',
+    category: 'National',
+    headline: 'President Zardari approves four bills including forensic evidence law',
+    summary:
+      'President Asif Ali Zardari approved four bills on 26 December: the National Commission on the Rights of Child (Amendment), Qanun-e-Shahadat (Amendment), Seed (Amendment) and Federal Government Real Estate Management Authority bills. The Qanun-e-Shahadat change brings forensic evidence within expert opinions, while the Seed law replaces the federal seed department with an authority for certification and quality standards. The child rights amendment ensures representation for all provinces, Islamabad and minority communities.',
+    whyItMatters:
+      'New laws on forensic evidence, seeds and child rights show how parliament and the presidency work — useful for governance lecturettes.',
+    source: 'South Asian Wire',
+    sourceUrl:
+      'https://southasianwire.com/wire/2026/12/27/president-zardari-gives-nod-to-four-bills-amendments-to-federal-shariat-court-service-rules',
+  },
+  {
+    id: 'ca-393',
+    date: '26 December 2026',
+    category: 'Economy',
+    headline: 'Government decides to import sufficient wheat for 2026-27 demand',
+    summary:
+      'The Steering Committee on Wheat Import for 2026-27, chaired by Deputy Prime Minister Ishaq Dar on 26 December, decided to import sufficient stocks to meet projected demand across all provinces, Azad Jammu and Kashmir and Gilgit-Baltistan. Dar directed timely shipments and prompt port handling so supplies reach local markets without delay. He warned that artificial shortages, hoarding and profiteering would face strict action.',
+    whyItMatters:
+      'Food security, wheat imports and flour prices affect every household — interviewers expect awareness of this basic economic issue.',
+    source: 'Press Information Department',
+    sourceUrl: 'https://pid.gov.pk/site/press_detail/35440',
+  },
+  {
+    id: 'ca-394',
+    date: '26 December 2026',
+    category: 'Economy',
+    headline: 'Largest-draft vessel in Karachi Port history berths at SAPT',
+    summary:
+      'The largest-draft vessel in Karachi Port history, MSC Micol, berthed at the South Asia Pakistan Terminal on 26 December. The ship is almost 400 metres long and 61.30 metres wide, with a draft of 15.90 metres and capacity for 24,070 twenty-foot equivalent units of cargo. Maritime Minister Junaid Anwar Chaudhry congratulated Karachi Port Trust on the record berthing.',
+    whyItMatters:
+      'Ports, trade and the blue economy are good positive lecturette topics — Karachi Port capacity shows Pakistan trade potential.',
+    source: 'Dawn (via Pakistan Agah)',
+    sourceUrl:
+      'https://www.livenewspk.com/article/largest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal',
+  },
+  {
+    id: 'ca-395',
+    date: '27 December 2026',
+    category: 'International',
+    headline: 'Pakistan condemns Houthi missile attack on Riyadh region',
+    summary:
+      'Pakistan condemned the Houthi missile attack on Saudi Arabia Riyadh region that killed two people, injured 24 and damaged civilian property. The Foreign Office called repeated Houthi attacks a violation of Saudi sovereignty and international law and a grave threat to regional peace. Islamabad reaffirmed solidarity with Saudi Arabia and support for measures to safeguard its sovereignty, territorial integrity and people.',
+    whyItMatters:
+      'Pakistan-Saudi ties and Middle East security are frequent interview themes — know why Riyadh matters to Pakistan defence and economy.',
+    source: 'Islamabad Post',
+    sourceUrl: 'https://islamabadpost.com.pk/pakistan-condemns-houthi-missile-attack-on-riyadh/',
   },
 ];
