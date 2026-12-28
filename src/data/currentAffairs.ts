@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '27 December 2026';
+export const lastUpdated = '28 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4894,5 +4894,83 @@ export const currentAffairs: CurrentAffair[] = [
       'Pakistan-Saudi ties and Middle East security are frequent interview themes — know why Riyadh matters to Pakistan defence and economy.',
     source: 'Islamabad Post',
     sourceUrl: 'https://islamabadpost.com.pk/pakistan-condemns-houthi-missile-attack-on-riyadh/',
+  },
+
+  {
+    id: 'ca-396',
+    date: '27 December 2026',
+    category: 'International',
+    headline: 'Pakistan, five nations warn against widening Sudan conflict',
+    summary:
+      'Pakistan joined Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye in a joint statement expressing deep concern over armed elements linked to Sudan’s Rapid Support Forces crossing from Ethiopian territory into Sudan. The six countries reaffirmed support for Sudan’s sovereignty, unity and territorial integrity, and urged neighbours to secure borders and stop cross-border military support. They also backed a Sudanese-led political settlement.',
+    whyItMatters:
+      'Shows Pakistan’s active diplomacy beyond its region — useful for questions on Pakistan’s role in Muslim-world and African affairs.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/story/1457081-pakistan-five-other-nations-flag-danger-of-sudan-conflict-spilling-across-borders',
+  },
+  {
+    id: 'ca-397',
+    date: '27 December 2026',
+    category: 'International',
+    headline: 'Muttaqi calls Pakistan demands unacceptable, says talks remain open',
+    summary:
+      'Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul has not withdrawn from negotiations with Pakistan, but called Islamabad’s demands unacceptable and impossible to implement. He said Afghan territory would not be allowed to be used against any country and welcomed mediation efforts by Qatar, Turkiye, Saudi Arabia and China. Pakistan has sought concrete and verifiable action against the TTP and other armed groups it says operate from Afghan territory.',
+    whyItMatters:
+      'The Pakistan-Afghanistan standoff is a top interview topic — know both sides’ stated positions and the mediators involved.',
+    source: 'The Balochistan Post',
+    sourceUrl:
+      'https://thebalochistanpost.net/2026/12/pakistans-demands-unacceptable-says-afghan-foreign-minister/',
+  },
+  {
+    id: 'ca-398',
+    date: '27 December 2026',
+    category: 'International',
+    headline: 'Ahsan Iqbal arrives in Dhaka for Khaleda Zia memorial',
+    summary:
+      'Planning Minister Professor Ahsan Iqbal arrived in Dhaka on Sunday night to attend programmes marking the first death anniversary of former Bangladesh prime minister Khaleda Zia. He was received by a senior Bangladesh foreign ministry official, with Pakistan’s High Commissioner Imran Haider also present. The Pakistan High Commission said he hopes to further strengthen bilateral relations and will hold constructive meetings during the visit.',
+    whyItMatters:
+      'Pakistan-Bangladesh ties are improving after decades of distance — a good example for South Asia diplomacy questions.',
+    source: 'Desh Today',
+    sourceUrl: 'https://deshtodaybd.com/news/20261227048?lang=en',
+  },
+  {
+    id: 'ca-399',
+    date: '27 December 2026',
+    category: 'National',
+    headline: 'Pakistan marks Benazir Bhutto 19th martyrdom anniversary',
+    summary:
+      'The 19th martyrdom anniversary of former prime minister Benazir Bhutto was observed at Garhi Khuda Bakhsh, where President Asif Ali Zardari and PPP Chairman Bilawal Bhutto Zardari addressed a large gathering. President Zardari said Karachi is the jugular vein of Sindh and can never be separated from the province, while Bilawal said no new province would be allowed in Sindh. Benazir Bhutto was assassinated at Liaquat Bagh, Rawalpindi, on 27 December 2007.',
+    whyItMatters:
+      'Know the date, place and significance of Benazir Bhutto’s assassination, and stay neutral if asked about the new-provinces debate.',
+    source: 'The News',
+    sourceUrl:
+      'https://www.thenews.pk/print/1457052-i-d-rather-have-my-hand-cut-off-than-sign-sindh-s-division-warns-president',
+  },
+  {
+    id: 'ca-400',
+    date: '27 December 2026',
+    category: 'Economy',
+    headline: 'Seafood exports to China rise about 21 percent in Jan-Nov 2026',
+    summary:
+      'Pakistan’s seafood exports to China reached $241.19 million in the first eleven months of 2026, up 20.91 percent from $199.48 million a year earlier, according to China’s General Administration of Customs. Unspecified frozen fish was the largest category at $67.54 million, and November was the strongest month at $32.51 million. Fujian was the top importing region at $52.08 million.',
+    whyItMatters:
+      'Exports to China and the blue economy are positive economy topics — know the headline figure and that customs data is the source.',
+    source: 'Pakistan Point',
+    sourceUrl:
+      'https://www.pakistanpoint.com/en/story/2321003/pakistans-seafood-exports-to-china-rise-2091-percent.html',
+  },
+  {
+    id: 'ca-401',
+    date: '28 December 2026',
+    category: 'Sports',
+    headline: 'President Cup One-Day begins in Karachi with top stars',
+    summary:
+      'The President’s Cup One-Day tournament begins in Karachi on Monday with eight departmental teams playing 31 List A matches across four venues, with the final on 12 January 2027. Babar Azam, Mohammad Rizwan and Shaheen Shah Afridi are among the leading internationals set to feature. Defending champions Khan Research Laboratories open against Sui Northern Gas Pipelines Limited.',
+    whyItMatters:
+      'Domestic cricket structure is asked about in sports GK — know the format, number of teams and why stars play departmental cricket.',
+    source: 'CMTA',
+    sourceUrl:
+      'https://cmta.com.pk/presidents-cup-one-day-karachi-babar-rizwan-shaheen-december-28-2026/',
   },
 ];
