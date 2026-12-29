@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '28 December 2026';
+export const lastUpdated = '29 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -4972,5 +4972,66 @@ export const currentAffairs: CurrentAffair[] = [
     source: 'CMTA',
     sourceUrl:
       'https://cmta.com.pk/presidents-cup-one-day-karachi-babar-rizwan-shaheen-december-28-2026/',
+  },
+  {
+    id: 'ca-402',
+    date: '28 December 2026',
+    category: 'Defense',
+    headline: 'Three terrorists killed in Hangu intelligence-based operation',
+    summary:
+      'Security forces killed three terrorists and injured several others in an intelligence-based operation in Ghalochina village of Hangu district, Khyber Pakhtunkhwa, security sources said. A large quantity of weapons and ammunition was recovered, and the operation was carried out under the Azm-i-Istehkam counter-terrorism campaign. President Asif Ali Zardari paid tribute to the security forces for the successful operation.',
+    whyItMatters:
+      'A fresh example of intelligence-based operations under Azm-i-Istehkam — know the campaign name and the term Fitna al-Khawarij for interview questions.',
+    source: 'Sabah News',
+    sourceUrl: 'https://sabahnews.net/english/news/three-terrorists-killed-in-kps-hangu/',
+  },
+  {
+    id: 'ca-403',
+    date: '28 December 2026',
+    category: 'Defense',
+    headline: 'Constable martyred in terrorist attack on Kohat police post',
+    summary:
+      'Constable Basit was martyred and three other policemen were injured when terrorists attacked the Shadi Khel police post in Kohat in the early hours, police said. The personnel on duty returned fire, and a large contingent later reached the area as an operation was launched to track down the attackers. The martyr’s funeral prayers were offered with full official honours at Police Club Kohat.',
+    whyItMatters:
+      'Police are on the front line against terrorism in Khyber Pakhtunkhwa — be ready to discuss their sacrifices and the province’s security situation.',
+    source: 'Pakistan Point',
+    sourceUrl:
+      'https://www.pakistanpoint.com/en/story/2321873/constable-martyred-three-policemen-hurt-in-attack-on-k.html',
+  },
+  {
+    id: 'ca-404',
+    date: '28 December 2026',
+    category: 'International',
+    headline: 'Pakistan, Bangladesh agree five-year trade cooperation plan',
+    summary:
+      'Pakistan and Bangladesh agreed in Dhaka to formulate a five-year plan to expand bilateral trade, investment and economic cooperation, after Planning Minister Ahsan Iqbal met Prime Minister Tarique Rahman. The plan would also cover educational cooperation and people-to-people exchanges, and both sides exchanged invitations for prime-ministerial visits. Bilateral merchandise trade stood at $782 million in FY2026, according to State Bank of Pakistan data.',
+    whyItMatters:
+      'Pakistan-Bangladesh ties are warming fast — a likely interview topic on regional relations, SAARC and trade connectivity.',
+    source: 'Daily Global South',
+    sourceUrl: 'https://dailyglobalsouth.com/pakistan-bangladesh-agree-on-five-year-trade-cooperation-plan/',
+  },
+  {
+    id: 'ca-405',
+    date: '28 December 2026',
+    category: 'Economy',
+    headline: 'ECC approves Rs129 billion to clear power circular debt',
+    summary:
+      'The Economic Coordination Committee approved a Rs129 billion technical supplementary grant for the power sector, mainly to clear the existing circular debt stock and reduce financing costs from delayed payments. The meeting, chaired by Finance Minister Muhammad Aurangzeb, said the step supports the target of zero net circular debt flow by June 2027 under the Circular Debt Management Plan. The ECC also approved Rs1.5 billion for distributing 250,000 donated Chromebooks to high-achieving students.',
+    whyItMatters:
+      'Circular debt is a classic group-discussion topic — know what it is, the Rs129 billion figure and the June 2027 target.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1457219-ecc-clears-rs129bn-for-circular-debt-reduction',
+  },
+  {
+    id: 'ca-406',
+    date: '28 December 2026',
+    category: 'Economy',
+    headline: 'SBP chief expects growth close to 4 percent this year',
+    summary:
+      'State Bank Governor Jameel Ahmed said Pakistan is better placed than three years ago to sustain long-term growth without risking macroeconomic stability, in an interview published on 28 December. He expects growth this fiscal year to come close to 4 percent, within the SBP’s 3.5 to 4.5 percent range, helped by rising remittances, improving exports and slower government borrowing. He said lasting growth needs a shift from consumption towards investment, manufacturing and exports.',
+    whyItMatters:
+      'Know the growth forecast, the SBP governor’s name and why export-led growth matters — standard economy questions in interviews.',
+    source: 'Build Better Pakistan (reporting Dawn interview)',
+    sourceUrl: 'https://www.buildbetterpakistan.com/news/sbp-governor-jameel-ahmed-growth-outlook-december-2026',
   },
 ];
