@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '29 December 2026';
+export const lastUpdated = '30 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -5033,5 +5033,89 @@ export const currentAffairs: CurrentAffair[] = [
       'Know the growth forecast, the SBP governor’s name and why export-led growth matters — standard economy questions in interviews.',
     source: 'Build Better Pakistan (reporting Dawn interview)',
     sourceUrl: 'https://www.buildbetterpakistan.com/news/sbp-governor-jameel-ahmed-growth-outlook-december-2026',
+  },
+  {
+    id: 'ca-407',
+    date: '29 December 2026',
+    category: 'Defense',
+    headline: 'Five security personnel martyred in militant attack on Tank checkpoint',
+    summary:
+      'More than two dozen militants armed with heavy weapons attacked a security checkpoint in Tank district of Khyber Pakhtunkhwa at about 4am on 29 December, officials told AFP. Five personnel, including soldiers and Frontier Corps members, were martyred and eight were injured. No group immediately claimed responsibility for the attack.',
+    whyItMatters:
+      'KP militancy and the Frontier Corps role on the western border are core interview and group-discussion topics — know Tank, the toll and that no claim was made.',
+    source: 'AFP (via NAMPA)',
+    sourceUrl: 'https://www.nampa.org/text/23100890',
+  },
+  {
+    id: 'ca-408',
+    date: '29 December 2026',
+    category: 'National',
+    headline: 'CRSS: 2026 was Pakistan deadliest year since 2015, with 3,801 killed',
+    summary:
+      'The Centre for Research and Security Studies recorded 3,801 violence-linked fatalities and 1,697 injuries from 1,142 incidents in 2026 up to 28 December, in its Annual Security Report 2026. That is over 11 percent higher than 2025 and the highest toll since 2015, with Balochistan and Khyber Pakhtunkhwa together accounting for over 96 percent of fatalities. CRSS said 2,364 outlaws were killed in at least 389 security operations.',
+    whyItMatters:
+      'These are the year-end security numbers interviewers quote — know 3,801, the Balochistan shift and why operations alone have not ended militancy.',
+    source: 'CRSS Annual Security Report 2026',
+    sourceUrl: 'https://crss.pk/pakistan-records-deadliest-year-since-2015-sixth-consecutive-year-of-rising-violence/',
+  },
+  {
+    id: 'ca-409',
+    date: '29 December 2026',
+    category: 'Economy',
+    headline: 'PM cuts industrial electricity tariff to Rs25.20 per unit from January',
+    summary:
+      'Prime Minister Shehbaz Sharif announced a special power package lowering the industrial electricity tariff to Rs25.20 per unit from January 2027, for large, medium, small and export-oriented industries across Pakistan. He said the rate had come down from Rs49.19 per unit in 2024 and credited a power task force set up by Field Marshal Asim Munir with resolving issues with independent power producers. The government says cheaper power should lift industrial growth and exports.',
+    whyItMatters:
+      'Energy cost, exports and civil-military cooperation on the economy are likely lecturette themes — know Rs25.20, January 2027 and the IPP task force.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/story/1457250-pm-shehbaz-announces-electricity-tariff-cut-for-industries-to-rs2520-per-unit',
+  },
+  {
+    id: 'ca-410',
+    date: '29 December 2026',
+    category: 'International',
+    headline: 'Saudi cabinet authorises signing of draft Pakistan-GCC free trade deal',
+    summary:
+      'Saudi Arabia Council of Ministers, chaired by Crown Prince Mohammed bin Salman in Riyadh on 29 December, authorised the signing of a draft free trade agreement between the Gulf Cooperation Council states and Pakistan, the Saudi Press Agency reported. The industry minister, or his representative, may sign for the kingdom. No signing date or tariff detail was announced, so the agreement is not yet in force.',
+    whyItMatters:
+      'Pakistan-Gulf economic ties and the six GCC members are standard foreign-policy questions — know this is authorisation to sign, not a deal already in force.',
+    source: 'Saudi Press Agency (via Saudi Standard)',
+    sourceUrl: 'https://saudistandard.com/2026/12/29/saudi-cabinet-authorizes-signing-of-gccpakistan-trade-pact/',
+  },
+  {
+    id: 'ca-411',
+    date: '29 December 2026',
+    category: 'International',
+    headline: 'Pakistan urges utmost restraint at UNSC meeting on US strikes on Cuba',
+    summary:
+      'Pakistan called for utmost restraint at an emergency UN Security Council meeting on 29 December over United States strikes on Cuba a day earlier. Ambassador Syed Haider Shah, Pakistan permanent representative to the UN, said there is no substitute for dialogue and diplomacy and urged use of all diplomatic channels. UN Secretary-General Antonio Guterres also called for no further military action.',
+    whyItMatters:
+      'Pakistan UNSC role, its permanent representative name and its diplomacy-first line are useful interview material on world affairs.',
+    source: 'Independent Pakistan',
+    sourceUrl: 'https://independent-pakistan.com/news/pakistan-urges-restraint-over-us-bombing-of-cuba-stops-short-of-faulting-washington/',
+  },
+  {
+    id: 'ca-412',
+    date: '29 December 2026',
+    category: 'National',
+    headline: 'Banking app outages prompt deposit-safety assurance and cybersecurity task force',
+    summary:
+      'Two days of failures across mobile wallets and banking apps disrupted digital payments, and the government assured the public on 29 December that bank deposits remain safe. IT Minister Shaza Fatima Khawaja said some apps were taken offline as a precaution, while no common cause had been confirmed and the State Bank had issued no statement. Prime Minister Shehbaz Sharif has formed a Cybersecurity Task Force led by the IT minister to protect critical infrastructure.',
+    whyItMatters:
+      'Cyber warfare and protection of critical infrastructure are modern-security topics — be able to separate confirmed facts from unconfirmed cyberattack claims.',
+    source: 'Independent Pakistan',
+    sourceUrl: 'https://independent-pakistan.com/news/pakistans-digital-money-stalls-and-its-central-bank-stays-silent/',
+  },
+  {
+    id: 'ca-413',
+    date: '28 December 2026',
+    category: 'International',
+    headline: 'Pakistan links meaningful talks with Kabul to verifiable action on terrorists',
+    summary:
+      'Foreign Office spokesperson Sajjad Haider Khan said on 28 December that meaningful progress in talks with the Afghan Taliban regime requires concrete, sustained and verifiable action against terrorist groups. He said Afghan territory must not be used for terrorism against Pakistan and pointed to UN Security Council monitoring reports on the banned TTP presence in Afghanistan. Pakistan said it remains committed to dialogue and thanked Qatar, Turkiye, Saudi Arabia and China for mediation.',
+    whyItMatters:
+      'This is Pakistan stated position on Afghanistan — know Sajjad Haider Khan, the verifiable-action demand and the mediators by name.',
+    source: 'Centreline',
+    sourceUrl: 'https://centreline.com.pk/2026/12/28/pakistan-links-meaningful-talks-with-taliban-regime-to-verifiable-action-against-terrorists/',
   },
 ];
