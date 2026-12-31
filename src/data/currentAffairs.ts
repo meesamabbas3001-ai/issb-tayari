@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '30 December 2026';
+export const lastUpdated = '31 December 2026';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -5117,5 +5117,77 @@ export const currentAffairs: CurrentAffair[] = [
       'This is Pakistan stated position on Afghanistan — know Sajjad Haider Khan, the verifiable-action demand and the mediators by name.',
     source: 'Centreline',
     sourceUrl: 'https://centreline.com.pk/2026/12/28/pakistan-links-meaningful-talks-with-taliban-regime-to-verifiable-action-against-terrorists/',
+  },
+  {
+    id: 'ca-414',
+    date: '30 December 2026',
+    category: 'Defense',
+    headline: 'Services Chiefs Conference stresses defence modernisation and tri-service integration',
+    summary:
+      'Field Marshal Asim Munir, Chief of Defence Forces and Chief of Army Staff, chaired a Services Chiefs Conference at GHQ Rawalpindi on 30 December, attended by the naval and air chiefs and the Commander National Strategic Command, ISPR said. The conference reviewed regional and internal security, multi-domain transformation and modernisation, indigenous defence production and lessons from Marka-i-Haq and Operation Bunyanum Marsoos. It also called on the Afghan Taliban regime to take concrete, sustained and verifiable action against terrorist sanctuaries.',
+    whyItMatters:
+      'Know the names of all three service chiefs, the new Defence Forces Headquarters idea and Pakistan stated demand from Kabul for interview and group discussion.',
+    source: 'Lead Pakistan',
+    sourceUrl: 'https://leadpakistan.com.pk/news/services-chiefs-stress-modernising-defence-forces/',
+  },
+  {
+    id: 'ca-415',
+    date: '30 December 2026',
+    category: 'Defense',
+    headline: 'Six terrorists killed in separate operations in Balochistan and KP',
+    summary:
+      'Security forces killed six terrorists in two intelligence-based operations on 30 December, security sources said. Three were killed in the Chandia area of Sibi district in Balochistan, where weapons and explosives were recovered, and three in the Patti Khel area of Dera Ismail Khan district in Khyber Pakhtunkhwa after their movement was detected with thermal imaging cameras. The Balochistan operation was reported under Operation Radd-ul-Fasaad-III and the KP operation under Azm-e-Istehkam.',
+    whyItMatters:
+      'Azm-e-Istehkam and intelligence-based operations are core counter-terrorism terms to use correctly in a lecturette on internal security.',
+    source: 'CGN Today',
+    sourceUrl: 'https://cgntoday.com/news.php?slug=six-terrorists-killed-in-separate-security-operations-in-balochistan-and-kp&lang=en',
+  },
+  {
+    id: 'ca-416',
+    date: '30 December 2026',
+    category: 'National',
+    headline: 'Five policemen martyred in terrorist attack on police vehicle in Dera Ismail Khan',
+    summary:
+      'Five police personnel were martyred when terrorists opened fire on a police vehicle in Dera Ismail Khan district of Khyber Pakhtunkhwa on 30 December, police said, adding that six terrorists were reportedly killed in the exchange of fire. A large search operation was launched by police, the Counter-Terrorism Department and the Quick Response Force to trace the attackers and their facilitators. The President and Prime Minister condemned the attack and paid tribute to the martyrs.',
+    whyItMatters:
+      'Police sacrifices in KP and the continuing terrorist threat are likely discussion points — speak about them with respect and with facts, not slogans.',
+    source: 'World Watch',
+    sourceUrl: 'https://worldwatch.media/en/news/361249',
+  },
+  {
+    id: 'ca-417',
+    date: '30 December 2026',
+    category: 'National',
+    headline: 'Information ministry: 4,813 terrorists killed in 77,610 operations in 2026',
+    summary:
+      'The Ministry of Information and Broadcasting said on 30 December that security forces and law enforcement agencies carried out 77,610 successful counter-terrorism operations in 2026, killing 4,813 terrorists, an 85 percent increase over 2025 and the highest single-year total. In the same year 1,408 people were martyred, including 534 civilians and 874 security personnel. The ministry said the National Action Plan and Azm-e-Istehkam would continue in 2027.',
+    whyItMatters:
+      'These official year-end figures will be quoted in interviews — know 4,813, 77,610 and 1,408, and be ready to discuss both the operational tempo and the human cost.',
+    source: 'PakistanPoint',
+    sourceUrl: 'https://www.pakistanpoint.com/en/story/2323465/report-4813-terrorists-killed-in-77610-operations-du.html',
+  },
+  {
+    id: 'ca-418',
+    date: '30 December 2026',
+    category: 'Economy',
+    headline: 'Pakistan economy grows 3.84 percent in first quarter of FY27',
+    summary:
+      'Pakistan GDP grew by 3.84 percent in the first quarter of fiscal year 2026-27, July to September, almost the same as 3.86 percent a year earlier, figures approved by the National Accounts Committee on 30 December showed. Agriculture grew 5.07 percent, services 3.56 percent and industry 3.08 percent. The size of the economy stands at 450.5 billion dollars, with per capita income of 1,896 dollars.',
+    whyItMatters:
+      'GDP growth, sector shares and per capita income are basic economy questions — know 3.84 percent and that agriculture led this quarter.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1457615-pakistan-posts-3-84pc-gdp-growth-in-first-quarter-of-fy27',
+  },
+  {
+    id: 'ca-419',
+    date: '30 December 2026',
+    category: 'National',
+    headline: 'Islamabad to become separate administrative unit with its own assembly, minister says',
+    summary:
+      'Federal Minister for Parliamentary Affairs Dr Tariq Fazal Chaudhry said on 30 December that Islamabad will be made a separate administrative unit with its own legislative assembly, giving the capital greater administrative and financial autonomy. He said public service institutions would come under the head of the proposed assembly instead of various federal ministries, and Islamabad would receive a share in the National Finance Commission Award like the provinces. The proposal has been submitted to the Prime Minister and public consultation is continuing.',
+    whyItMatters:
+      'Federal structure, the NFC Award and how the capital is governed are standard civics and interview topics — know this is a proposal, not yet implemented.',
+    source: 'PakistanPoint',
+    sourceUrl: 'https://www.pakistanpoint.com/en/story/2323396/islamabad-to-become-separate-administrative-unit-with-o.html',
   },
 ];
