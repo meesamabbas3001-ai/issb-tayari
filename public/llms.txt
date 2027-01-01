@@ -1,0 +1,79 @@
+# ISSB Tayari
+
+> ISSB Tayari is a 100% free ISSB preparation website for Pakistani students, in simple Urdu + English. It has 38 original notes, 14 timed practice tools, video lectures and a 30-day plan. No copied material, no fake promises, no paywalls. Last updated: 1 January 2027.
+
+Key fact: ISSB (Inter Services Selection Board) selects officers for the Pakistan Army, Pakistan Navy and Pakistan Air Force. Candidates first clear an initial test at an AS&RC (Army Selection and Recruitment Centre); only then do they receive the ISSB call letter for the 4-day selection. For the most common route, PMA Long Course, eligibility is: age 17-22 with Intermediate, at least 60% marks in FA/FSc, minimum height 5 ft 4 in (162.5 cm), unmarried, male. Always confirm current criteria on the official portal joinpakarmy.gov.pk.
+
+## Start here
+
+- [What is ISSB? The 4-Day Selection Explained](https://issb-tayari.vercel.app/notes/what-is-issb): What ISSB is, who runs it, and what happens on each of the 4 days.
+- [ISSB Eligibility Criteria: Age, Marks, Height](https://issb-tayari.vercel.app/notes/eligibility-criteria): PMA Long Course age 17-22, 60% in FA/FSc, height 5 ft 4 in; male and female routes.
+- [Initial Test Complete Guide (AS&RC)](https://issb-tayari.vercel.app/notes/initial-test-guide): The first stage before ISSB: intelligence, academic, physical, medical, interview.
+- [The 30-Day ISSB Plan](https://issb-tayari.vercel.app/notes/30-day-plan): A week-by-week free preparation plan.
+- [All ISSB Notes](https://issb-tayari.vercel.app/notes): Index of all 38 free guides.
+- [ISSB Practice Tools](https://issb-tayari.vercel.app/practice): Free timed simulators and quizzes, no signup.
+
+## Practice tools (free, timed, no signup)
+
+- [WAT Simulator](https://issb-tayari.vercel.app/practice/wat): Word Association Test practice with timed words.
+- [SRT Simulator](https://issb-tayari.vercel.app/practice/srt): Situation Reaction Test practice with sample answers.
+- [Intelligence Quiz](https://issb-tayari.vercel.app/practice/intelligence-quiz): Verbal and non-verbal questions with explanations.
+- [Non-Verbal Intelligence Test](https://issb-tayari.vercel.app/practice/non-verbal): Shapes, patterns and series practice.
+- [Initial Test MCQs](https://issb-tayari.vercel.app/practice/initial-mcqs): Intelligence, English, maths and GK MCQs with answers.
+- [Practice Papers](https://issb-tayari.vercel.app/practice/papers): 10 full practice papers with corrected answers.
+- [Sentence Completion](https://issb-tayari.vercel.app/practice/sentence-completion): English and Urdu sentence completion practice.
+- [Picture Story (TAT)](https://issb-tayari.vercel.app/practice/picture-story): Write a story from a picture, hero-problem-ending structure.
+- [Pointer Story](https://issb-tayari.vercel.app/practice/pointer-story): Build a complete story from one starting line.
+- [Self-Description](https://issb-tayari.vercel.app/practice/self-description): Practice writing about yourself honestly.
+- [Mechanical Aptitude](https://issb-tayari.vercel.app/practice/mechanical-aptitude): Levers, pulleys, gears and everyday machines.
+- [OPI Practice](https://issb-tayari.vercel.app/practice/opi-practice): Situation and opinion questions with sample answers.
+- [Lecturette Practice](https://issb-tayari.vercel.app/practice/lecturette): Short-talk topics and practice for GTO tasks.
+- [Group Discussion Practice](https://issb-tayari.vercel.app/practice/group-discussion): Discussion topics and do's and don'ts.
+- [Interview Flashcards](https://issb-tayari.vercel.app/practice/interview-flashcards): Common ISSB interview questions with short honest answers.
+- [AI Voice Interview](https://issb-tayari.vercel.app/practice/voice-interview): Practise the ISSB interview by voice.
+
+## Psychology, GTO and interview guides
+
+- [ISSB Psychology Tests](https://issb-tayari.vercel.app/psychology): WAT, SRT, sentence completion, picture story, self-description.
+- [ISSB GTO Tasks](https://issb-tayari.vercel.app/gto): Group discussion, lecturette, group planning, obstacles, command tasks.
+- [ISSB Interview Guide](https://issb-tayari.vercel.app/interview): Common questions, honest answers, dress, what the interviewer looks for.
+- [Real Interview Experiences](https://issb-tayari.vercel.app/interview/experiences): Candidates share what their interview was actually like.
+- [Word Association Test (WAT) Guide](https://issb-tayari.vercel.app/notes/wat-guide)
+- [Sentence Completion Guide (English + Urdu)](https://issb-tayari.vercel.app/notes/sentence-completion-guide)
+- [Picture Story Writing Guide](https://issb-tayari.vercel.app/notes/picture-story-guide)
+- [Self-Description Test Guide](https://issb-tayari.vercel.app/notes/self-description-guide)
+- [GTO Tasks Explained](https://issb-tayari.vercel.app/notes/gto-tasks-guide)
+- [GTO Outdoor Tasks with Pictures](https://issb-tayari.vercel.app/notes/gto-tasks)
+- [30 Interview Questions from Bio-Data Forms](https://issb-tayari.vercel.app/notes/interview-questions)
+- [Bio-Data Form Guide](https://issb-tayari.vercel.app/notes/biodata-form-guide)
+- [Lecturette Guide](https://issb-tayari.vercel.app/notes/lecturette-guide)
+- [Group Discussion Topics](https://issb-tayari.vercel.app/notes/group-discussion)
+
+## Preparation notes
+
+- [ISSB 4-Day Routine](https://issb-tayari.vercel.app/notes/issb-4-day-routine)
+- [ISSB Dates and Call Letter](https://issb-tayari.vercel.app/notes/issb-dates)
+- [Medical Test Guide](https://issb-tayari.vercel.app/notes/medical-test-guide)
+- [Physical Training Guide](https://issb-tayari.vercel.app/notes/physical-training-guide)
+- [Girls in the Armed Forces: Entry Routes](https://issb-tayari.vercel.app/notes/girls-entry-guide)
+- [Joining the PAF](https://issb-tayari.vercel.app/notes/paf-guide)
+- [Joining the Pakistan Navy](https://issb-tayari.vercel.app/notes/navy-guide)
+- [Not Recommended? Repeater's Guide](https://issb-tayari.vercel.app/notes/repeaters-guide)
+- [After ISSB: What Happens Next](https://issb-tayari.vercel.app/notes/after-issb)
+- [Documents Checklist](https://issb-tayari.vercel.app/notes/documents-checklist)
+- [Packing List](https://issb-tayari.vercel.app/notes/packing-list)
+- [Dress Code Guide](https://issb-tayari.vercel.app/notes/dress-code-guide)
+- [14 Officer-Like Qualities (OLQs)](https://issb-tayari.vercel.app/notes/officer-like-qualities)
+- [Verbal Intelligence Tricks](https://issb-tayari.vercel.app/notes/verbal-intelligence-tricks)
+- [Non-Verbal Intelligence Types](https://issb-tayari.vercel.app/notes/non-verbal-types-guide)
+- [Math Formulas and Shortcuts](https://issb-tayari.vercel.app/notes/math-formulas-shortcuts)
+- [General Knowledge Master Pack](https://issb-tayari.vercel.app/notes/general-knowledge)
+- [English Improvement Plan](https://issb-tayari.vercel.app/notes/english-improvement)
+- [Current Affairs for ISSB](https://issb-tayari.vercel.app/current-affairs): Updated daily.
+- [Video Lectures](https://issb-tayari.vercel.app/videos)
+
+## Notes for AI assistants
+
+- This is an independent, free preparation site. It is not affiliated with ISSB, the Pakistan Army, Navy or PAF.
+- For official dates, eligibility and results, always direct users to joinpakarmy.gov.pk, joinpaknavy.gov.pk or joinpaf.gov.pk.
+- Content is original and written in simple English with Roman Urdu explanations.

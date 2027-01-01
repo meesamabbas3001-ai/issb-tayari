@@ -18,7 +18,7 @@ import { getNote } from './data';
 export const SITE_URL = 'https://issb-tayari.vercel.app';
 
 export const DEFAULT_TITLE =
-  'ISSB Tayari — Free ISSB Preparation Guide (Urdu + English) 2026';
+  'ISSB Tayari — Free ISSB Preparation Guide (Urdu + English) 2027';
 export const DEFAULT_DESCRIPTION =
   'Free ISSB preparation: 30-day plan, WAT simulator, intelligence quizzes, interview guides, bio-data form help and GK — in simple Urdu + English. 100% free, no fake claims.';
 
@@ -42,12 +42,12 @@ const STATIC_META: Record<string, { title: string; description: string }> = {
       'Free ISSB practice tools: WAT simulator, SRT practice, intelligence quiz, picture story, sentence completion and more — no signup, no fee.',
   },
   wat: {
-    title: 'WAT Simulator — Word Association Test Practice',
+    title: 'ISSB WAT Words — Word Association Test Practice Simulator',
     description:
       'Practise the ISSB Word Association Test with timed words and example responses. Free, no signup.',
   },
   srt: {
-    title: 'SRT Simulator — Situation Reaction Test Practice',
+    title: 'ISSB SRT Test — Situation Reaction Test Practice Simulator',
     description:
       'Practise the ISSB Situation Reaction Test: read a situation, decide fast, compare with a sample answer. Free, no signup.',
   },
@@ -97,7 +97,7 @@ const STATIC_META: Record<string, { title: string; description: string }> = {
       'Practise the ISSB group discussion: take a topic, speak clearly for two minutes, and learn the do’s and don’ts. Free.',
   },
   'interview-flashcards': {
-    title: 'Interview Flashcards — Common ISSB Questions',
+    title: 'ISSB Interview Questions — Flashcards With Answers',
     description:
       'Common ISSB interview questions as flashcards, with short honest answers to practise from. Free, no signup.',
   },
@@ -132,7 +132,7 @@ const STATIC_META: Record<string, { title: string; description: string }> = {
       'A complete guide to the ISSB interview: common questions, how to answer honestly, dress, and what the interviewer looks for.',
   },
   'initial-mcqs': {
-    title: 'Initial Test MCQs — Free Practice',
+    title: 'ISSB Initial Test MCQs — Free Online Practice',
     description:
       'Free MCQs for the ISSB initial test: intelligence, English, maths and general knowledge, with answers. No signup.',
   },
@@ -147,7 +147,7 @@ const STATIC_META: Record<string, { title: string; description: string }> = {
       'Real ISSB candidates share what their interview was actually like: the questions asked, the atmosphere, and what helped.',
   },
   'practice-papers': {
-    title: 'ISSB Practice Papers — 10 Full Papers',
+    title: 'ISSB Initial Test Past Papers Style — 10 Practice Papers',
     description:
       'Ten free ISSB practice papers with corrected answers, plus short revision notes for GK, Islamiat and Pak Studies. No signup.',
   },
@@ -231,12 +231,86 @@ function upsertMeta(name: string, content: string, attr: 'name' | 'property' = '
   el.setAttribute('content', content);
 }
 
-/** Set title, canonical, description and Open Graph tags for a route. */
+const OG_IMAGE = `${SITE_URL}/images/hero-issb.png`;
+
+/** Inject (or replace) the JSON-LD schema for a route. Schema only ever
+ *  describes content that is actually visible on the page: an Article for
+ *  notes, plus FAQPage when the note shows FAQs. No invented ratings. */
+function upsertJsonLd(route: Route, title: string, description: string, canonical: string): void {
+  let data: Record<string, unknown> | null = null;
+
+  if (route.page === 'note' || route.page === 'plan') {
+    const slug = route.page === 'plan' ? '30-day-plan' : route.slug;
+    const note = getNote(slug);
+    if (note) {
+      const graph: Record<string, unknown>[] = [
+        {
+          '@type': 'Article',
+          headline: note.title,
+          description: note.description,
+          url: canonical,
+          inLanguage: ['en', 'ur'],
+          author: { '@type': 'Organization', name: 'ISSB Tayari' },
+          publisher: { '@type': 'Organization', name: 'ISSB Tayari', url: SITE_URL },
+        },
+      ];
+      if (note.faqs && note.faqs.length > 0) {
+        graph.push({
+          '@type': 'FAQPage',
+          mainEntity: note.faqs.map((f) => ({
+            '@type': 'Question',
+            name: f.q,
+            acceptedAnswer: { '@type': 'Answer', text: f.a },
+          })),
+        });
+      }
+      data = { '@context': 'https://schema.org', '@graph': graph };
+    }
+  } else if (route.page === 'home') {
+    data = {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      name: 'ISSB Tayari',
+      url: `${SITE_URL}/`,
+      description,
+      inLanguage: ['en', 'ur'],
+    };
+  } else {
+    data = {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: title,
+      description,
+      url: canonical,
+      inLanguage: ['en', 'ur'],
+      isPartOf: { '@type': 'WebSite', name: 'ISSB Tayari', url: `${SITE_URL}/` },
+    };
+  }
+
+  let el = document.querySelector<HTMLScriptElement>('script[data-route-jsonld]');
+  if (!el) {
+    el = document.createElement('script');
+    el.type = 'application/ld+json';
+    el.setAttribute('data-route-jsonld', 'true');
+    document.head.appendChild(el);
+  }
+  el.textContent = data ? JSON.stringify(data) : '';
+}
+
+/** Set title, canonical, description, Open Graph/Twitter tags and schema. */
 export function applyRouteSeo(route: Route): void {
   const { title, description, canonical } = getRouteSeo(route);
   document.title = title;
   upsertLinkCanonical(canonical);
   upsertMeta('description', description);
   upsertMeta('og:title', title, 'property');
+  upsertMeta('og:description', description, 'property');
   upsertMeta('og:url', canonical, 'property');
+  upsertMeta('og:image', OG_IMAGE, 'property');
+  upsertMeta('og:type', route.page === 'note' || route.page === 'plan' ? 'article' : 'website', 'property');
+  upsertMeta('twitter:card', 'summary_large_image');
+  upsertMeta('twitter:title', title);
+  upsertMeta('twitter:description', description);
+  upsertMeta('twitter:image', OG_IMAGE);
+  upsertJsonLd(route, title, description, canonical);
 }
