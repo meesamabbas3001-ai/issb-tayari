@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '31 December 2026';
+export const lastUpdated = '1 January 2027';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -5189,5 +5189,77 @@ export const currentAffairs: CurrentAffair[] = [
       'Federal structure, the NFC Award and how the capital is governed are standard civics and interview topics — know this is a proposal, not yet implemented.',
     source: 'PakistanPoint',
     sourceUrl: 'https://www.pakistanpoint.com/en/story/2323396/islamabad-to-become-separate-administrative-unit-with-o.html',
+  },
+  {
+    id: 'ca-420',
+    date: '31 December 2026',
+    category: 'Defense',
+    headline: '18 soldiers martyred, 23 terrorists killed in Noshki operations: ISPR',
+    summary:
+      'Eighteen security personnel were martyred and 23 terrorists killed in operations in Noshki district of Balochistan, ISPR said on 31 December. Ten terrorists were killed in intelligence-based operations, after which terrorists attacked a frontier security post with armed quadcopters and a fire raid; reinforcements killed 13 more attackers. Sanitisation operations were continuing in the area.',
+    whyItMatters:
+      'Border security, drone threats and sacrifices at frontier posts are likely interview topics — know Noshki, the quadcopter attack and the exact figures.',
+    source: 'Xinhua',
+    sourceUrl: 'http://chinaview.cn/20270101/6e95c0342ae047bd978e221c0ace3711/c.html',
+  },
+  {
+    id: 'ca-421',
+    date: '31 December 2026',
+    category: 'Defense',
+    headline: '22 terrorists killed in KP operations, five soldiers martyred: ISPR',
+    summary:
+      'Security forces killed 22 terrorists, including wanted commander Lal Muhammad Khan alias Jangi, during intelligence-based operations in North Waziristan, Bannu, Khyber and South Waziristan over 72 hours, ISPR said on 31 December. Five soldiers were martyred in an exchange of fire in South Waziristan. ISPR said the counter-terrorism campaign under Azm-e-Istehkam and the National Action Plan would continue.',
+    whyItMatters:
+      'Azm-e-Istehkam, the National Action Plan and KP operations are core internal-security terms for group discussion and lecturette.',
+    source: 'Daily Times',
+    sourceUrl: 'https://dailytimespk.com/22-terrorists-killed-in-kp-operations-five-soldiers-embrace-martyrdom-ispr/',
+  },
+  {
+    id: 'ca-422',
+    date: '31 December 2026',
+    category: 'Defense',
+    headline: '11 terrorists killed, three abducted civilians rescued in Khuzdar operation',
+    summary:
+      'Security forces killed 11 militants and safely recovered three abducted civilians during an intelligence-based operation in the Goro area of Khuzdar district, Balochistan, security sources said on 31 December. A 60-kilogram improvised explosive device and other weapons were also recovered from the militants.',
+    whyItMatters:
+      'Rescue of abducted civilians and recovery of a large IED show why intelligence-based operations matter in Balochistan — a useful, factual example for discussion.',
+    source: 'Xinhua',
+    sourceUrl: 'http://chinaview.cn/20261231/9fac3c2de4404b2c8a4e7fdaf6e0fe5e/c.html',
+  },
+  {
+    id: 'ca-423',
+    date: '31 December 2026',
+    category: 'National',
+    headline: 'PM launches Bano Shaheen, announces Rs50 billion scholarship fund',
+    summary:
+      'Prime Minister Shehbaz Sharif launched the Bano Shaheen programme in Islamabad on 31 December and announced Rs50 billion for educational scholarships in the next financial year. The endowment fund is meant for deserving and talented students who cannot afford higher education, including meritorious students at institutions abroad. Bano Shaheen aims to mobilise one million young people in education, healthcare and environmental work.',
+    whyItMatters:
+      'Youth, education funding and merit-based support are common interview themes — know the Rs50 billion figure and the one-million-youth target.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1457760-pm-s-rs50bn-push-to-nurture-bright-minds',
+  },
+  {
+    id: 'ca-424',
+    date: '1 January 2027',
+    category: 'National',
+    headline: 'Passport, NADRA and visa services go online through Pak-ID from 1 January',
+    summary:
+      'All passport, NADRA and visa-related services became available online through the Pak-ID platform from 1 January 2027, for citizens in Pakistan and overseas Pakistanis. Interior Minister Mohsin Naqvi said paperless processing would reduce office visits and queues, and online fees would be lower than office fees. A dedicated data centre will also be set up to support service delivery.',
+    whyItMatters:
+      'Digital governance and e-services are frequent group-discussion topics — Pak-ID is a concrete current example of public-service digitisation.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1457761-passport-nadra-visa-related-services-go-online-today',
+  },
+  {
+    id: 'ca-425',
+    date: '1 January 2027',
+    category: 'Economy',
+    headline: 'FBR misses first-half tax target by Rs487 billion',
+    summary:
+      'The Federal Board of Revenue collected Rs6.535 trillion in July-December of the current fiscal year, Rs487 billion below its Rs7.022 trillion target linked to the IMF programme, provisional figures reported on 1 January showed. December collection was Rs1.5 trillion against a Rs1.76 trillion target. Tax authorities blamed weak performance in banking, LNG, capital markets and other documented sectors.',
+    whyItMatters:
+      'Tax collection, the IMF programme and revenue targets are basic economy questions — know Rs6.535 trillion collected against the Rs7.022 trillion target.',
+    source: 'Investify',
+    sourceUrl: 'https://www.investify.pk/news/100000167354/fbr-misses-first-half-tax-target-by-rs487-billion',
   },
 ];
