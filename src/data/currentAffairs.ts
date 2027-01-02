@@ -15,7 +15,7 @@ export interface CurrentAffair {
 // Every item below was reported by a named publication in October 2026.
 // Summaries are written in our own words. No gossip, no entertainment, no crime.
 // sourceUrl is the direct article link; the UI renders the source as a clickable link.
-export const lastUpdated = '1 January 2027';
+export const lastUpdated = '2 January 2027';
 
 export const currentAffairs: CurrentAffair[] = [
   {
@@ -5261,5 +5261,77 @@ export const currentAffairs: CurrentAffair[] = [
       'Tax collection, the IMF programme and revenue targets are basic economy questions — know Rs6.535 trillion collected against the Rs7.022 trillion target.',
     source: 'Investify',
     sourceUrl: 'https://www.investify.pk/news/100000167354/fbr-misses-first-half-tax-target-by-rs487-billion',
+  },
+  {
+    id: 'ca-426',
+    date: '1 January 2027',
+    category: 'Defense',
+    headline: 'DG ISPR warns Afghan Taliban of retribution over terrorist sanctuaries',
+    summary:
+      'ISPR Director General Lt Gen Ahmed Sharif Chaudhry warned in an interview released on 1 January that there would be retribution if the Afghan Taliban continued to harbour terrorist groups or send them into Pakistan. He said Pakistan had nothing against the Afghan people, but Kabul must control militant groups and meet its international obligations. He cited a United Nations assessment that more than two dozen terrorist organisations are present in Afghanistan.',
+    whyItMatters:
+      'Pakistan-Afghanistan security, terrorist sanctuaries and the Doha Agreement are likely interview and group-discussion topics — know the DG ISPR by name and rank.',
+    source: 'The News',
+    sourceUrl: 'https://www.thenews.pk/print/1457964-pakistan-constitutional-not-military-state-ispr',
+  },
+  {
+    id: 'ca-427',
+    date: '1 January 2027',
+    category: 'International',
+    headline: 'Pakistan, India exchange nuclear installations and prisoners lists',
+    summary:
+      'Pakistan and India exchanged lists of nuclear installations and facilities on 1 January under their agreement prohibiting attacks on such sites, a practice followed since 1992. The two countries also exchanged prisoner lists under the 2008 Consular Access Agreement. Pakistan said it held 252 Indian prisoners and urged India to release 85 Pakistani prisoners who had completed their sentences.',
+    whyItMatters:
+      'These annual exchanges show that some Pakistan-India confidence-building measures still work despite strained ties — a balanced point for discussion.',
+    source: 'Islamabad Post',
+    sourceUrl: 'https://islamabadpost.com.pk/pakistan-india-exchange-nuclear-installations-prisoners-lists-fo/',
+  },
+  {
+    id: 'ca-428',
+    date: '1 January 2027',
+    category: 'International',
+    headline: 'Iran to host regional foreign ministers including Pakistan in Tehran',
+    summary:
+      'Iran announced it would host foreign ministers from Pakistan, Turkiye, Egypt, Saudi Arabia and Qatar in Tehran on Sunday 3 January for talks on regional security. Iranian Foreign Ministry spokesperson Esmaeil Baqaei said the meeting would focus on regional dialogue, mutual trust and cooperation. The talks come amid high tensions involving Iran, the United States and Israel.',
+    whyItMatters:
+      'Pakistan’s role in regional diplomacy and Middle East de-escalation is a strong lecturette topic — remember the five visiting countries.',
+    source: 'Pakistan Observer',
+    sourceUrl: 'https://pakobserver.com.pk/top-stories/iran-six-country-foreign-ministers-meeting-january-3/',
+  },
+  {
+    id: 'ca-429',
+    date: '1 January 2027',
+    category: 'National',
+    headline: 'PM orders stronger cybersecurity, to chair reviews twice a month',
+    summary:
+      'Prime Minister Shehbaz Sharif on 1 January called for national cybersecurity capabilities to be aligned with modern requirements to protect digital assets, critical systems and citizens’ personal information. He said he would personally review progress and chair cybersecurity meetings twice a month. More than 234 mandatory basic security controls are being implemented in ministries and government institutions under the Pakistan Information Security Framework.',
+    whyItMatters:
+      'Cybersecurity is now a national-security topic, not only an IT topic — the 234 controls and twice-monthly PM reviews are quotable facts.',
+    source: 'Pakistan Point',
+    sourceUrl: 'https://www.pakistanpoint.com/en/story/2324908/pm-shehbaz-sharif-to-chair-cybersecurity-review-meeting.html',
+  },
+  {
+    id: 'ca-430',
+    date: '1 January 2027',
+    category: 'Economy',
+    headline: 'Inflation rises to 10 percent in December on costly food, energy',
+    summary:
+      'Pakistan’s annual inflation rose to 10 percent in December from 9.7 percent in November, the Pakistan Bureau of Statistics said on 1 January. Higher wheat flour prices and electricity charges outweighed lower petroleum and vegetable prices. Average inflation in the first six months of the fiscal year was 9.99 percent, compared with 5.15 percent a year earlier.',
+    whyItMatters:
+      'Inflation, food prices and the cost of living are basic economy questions — know the 10 percent December figure and what drove it.',
+    source: 'CDS News',
+    sourceUrl: 'https://cdsnews.com/article/pakistan-inflation-returns-to-10pc-as-food-and-power-costs-rise-681263/',
+  },
+  {
+    id: 'ca-431',
+    date: '1 January 2027',
+    category: 'Sports',
+    headline: 'Saim Ayub hits record 264 not out in President’s Cup',
+    summary:
+      'Pakistan opener Saim Ayub scored an unbeaten 264 off 141 balls for Kingsmen Academy against Ghani Glass in Karachi on 1 January, the highest individual score by a Pakistani batter in List A cricket. His innings, with 18 fours and 20 sixes, helped his team reach 537 for four and win by 335 runs. The score equalled Rohit Sharma’s 264, the joint third-highest List A score.',
+    whyItMatters:
+      'A landmark sporting record is easy interview material — know Saim Ayub 264 not out broke Fakhar Zaman’s previous Pakistan List A record of 210 not out.',
+    source: 'Geo Super',
+    sourceUrl: 'https://www.geosuper.tv/latest/62423-babars-ton-saims-record-264-headline-ogdcl-kingsmen-wins-in-presidents-cup',
   },
 ];
